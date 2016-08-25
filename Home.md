@@ -9,6 +9,8 @@ it also include more advanced instructions like how to export/import data, worki
 3. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
 3. The general [Roadmap](2sxc-Roadmap-and-History) 
 4. [App folder structure](App-folder-structure) and special files 
+
+## API Documentation - huge TODO
 4. C# .net API Documentations - work in progress (todo)
   1. C# API in a normal Razor Template (todo)
   2. Core Objects like App, Data, Edit, Link (todo)
@@ -17,6 +19,7 @@ it also include more advanced instructions like how to export/import data, worki
   2. Querying Data and Data Sources with code and LINQ (todo)
   2. WebService API to create your own web services in your apps (todo)
 5. URL and REST API for retrieving / changing data (todo)
+5. ADAM - the Automatic Digital Asset Manager (todo)
 6. JavaScript APIs (todo)
   5. JavaScript with $2sxc (todo)
   6. Angular and 2sxc with 2sxc4ng (todo)
