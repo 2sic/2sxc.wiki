@@ -22,26 +22,37 @@ Here's a code example in a C# Razor template:
 ```
 So basically all properties of this book can be shown using `[Object].[PropertyName]` - for example `Content.ReleaseDate`.
 
+## What Dynamic Entity really does - and how...
+Technically the dynamic entity object is like a read-helper for the more complex [EAV Entity-object][link-entity-code]. So actually the _dynamic entity_ object will keep a reference to the underlying read-only `iEntity` item on a property `Entity`, and whenever your code accesses a property, the dynamic entity will either generate it (like with the `Toolbar` or query it from the underlying `iEntity` object. 
+
+The main things that the _dynamic entity_ does for you, are
+
+1. Give you a nice, short syntax to access a property - so `Content.FirstName` instead of `Object.Attributes['FirstName'].Values['en']` which would be necessary using the more advanced `iEntity` object
+2. Ensure that the language used in retrieving a value is the current user language
+3. Give conveniant access to related information like the `Presentation` object
+4. Automatically handle some data-not-found errors
+5. Automatically do conversions, like convert related entities (like `.Children`) into dynamic objects to make your code more consistant  
+
 ## System Properties of a Dynamic Entity
 
-The following stable properties exist on all dynamic entities:
+### Properties on dynamic entities
 
 1. **EntityId** - the internal id-number of this content item
 2. **EntityGuid** - the internal guid of this content item
 3. **EntityTitle** - the title of this item - automatically returns the value of the field which is marked as title on this content-type. In rare cases this can be null.
-4. **Toolbar** - will generate the default toolbar for this content-item. For more control you should use `Edit.Toolbar(...)` instead, which is the recommended way in the future anyhow
-6. **IsPublished** - true/false if this item is currently published
 7. **EntityType** - the type name like _Person_
+6. **IsPublished** - true/false if this item is currently published
 8. **Modified** - the date when this content item was last modified
+1. **Presentation** - return the content-item with presentation-settings for this item.  
+_note:_ this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item. 
+4. **Toolbar** - the default toolbar for this content-item.  
+_note:_ for more control you should use `Edit.Toolbar(...)` instead, which is the recommended way to create toolbars since 2sxc 8.4
 
-The following stable properties exist on _some_ dynamic entities
-
-1. **Presentation** - this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item. 
 
 The following Methods exist on all dynamic entities
 
-1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft
-2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published
+1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft. returns `null` if no draft item exists
+2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published. returns `null` if no published item exists
 3. **Render()** - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
 
 ## Working with unpublished/draft items
@@ -50,7 +61,7 @@ todo: write something about how-to-check if published/unpublished, navigating it
 ## Appendix
 The following properties/methods exist, but shouldn't be used. They are documented here so that you know that they are not meant for public use:
 
-* TryGetMember(...) - implementation of the Expando Object
+* TryGetMember(...) - implementation of the .net Expando Object
 * Configuration - deprecated functionality
 * Entity - internal reference to the underlying real entity-object
 * DynamicEntity(...) - constructor for the object
