@@ -24,6 +24,15 @@ it also include more advanced instructions like how to export/import data, worki
   8. jQuery with 2sxc (todo)
 10. Advanced APIs and EAV APIs
   1. DataSource API for creating your own DataSources (todo)
-
+11. Enhancing 2sxc with custom extensions
+  1. Custom input field-types
+  2. Custom data-types
+  3. Custom data sources
+  4. Custom templating engines
+  5. Custom JS connectors to other libraries
+  6. ...
+12. Trending topics (todo)
+  1. Angular2 with 2sxc
+  2. React and Flex with 2sxc
 
 etc.
