@@ -4,11 +4,10 @@
 1. [Getting started tutorials](http://2sxc.org/en/Learn) are found in the _Learn_ section of [2sxc.org](http://2sxc.org/en/)  
 this includes very basic installation instructions, creating your first content-type and similar tutorials.  
 it also include more advanced instructions like how to export/import data, working with the image resizer and more.
-2. A list of features and some examples can be found in the _Features_ section of 2sxc.org  
-this includes many things that solve problems, but are not specifically code related - like background information on using data-sources, various JS-frameworks and more.
+2. A [list of features](http://2sxc.org/en/docs), concepts and examples can be found in the _Docs_ section of 2sxc.org, including things not specifically code related
 3. [Many solutions and recommendations](http://2sxc.org/en/blog) are found in the _Blog_ on 2sxc.org
 3. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
-3. The general [Roadmap](2sxc-Roadmap-and-History) is in this wiki
+3. The general [Roadmap](2sxc-Roadmap-and-History) 
 4. App folder structure and special files (todo)
 4. C# .net API Documentations - work in progress (todo)
   1. C# API in a normal Razor Template (todo)
