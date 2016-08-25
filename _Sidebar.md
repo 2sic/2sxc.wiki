@@ -11,7 +11,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
 * [Roadmap](2sxc-Roadmap-and-History)
-* [Manuals on 2sxc.org]
+* [Manuals on 2sxc.org](http://2sxc.org/en/docs)
 
 ## API Reference
 work-in-progress
