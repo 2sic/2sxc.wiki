@@ -26,9 +26,4 @@ it also include more advanced instructions like how to export/import data, worki
   1. DataSource API for creating your own DataSources (todo)
 
 
-## Help improve the documentation
-The core developers - mainly Daniel, Raphael and Benjamin - are investing a lot of time writing code, blogging and more. We simply don't have the resources to write all documentations as well, but if you help - it will be awesome! Just learn a bit of [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) first :). 
-
-
-
 etc.
