@@ -1,6 +1,4 @@
-Welcome to the 2sxc documentation wiki. It is part of multi-faceted system to help you get things done. You are welcome to contribute - just learn a bit of [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) first :). 
-
-## Documentation overview
+## 2sxc Documentation Overview
 2sxc is very flexible and can be used for almost any kind of content-management needs or app development needs. Because of this, different documentations help you work with different things. Here's the overview:
 
 1. [Getting started tutorials](http://2sxc.org/en/Learn) are found in the _Learn_ section of [2sxc.org](http://2sxc.org/en/)  
@@ -30,6 +28,8 @@ this includes many things that solve problems, but are not specifically code rel
 
 
 ## Help improve the documentation
-The core developers - mainly Daniel, Raphael and Benjamin - are investing a lot of time writing code, blogging and more. We simply don't have the resources to write all documentations as well, but if you help - it will be awesome!
+The core developers - mainly Daniel, Raphael and Benjamin - are investing a lot of time writing code, blogging and more. We simply don't have the resources to write all documentations as well, but if you help - it will be awesome! Just learn a bit of [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) first :). 
+
+
 
 etc.
