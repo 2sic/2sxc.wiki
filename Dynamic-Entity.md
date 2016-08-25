@@ -42,7 +42,7 @@ The following Methods exist on all dynamic entities
 
 1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft
 2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published
-3. Render() - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
+3. **Render()** - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
 
 ## Working with unpublished/draft items
 todo: write something about how-to-check if published/unpublished, navigating it, etc. - or link to such a page
