@@ -8,7 +8,7 @@ it also include more advanced instructions like how to export/import data, worki
 3. [Many solutions and recommendations](http://2sxc.org/en/blog) are found in the _Blog_ on 2sxc.org
 3. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
 3. The general [Roadmap](2sxc-Roadmap-and-History) 
-4. App folder structure and special files (todo)
+4. [App folder structure] and special files 
 4. C# .net API Documentations - work in progress (todo)
   1. C# API in a normal Razor Template (todo)
   2. Core Objects like App, Data, Edit, Link (todo)
