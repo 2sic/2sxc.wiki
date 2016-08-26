@@ -52,9 +52,11 @@ resulting in
 var x = 17; // a comment
 ```  
 
-## Copyright and more
-All docs are licensed as [CC0-1.0][cc0] - meaning public domain. By contributing, you agreed that your contributions are also CC0-1.0.
+## Copyright
+![CC-BY][cc-icon]
+All docs are licensed as [CC-BY][cc]. By contributing, you agree that your work can be used in this way. 
 
 [vs-code]:https://code.visualstudio.com/
 [git-manual]:/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-[cc0]:https://creativecommons.org/publicdomain/zero/1.0/
+[cc]:https://creativecommons.org/licenses/by/4.0/
+[cc-icon]:https://licensebuttons.net/l/by/4.0/88x31.png
