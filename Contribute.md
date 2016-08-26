@@ -28,21 +28,32 @@ If you're new to wikis or github comments / documentation, you may be a bit lost
 
 * Headers have 1-6 hashes in front, like `## Header 2`
 * **\*\*bold\*\*** uses two \* chars, _\_italic\__ uses one \_ char, escapting chars uses the \ slash (so any character right after a \\ is shown and doesn't format)
-* Inline code starts and ends with a "\`" character - like \`code\` - it will then look nice
-* Multi-line code blocks start with three of these, like  
-\`\`\`  
-  // code  
-\`\`\`
-* Multi-line code with syntax highlighting needs you to specifiy the language c#:  
-\`\`\`c#  
-  // c#-code  
-\`\`\`
 * Linking has many options, better read the [manuals][git-manual]
 * Lists have many options, better read the [manuals][git-manual]
 * Images use a \!\[alt-text\](assets/path/file.ext) syntax
+* Note that line-breaks usually don't cause a line-break in the result (except in code-samples). You can enforce a simple line break by adding two spaces at the end of a line like "check out:  " (two spaces after the ":") 
+
+Inline code starts and ends with a "\`" character - like \`code\` - it will then look like `code`
+
+Multi-line code blocks start with three of these, like  
+\`\`\`  
+var x = 17; // a comment  
+\`\`\`  
+resulting in  
+```
+var x = 17; // a comment
+```
+Multi-line code with syntax highlighting needs you to specifiy the language c#:  
+\`\`\`c#  
+var x = 17; // a comment  
+\`\`\`  
+resulting in  
+```c#
+var x = 17; // a comment
+```  
 
 ## Copyright and more
-All docs are licensed as [CC0-1.0][cc0] - meaning simple creative commons. By contributing, you agreed that your contributions are also CC0-1.0.
+All docs are licensed as [CC0-1.0][cc0] - meaning public domain. By contributing, you agreed that your contributions are also CC0-1.0.
 
 [vs-code]:https://code.visualstudio.com/
 [git-manual]:/adam-p/markdown-here/wiki/Markdown-Cheatsheet
