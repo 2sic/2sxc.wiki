@@ -27,7 +27,7 @@ Technically the dynamic entity object is like a read-helper for the more complex
 
 The main things that the _dynamic entity_ does for you, are
 
-1. Give you a nice, short syntax to access a property - so `Content.FirstName` instead of `Object.Attributes['FirstName'].Values['en']` which would be necessary using the more advanced `iEntity` object
+1. Give you a nice, short syntax to access a property - so `Content.FirstName` instead of `Object.Attributes["FirstName"].Values["en"]` which would be necessary using the more advanced `iEntity` object
 2. Ensure that the language used in retrieving a value is the current user language
 3. Give conveniant access to related information like the `Presentation` object
 4. Automatically handle some data-not-found errors
