@@ -24,15 +24,26 @@ todo
 
 * Sxc
 
+## Interesting / valuable properties
+* InstancePurpose - tells you if the code is running to render into html, or for another reason like populating the search index - so your code can adapt
+*  
 
 ## Helper Commands provided by 2sxc
 todo
 * AsDynamic(...)
 * ...
 * CreateSource(...)
+* CreateSource<T>(...)
+
+* CreateInstance(...) - to create an object of a parsed CSHTML file, for example to then access methods of that code
+* 
 
 
 ## Overridable Methods
 todo
+* [CustomizeData](Razor-SexyContentWebPage.CustomizeData) - is like a "before-data-is-used" of the page, used to change what data is delivered to the page - or to the search.   
+Note that this is an older feature and many things this does can also be done using the visual query designer. But sometimes you will need code, and this is the place to do it.  
+
+
 * CustomizeSearch
 * ...
