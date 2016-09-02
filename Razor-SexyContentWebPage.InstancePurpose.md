@@ -23,6 +23,7 @@ if(InstancePurpose = InstancePurposes.IndexingForSearch){
 * [Docs on 2sxc.org](http://2sxc.org/en/Docs-Manuals/Feature/feature/2687)
 
 
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[//]: # "Links referenced in this page"
+[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
+[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
+[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch

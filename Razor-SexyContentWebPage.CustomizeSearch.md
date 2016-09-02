@@ -69,6 +69,8 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 1. Introduced in 2sxc 6.2
 2. Added support for newer DNN versions at a later time - not sure when
 
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+
+[//]: # "Links referenced in this page"
+[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
+[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
+[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
