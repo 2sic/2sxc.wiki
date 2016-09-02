@@ -1,53 +1,43 @@
+# SexyContentWebPage (Razor Templates)
 ## What are Razor Templates
-
-todo
-also note about SexyContentWebPage
+All razor Templates derive from the SexyContentWebPage, so the following variables and objects are available for you to work with.
 
 ## Example
-todo
+_no example provided yet_
 
 
 ## Objects provided by 2sxc
-todo
-
-* App
-* Content
-* **[Data](Data-In-Instance)** - this object gives you all the data which was meant to be used by this Templates
-* Dnn
-* Edit
-* Link
-* List - deprecated, use `Data["Default"]` instead for more consistant programming style
-* ListContent
-* ListPresentation
-* Permissions
-* Presentation - deprecated - use `Content.Presentation` instead
-
-* Sxc
+1.  App
+1.  Content ([DynamicEntity][DynamicEntity]) - primary and often the only content-item in the [Data][Data] for this template
+1.  [Data][Data] (IDataSource)- this object gives you all the data which was meant to be used by this Templates
+1.  Dnn - the common Dnn object providing page, module, user information
+1.  Edit - helper providing you with various edit-functionality like `Toolbar(...)`
+1.  Link - helper to generate links, according to the DNN-environment configuration
+1.  ~~List~~ - old, use `Data["Default"]` instead for more consistant programming style
+1.  ListContent ([DynamicEntity][DynamicEntity]) - the header data if the template expects to be a list
+1.  ~~ListPresentation~~ - old - use `ListContent.Presentation` instead for more consistant programming style
+1.  Permissions - ???
+1.  ~~Presentation~~ - old - use `Content.Presentation` instead for more consistant programming style
 
 ## Interesting / valuable properties
 * [InstancePurpose][InstancePurpose] - tells you if the code is running to render into html, or for another reason like populating the search index - so your code can adapt
-*  
 
 ## Helper Commands provided by 2sxc
 todo
-* AsDynamic(...)
-* ...
-* CreateSource(...)
-* CreateSource<T>(...)
-
+* AsDynamic(...) - takes just about anything (an iEntity, a list of iEntities, a dynamic, ...) and casts it to a [DynamicEntity][DynamicEntity]
+* AsEntity(...) - takes just about anything (iEntity, DynamicEntity, list of that) and casts it to an iEntity
+* ~~CreateSource(...)~~ (IDataSource) - old, better to use the `CreateSource<T>(...)` syntax
+* CreateSource\<T\>(...) (IDataSource) - more modern, generic, type-proof syntax for create-source
 * CreateInstance(...) - to create an object of a parsed CSHTML file, for example to then access methods of that code
-* 
-
 
 ## Overridable Methods
-todo
 * [CustomizeData][CustomizeData] - is like a "before-data-is-used" of the page, used to change what data is delivered to the page - or to the search.   
 Note that this is an older feature and many things this does can also be done using the visual query designer. But sometimes you will need code, and this is the place to do it.  
-
 * [CustomizeSearch][CustomizeSearch]
-* ...
 
 [//]: # "Links referenced in this page"
 [CustomizeData]:Razor-SexyContentWebPage.CustomizeData
 [InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
 [CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
+[DynamicEntity]:Dynamic-Entity
+[Data]:Data-In-Instance

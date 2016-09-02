@@ -1,5 +1,10 @@
-# Descriptive title like: Event _Something_ in Other
 [//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
+
+[//]: # "Notes on naming your new files"
+[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
+[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
+
+# Descriptive title like: Event _Something_ in Other
 [//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
 ## Purpose / Description

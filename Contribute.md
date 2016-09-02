@@ -63,7 +63,7 @@ var x = 17; // a comment
 
 ## Copyright
 ![CC-BY][cc-icon]
-All docs are licensed as [CC-BY][cc]. By contributing, you agree that your work can be used in this way. 
+All docs are licensed as [CC-BY][cc]. By contributing you agree that your work can be used in this way. 
 
 [vs-code]:https://code.visualstudio.com/
 [git-manual]:/adam-p/markdown-here/wiki/Markdown-Cheatsheet
