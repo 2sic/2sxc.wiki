@@ -47,6 +47,6 @@ Note that this is an older feature and many things this does can also be done us
 * [CustomizeSearch][CustomizeSearch]
 * ...
 
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
+[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
+[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
