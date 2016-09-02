@@ -1,9 +1,11 @@
-# Property _InstancePurpose_ on a razor page
+# Property _InstancePurpose_ on a Razor page
 ## Purpose / Description
 To let your code know, if it's running to produce HTML or if it's running to fill the search-index.
 
 ## How to use
-in most cases you'll use this within the [CustomizeData](Razor-SexyContentWebPage.CustomizeData) event, in case you want to provide different data to the template than to the search. 
+in most cases you'll use this within the [CustomizeData][CustomizeData] event, in case you want to provide different data to the template than to the search. 
+
+In most cases you'll also want to override [CustomizeSearch][CustomizeSearch].  
 
 Note that it's of the type `InstancePurposes` which is an enum containing
 * WebView,
@@ -19,3 +21,8 @@ if(InstancePurpose = InstancePurposes.IndexingForSearch){
 
 ## Demo App or further links
 * [Docs on 2sxc.org](http://2sxc.org/en/Docs-Manuals/Feature/feature/2687)
+
+
+[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
+[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
+[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)

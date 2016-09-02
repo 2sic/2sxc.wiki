@@ -25,7 +25,7 @@ todo
 * Sxc
 
 ## Interesting / valuable properties
-* InstancePurpose - tells you if the code is running to render into html, or for another reason like populating the search index - so your code can adapt
+* [InstancePurpose](Razor-SexyContentWebPage.InstancePurpose.md) - tells you if the code is running to render into html, or for another reason like populating the search index - so your code can adapt
 *  
 
 ## Helper Commands provided by 2sxc

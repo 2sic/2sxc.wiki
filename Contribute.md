@@ -23,6 +23,10 @@ Adding images is very difficult when editing online (there's no upload feature) 
 
 If you have any other image/file needs which need different structure, please discuss with Daniel [@iJungleboy](/iJungleboy).
 
+## Recommended Page structure
+Most of the pages will document APIs and how to use them. In general, we recommend using the structure in this [api-template][api-template] page.  
+
+
 ## About the Markdown Syntax
 If you're new to wikis or github comments / documentation, you may be a bit lost when it comes to markdown. I think the most important things you need to know are:
 
@@ -60,3 +64,4 @@ All docs are licensed as [CC-BY][cc]. By contributing, you agree that your work 
 [git-manual]:/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [cc]:https://creativecommons.org/licenses/by/4.0/
 [cc-icon]:https://licensebuttons.net/l/by/4.0/88x31.png
+[api-template]:Template-Api-Docs.md

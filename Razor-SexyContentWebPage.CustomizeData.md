@@ -25,11 +25,18 @@ public override void CustomizeData()
 Since the code above is run before the rest of the template is executed, the `Data` object now has a 
 stream called `QandA` which the rest of the template can access using `Data["QandA"]`. 
 
-## Connection to Search index
-The CustomizeData event runns both when rendering the template as well as when the search is running. For further details you may want to read about
+## Notes and Clarifications
+In general, you can override this event to prepare data. It has a few benefits like
 
-* [InstancePurpose](Razor-SexyContentWebPage.InstancePurpose) - which tells you why the current code is running so you could change the data added
-* CustomizeSearch - which let's you write code to alter how the data is processed in the search-index
+1. It's always called, even if the data is not templated - for example when it's streamed as JSON or when it's prepared for search indexing
+2. In the future, most data-preparations will be possible through a visual designer, but for now, this is the best way to go.
+
+## Connection to Search index
+The CustomizeData event runs both when rendering the template as well as when the search is running. 
+For further details you may want to read about
+
+* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
+* [CustomizeSearch][CustomizeSearch] - which let's you write code to alter how the data is processed in the search-index
 
 ## Demo App and further links
 You should find some code examples in this demo App
@@ -37,3 +44,9 @@ You should find some code examples in this demo App
 
 More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
 
+## History
+1. Introduced in 2sxc 6.1
+
+[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
+[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
+[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
