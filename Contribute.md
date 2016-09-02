@@ -26,6 +26,11 @@ If you have any other image/file needs which need different structure, please di
 ## Recommended Page structure
 Most of the pages will document APIs and how to use them. In general, we recommend using the structure in this [api-template][api-template] page.  
 
+## Linking in Markdown
+In general you could link just using `[Visible Name](page-name)` or `[Visible name](https://url)` - but this makes it a bit 
+harder to manage in the long run. It's easier to work with, if you use the syntax `[visible name][link-name]` inline, and then
+add your links to the end of the page with the syntax `[link-name]:page-name` or `[link-name]:https://url`. With this syntax
+you can also add nice hover-labels which are consistent using `[Link-name]:url "comment"`.
 
 ## About the Markdown Syntax
 If you're new to wikis or github comments / documentation, you may be a bit lost when it comes to markdown. I think the most important things you need to know are:
