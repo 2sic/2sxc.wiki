@@ -17,7 +17,7 @@ it also include instructions how to export/import data, working with the image r
   2. [Dynamic Entities](Dynamic-Entity) (DynamicEntity / AsDynamic) (todo)
   2. IEntity - the complex data object for advanced use cases (todo)
   2. Querying Data and Data Sources with code and LINQ (todo)
-  2. WebService API to create your own web services in your apps (todo)
+  2. [WebService API](WebApi) to create your own web services in your apps (todo)
 5. URL and REST API for retrieving / changing data (todo)
 5. ADAM - the Automatic Digital Asset Manager (todo)
 6. JavaScript APIs (todo)
