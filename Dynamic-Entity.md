@@ -62,7 +62,7 @@ todo: write something about how-to-check if published/unpublished, navigating it
 The following properties/methods exist, but shouldn't be used. They are documented here so that you know that they are not meant for public use:
 
 * TryGetMember(...) - implementation of the .net Expando Object
-* Configuration - deprecated functionality
+* ~~Configuration~~ - old & deprecated functionality
 * Entity - internal reference to the underlying real entity-object
 * DynamicEntity(...) - constructor for the object
 * GetEntityValue(...) - internal helper method

@@ -23,7 +23,6 @@ _no example provided yet_
 * [InstancePurpose][InstancePurpose] - tells you if the code is running to render into html, or for another reason like populating the search index - so your code can adapt
 
 ## Helper Commands provided by 2sxc
-todo
 * AsDynamic(...) - takes just about anything (an iEntity, a list of iEntities, a dynamic, ...) and casts it to a [DynamicEntity][DynamicEntity]
 * AsEntity(...) - takes just about anything (iEntity, DynamicEntity, list of that) and casts it to an iEntity
 * ~~CreateSource(...)~~ (IDataSource) - old, better to use the `CreateSource<T>(...)` syntax

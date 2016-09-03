@@ -1,4 +1,5 @@
-## What is Data (in a template instance)
+# Property SexyContentWebPage.Data in Razor Template
+## What is _Data_
 
 A 2sxc instance is a running _2sxc-engine_ which is about to execute some code (Razor, Token or a web service) together with some content-items which should be used in this case. These content-items are provided to the code in an object called `Data`. 
 
@@ -33,20 +34,34 @@ But you may also have additional streams, depending on what has been configured 
 
 The code would then look a bit like this:
 ```cs
-var book = Data["Book"].FirstOrDefault();               // returns an iEntity Object
-var cats = Data["Categories"];                          // returns an iEnumerable of iEntity objects
+var book = Data["Book"].FirstOrDefault();               // returns an IEntity Object
+var cats = Data["Categories"];                          // returns an IEnumerable of iEntity objects
 ```  
 Or in most cases, because of the simpler syntax later on:
 ```cs
 var book = AsDynamic(Data["Book"].FirstOrDefault());    // returns one dynamic entity
-var cats = AsDynamic(Data["Categories"]);               // returns an iEnumerable of dynamic entities
+var cats = AsDynamic(Data["Categories"]);               // returns an IEnumerable of dynamic entities
 ```  
 
+## Changing what is provided by Data
+The main configuration of the template will determine, what data is initially provided to the template. 
+Afterwards, other mechanisms can override / change this.
+
+1. Initial Sources
+    1. Default type/list configuration - this can determine that 0, 1 or many items (of a certain type) are delivered  
+    if one or many are delivered, then the selection will be based on what the editor added to the module instance.
+    2. Visual Query - if the template has a query attached, this query will deliver the data
+2. Modifications to the source for the template
+    1. The event [CustomizeData][CustomizeData] can optionally completely reconfigure what Data contains in your code.
+
+
 ## Data Object API
-The `Data` object itself is actually a normal [EAV Data Source][code-eav-datasource]. So if you need to know more about the internals, read it up there. 
+The `Data` object itself is actually a normal [EAV IDataSource][code-eav-datasource]. So if you need to know more about the internals, read it up there. 
 
 All other properties of the Data object are very special use only, so you probably shouldn't bother about them - which is why they are not documented here. 
 
 
 
+[//]: # "Links referenced in this page"
+[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
 [code-eav-datasource]:https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/IDataSource.cs
