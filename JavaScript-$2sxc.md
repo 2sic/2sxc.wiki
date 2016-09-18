@@ -136,15 +136,40 @@ Short note: The data is loaded using jQuery and when it's returned and processed
 
 _Till we find time to document more, please consult the [source][source]_
 
-## Working with App WebAPIs
+## Working with REST / HTTP Async Stuff
 TODO - must document more about
 
-1. The webApi properties, with get, post, delete, put
-2. the getActionUrl which auto-maps calls to the correct path
+1. The `webApi` properties, with get, post, delete, put
+2. the `getActionUrl` which auto-maps calls to the correct path
 
 Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
 
 _Till we find time to document more, please consult the [source][source]_
+
+## Using App-Queries with $2sxc
+Todo: must document more about this
+
+In short: 
+1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
+2. for the path-parameter, use a path starting with `app-query/[queryname]` - 2sxc will take care of all the path resolutions if the path starts with `app-query/` 
+
+_Till we find time to document more, please consult the [source][source]_
+
+
+## Working with Custom C# App WebAPIs
+TODO - must document more about what the web-apis are (link to more documentation)
+
+In short: 
+1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
+2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
+
+
+Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+
+
 
 ## Additional Properties of a Module Controller
 
