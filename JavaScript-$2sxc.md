@@ -89,44 +89,97 @@ A 2sxc-module can contain many [2sxc-content-blocks since version 8.4][content-b
 As mentioned above, you never need to work with this, it's included for completeness. Since the now recommended method to initialized $2sxc is not with the moduleId but with a DOM-node, that call will automatically resolve everything correctly. 
  
 
-## Initialization of the $2sxc(...)
+## Initialization of the $2sxc for a Module
 Basically there are three initializers:
 
 1. `$2sxc(DomNode)` - recommended
 2. `$2sxc(moduleId)` - oldest way, very common
-3. `$2sxc(moduleId, contentBlockId)` - a special version for [internal use only](#Module-Instances-and-Content-Blocks)
+3. `$2sxc(moduleId, contentBlockId)` - a special version for [internal use only](#module-instances-and-content-blocks)
 
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
+### The recommended DOM-Node Initializer
+We recommend the *DOM-Node syntax*, because in that mode $2sxc will go up through the DOM-tree and find the module it's in (or the content-block), and auto-configure itself. What's nice about this is that this method works without any server-side support (which you need for the other methods). 
 
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
+```
+todo
+```
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+### The Classic ModuleId method
+In this method, you need to get the ModuleId from somewhere, usually provided by the server-side template. In a Token-Template you would use `[Module:ModuleId]` and in a Razor-Template it's `@Dnn.Module.ModuleID` (large "ID"). 
+
+The previous code in Tokens would be like:
+```JavaScript
+$(function () {
+    var sxc = $2sxc([Module:ModuleId]);
+    alert("edit mode: " + sxc.isEditMode());
+})
+```
+
+And the same code in Razor would be like: 
+```JavaScript
+$(function () {
+    var sxc = $2sxc(@Dnn.Module.ModuleID);
+    alert("edit mode: " + sxc.isEditMode());
+})
+```
+
+There's also a JS use case, for example one used in the TimeLineJS, where a jQuery find all timeline modules on a page and initializes them, thereby retrieving the ModuleID from a DOM element, which contains the (server-fed) module-id. If you're interested, here's the [Token-template](https://github.com/2sic/app-timelinejs/blob/master/Timeline.html#L6) and here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
+
+
+## Working with the Template-Data-Object
+TODO - must document more about...
+
+1. The data object and how-to use, probably using the example of TimeLineJS
+2. Using the load-event, reload, and the "one" event
+3. The structure of the returned data
+
+Short note: The data is loaded using jQuery and when it's returned and processed, a callback will be executed. This is different from modern promise-implementations but easy to use anyhow. We haven't changed this, because it's trivial and we don't want to break existing code. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+## Working with App WebAPIs
+TODO - must document more about
+
+1. The webApi properties, with get, post, delete, put
+2. the getActionUrl which auto-maps calls to the correct path
+
+Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+## Additional Properties of a Module Controller
+
+TODO - must document more about properties like
+
+1. isLoaded, lastRefresh, etc.
+2. that these are all internal-use and not guaranteed to stay stable in future versions
+
+_Till we find time to document more, please consult the [source][source]_
+
+## Additional properties of the $2sxc Controller
+
+TODO: document the properties, mention that they won't be stable in future versions
+
+_Till we find time to document more, please consult the [source][source]_
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
+* [TimelineJS][TimeLineJS]
+* all the JS-apps including AngularJS in the [app-catalog][catalog]
 
 More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in 2sxc 04.00
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [F12]: http://2sxc.org/en/blog/post/debugging-javascript-errors-with-a-modern-browser-and-f12-(200)
 [asset-optimization]: http://2sxc.org/en/Docs-Manuals/CSS-and-JS
 [content-blocks]: http://2sxc.org/en/blog/post/designing-articles-with-inner-content-blocks-new-in-8-4-like-modules-inside-modules
-
-
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[TimeLineJS]: http://2sxc.org/en/apps/app/timelinejs-app-for-dnn-dotnetnuke
+[catalog]: http://2sxc.org/en/apps
+[source]: https://github.com/2sic/2sxc/blob/master/Js/2sxc.api.js
