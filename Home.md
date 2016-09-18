@@ -21,7 +21,7 @@ it also include instructions how to export/import data, working with the image r
 5. URL and REST API for retrieving / changing data (todo)
 5. ADAM - the Automatic Digital Asset Manager (todo)
 6. JavaScript APIs (todo)
-  5. JavaScript with $2sxc (todo)
+  5. JavaScript with [$2sxc](JavaScript-$2sxc) (todo)
   6. Angular and 2sxc with 2sxc4ng (todo)
   7. Knockout and 2sxc (todo)
   8. jQuery with 2sxc (todo)

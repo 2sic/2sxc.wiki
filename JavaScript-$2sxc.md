@@ -94,7 +94,7 @@ Basically there are three initializers:
 
 1. `$2sxc(DomNode)` - recommended
 2. `$2sxc(moduleId)` - oldest way, very common
-3. `$2sxc(moduleId, contentBlockId)` - a special version for ]internal use only](#Module-Instances-and-Content-Blocks)
+3. `$2sxc(moduleId, contentBlockId)` - a special version for [internal use only](#Module-Instances-and-Content-Blocks)
 
 ## Notes and Clarifications
 [//]: # "just add your special cases etc. here"
