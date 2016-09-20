@@ -21,16 +21,15 @@ One exception is if your script wants to interact with the edit-mode, then you a
 Always follow these three steps
 
 1. *add a script-tag* to include the 2sxc.api.min.js - usually  
-`<script type="text/javascript" src="/DesktopModules/ToSIC_SexyContent/Js/2sxc.api.min.js" data-enableoptimizations="true"></script>`
+`<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="true"></script>`
 2. *call the `$2sxc(...)` constructor* to get a sxc-controller for your module (as each module on the page will have an own $2sxc controller)
 3. *access the API-commands* of the sxc-controller
 
 Here's a simple example of a template-file:
 
 ```HTML
-<script src="/DesktopModules/ToSIC_SexyContent/Js/2sxc.api.min.js" 
-    type="text/javascript" data-enableoptimizations="true">
-</script>
+<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" 
+    data-enableoptimizations="true"></script></script>
 <script>
     $(function () {
         var modId = 17;
