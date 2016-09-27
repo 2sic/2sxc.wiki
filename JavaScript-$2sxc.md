@@ -40,6 +40,7 @@ Here's a simple example of a template-file:
 ```
 
 The code above shows
+
 1. how to include the api-file in the best way, [minified and optimized][asset-optimization] (so it will be picked up by the client-dependency framework)
 2. how the sxc-object is resolved
 3. how to ask if we're in edit-mode
@@ -98,8 +99,28 @@ Basically there are three initializers:
 ### The recommended DOM-Node Initializer
 We recommend the *DOM-Node syntax*, because in that mode $2sxc will go up through the DOM-tree and find the module it's in (or the content-block), and auto-configure itself. What's nice about this is that this method works without any server-side support (which you need for the other methods). 
 
+```javascript
+var x = $(".myApp");    // get ANY dom element inside this 2sxc app 
+
+var sxc1 = $2sxc(x);    // use it
+
+// one liner example
+var sxc2 = $2sxc($("#SomeNodeInThePage"));
 ```
-todo
+
+Note that the simple example above assumes, that there is only one item on the page, but there can often be more. So you'll usually need to do something like this
+
+```javascript
+// pseudo code
+foreach(var gal in ...) {  // loop through all DOMs of this template
+    initGallery(gal);
+}
+...
+function initGallery(galTag) {
+    var sxc = $2sxc(galTag);
+    ...
+}
+
 ```
 
 ### The Classic ModuleId method

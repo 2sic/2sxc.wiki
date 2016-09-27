@@ -93,7 +93,7 @@ As of now there are only limited stying functions:
 This happens automatically, if a surrounding HTML-tag has a class "sc-element". [more...][float-toolbar]
 
 ## What Really Happens with the toolbar
-As previously noted, the toolbar actually puts some html/js into the page, which the javascript `$2sxc` object will pick up and work with. Quite a lot happens on the client, and that will be documented some other day. Here just the short version:
+As previously noted, the toolbar actually puts some html/js into the page, which the javascript [$2sxc][$2sxc] object will pick up and work with. Quite a lot happens on the client, and that will be documented some other day. Here just the short version:
 
 1. js runs, picks up Toolbars
 2. jc reviews DOM to see what context it's in (either the module-instance or an inner-content)
@@ -149,4 +149,4 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 [actions-source]: https://github.com/2sic/2sxc/blob/master/src/inpage/2sxc._actions.js
 [template-content-data]: http://2sxc.org/en/blog/post/12-differences-when-templating-data-instead-of-content
 [float-toolbar]: http://2sxc.org/en/Docs-Manuals/Feature/feature/2875
-
+[$2sxc]: JavaScript-$2sxc
