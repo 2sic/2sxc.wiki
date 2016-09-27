@@ -47,51 +47,26 @@ The `Edit`-object is always available in all Razor-templates and either...
     2. without a content-item, but then needs to know what it's targeting (like the content-type)
 2. Or creates Context-Information for other edit-functionality with `Edit.ContextAttributes(...)` (this is advanced, and currently only needed for [inner-content][inner-content])
 
-## Working with Toolbars
+## Using Edit.Toolbar
 Read more on [Razor Edit.Toolbar](Razor-Edit.Toolbar).
 
-
-
-## Using ContextAttributes
-These context-attributes enhance an HTML-tag, so that buttons inside that tag can be in a different context than the original context. 
-
-Here's a common example: imagine you have a 2sxc-instance (a module showing 2sxc-data) and all the buttons there know the App-ID, the Zone, the Content-Type etc. Inside this module, you can have multiple items but they all still work well in the original context (all items are in the same app, so an edit-dialog will also know the AppId). 
+## Using Edit.ContextAttributes
+Read more on [Razor Edit.ContextAttributes](Razor-ContextAttributes) 
 
 ## Notes and Clarifications
 ### Object and Interfaces
-Basically the Edit-Object is of type `ToSic.SexyContent.Edit.InPageEditingSystem.IInPageEditingSystem`. 
-
-### Enforced Parameter Naming
-To promote long term API stability, we require all parameters except for the first content-item `target` to be named when used. 
-
-```html
-<!-- this will work -->
-@Edit.Toolbar(target: postItem, actions: "add,edit,more")
-@Edit.Toolbar(postItem, actions: "add")
-
-<!-- this won't work -->
-@Edit.Toolbar(postItem, "add")
-
-<!-- this will work -->
-@Edit.Toolbar(actions: "new", contentType: "BlogPost")
-
-<!-- this won't -->
-@Edit.Toolbar("new", "BlogPost")
-```
+The Edit-Object is of type `ToSic.SexyContent.Edit.InPageEditingSystem.IInPageEditingSystem`. 
 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+...
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* [Blog App](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
