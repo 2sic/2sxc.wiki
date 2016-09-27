@@ -69,9 +69,6 @@ To promote long term API stability, we require all parameters except for the fir
 You should find some code examples in this demo App
 * [Blog App](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke)
 
-More links: [Description of the feature on 2sxc docs]
-
-todo
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
@@ -84,5 +81,3 @@ todo
 [DynamicEntity]: Dynamic-Entity
 [actions-source]: https://github.com/2sic/2sxc/blob/master/src/inpage/2sxc._actions.js
 [template-content-data]: http://2sxc.org/en/blog/post/12-differences-when-templating-data-instead-of-content
-[float-toolbar]: http://2sxc.org/en/Docs-Manuals/Feature/feature/2875
-
