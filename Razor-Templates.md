@@ -11,8 +11,8 @@ _no example provided yet_
 1.  Content ([DynamicEntity][DynamicEntity]) - primary and often the only content-item in the [Data][Data] for this template
 1.  [Data][Data] (IDataSource)- this object gives you all the data which was meant to be used by this Templates
 1.  Dnn - the common Dnn object providing page, module, user information
-1.  Edit - helper providing you with various edit-functionality like `Toolbar(...)`
-1.  Link - helper to generate links, according to the DNN-environment configuration
+1.  [Edit](Razor-Edit) - helper providing you with various edit-functionality like `Toolbar(...)`
+1.  [Link](Razor-Link) - helper to generate links, according to the DNN-environment configuration
 1.  ~~List~~ - old, use `Data["Default"]` instead for more consistant programming style
 1.  ListContent ([DynamicEntity][DynamicEntity]) - the header data if the template expects to be a list
 1.  ~~ListPresentation~~ - old - use `ListContent.Presentation` instead for more consistant programming style
