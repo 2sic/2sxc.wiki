@@ -29,14 +29,14 @@ The loop iterates through all tags with the `@foreach(var tag in AsDynamic(App.D
 
 ## How it works
 [//]: # "Some explanations on the functionality"
-Whenever a 2sxc-instance is created to render a page or to deliver JSON data, the `App` object is created and prepared to deliver everything you need. It's very performant, because it doesn't actually get any data or run any Queries unless these are accessed. 
+Whenever a 2sxc-instance is created to render a page or to deliver JSON data, the `App` object is created and prepared to deliver everything you need. It's very performant, because it doesn't actually get any data or run any queries unless these are accessed. 
 
-## All App Properties
+## App Properties
 The app-object uses the `IApp` interface ([see code][iapp]) has the following simple properties:
 
-1. `AppId` number, current App ID
+1. `AppId` number, current App id
 1. `AppGuid` guid, internal use global id
-1. `Configuration` [DynamicEntity][DynamicEntity], contains the content-item with the app-description, version etc.
+1. `Configuration` [DynamicEntity][DynamicEntity], contains the [configuration content-item][app-configuration]
 1. `Data` IAppData, to access all App-data (see below)
 1. `Folder` string, storage folder name in portal/#/2sxc/...
 1. `Hidden` bool, info if the app cannot be selected in the UIs
@@ -72,7 +72,7 @@ In addition to giving access to all entities in this app, you can also create, e
 
 You can read more about this in the [App Data API Feature][app-data-api]
 
-## Using App Queries App.Query
+## Using App Queries (App.Query)
 The queries you create in the app-configuration dialogs can do many things like filter certain items, order them and more. You will often just connect them to a template and visualize the result, by you can also use it in your code. Here's how:
 
 ```html
@@ -117,8 +117,7 @@ As you can see, the `HeadingsDecorators` or `DisclaimerPage` are best placed in 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* ...
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
@@ -132,8 +131,9 @@ More links:
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in 2sxc 05.05
+1. Stable since 2sxc 06.00
+2. Data-API was introduced in 2sxc 06.05
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
@@ -142,3 +142,4 @@ More links:
 [DynamicEntity]:Dynamic-Entity
 [linq]: https://msdn.microsoft.com/en-us/library/mt693024.aspx
 [app-data-api]: http://2sxc.org/en/Docs-Manuals/Feature/feature/3360
+[app-configuration]: http://2sxc.org/en/Docs-Manuals/Feature/feature/8182
