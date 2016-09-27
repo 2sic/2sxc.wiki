@@ -53,6 +53,7 @@ of course there's always quite a bit more to it, like auto-caching, but you usua
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
+* you should also read about [DataSources](DotNet-DataSource)
 * To dive deeper, you must check the [EAV code][eav-core-code]
 * ...or the [DataSource code](eav-datasource-code)
 
