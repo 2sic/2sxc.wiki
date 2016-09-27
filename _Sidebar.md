@@ -19,3 +19,4 @@ work-in-progress
 * [Razor Templates](Razor-Templates)
 ...
 * [Data in Template](Data-In-Instance)
+* [Edit helper in Razor](Razor-Edit)
