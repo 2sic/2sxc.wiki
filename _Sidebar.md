@@ -15,7 +15,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 ## API Reference
 work-in-progress
-* [Dynamic Entity](Dynamic-Entity)
+* [Dynamic Entity](DotNet-DynamicEntity)
 * [Razor Templates](Razor-Templates)
 ...
 * [@Data in Razor](Razor-Data)

@@ -22,7 +22,7 @@ In all Razor-templates and also the web-api files, the `Data` object is already 
 ```
 * the foreach will loop through all items of the data in the _Stream_ **Default** - read more about streams below
 * the var post is the inner variable containing the current item
-* the AsDynamic will ensure that the items we're working with are easy to code with, because they are [Dynamic Entities](Dynamic-Entity)
+* the AsDynamic will ensure that the items we're working with are easy to code with, because they are [Dynamic Entities](DotNet-DynamicEntity)
 
 ## The Streams in a Data Object
 The data object can have multiple _Streams_, each containing a list of items. In most cases you'll just have the _Default_ stream, which you can access using `Data["Default"]`. 
