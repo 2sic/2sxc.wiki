@@ -18,6 +18,6 @@ work-in-progress
 * [Dynamic Entity](Dynamic-Entity)
 * [Razor Templates](Razor-Templates)
 ...
-* [Data in Template](Data-In-Instance)
-* [@Edit helper in Razor](Razor-Edit)
-* [@Link helper in Razor](Razor-Link)
+* [@Data in Razor](Razor-Data)
+* [@Edit in Razor](Razor-Edit)
+* [@Link in Razor](Razor-Link)

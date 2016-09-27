@@ -39,4 +39,4 @@ Note that this is an older feature and many things this does can also be done us
 [InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
 [CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
 [DynamicEntity]:Dynamic-Entity
-[Data]:Data-In-Instance
+[Data]:Razor-Data
