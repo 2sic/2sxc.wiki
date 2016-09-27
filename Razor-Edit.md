@@ -51,7 +51,7 @@ The `Edit`-object is always available in all Razor-templates and either...
 Read more on [Razor Edit.Toolbar](Razor-Edit.Toolbar).
 
 ## Using Edit.ContextAttributes
-Read more on [Razor Edit.ContextAttributes](Razor-ContextAttributes) 
+Read more on [Razor Edit.ContextAttributes](Razor-Edit.ContextAttributes) 
 
 ## Notes and Clarifications
 ### Object and Interfaces
