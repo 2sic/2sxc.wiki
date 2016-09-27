@@ -15,7 +15,7 @@ it also include instructions how to export/import data, working with the image r
   1. [C# API in a normal Razor Template](Razor-Templates) 
   2. Core Objects like [App](Razor-App), [Data](Razor-Data), [Edit](Razor-Edit), [Link](Razor-Link)
   2. [Dynamic Entities](Dynamic-Entity) (DynamicEntity / AsDynamic)
-  2. IEntity - the complex data object for advanced use cases (todo)
+  2. [IEntity](DotNet-Entity) - the complex data object for advanced use cases
   2. Querying Data and Data Sources with code and LINQ (todo)
   2. [WebService API](WebApi) to create your own web services in your apps (todo)
 5. URL and REST API for retrieving / changing data (todo)
