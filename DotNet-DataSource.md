@@ -38,7 +38,7 @@ In your Razor-templates you'll usually work with these three sources:
 
 Please read more about these in links. 
 
-## Creating DataSources in C#/Razor Code
+## Creating DataSource Objects in C#/Razor Code
 Sometimes you want to have full control over what a DataSource does or what parameters it's using. This is easy: 
 
 ```c#
@@ -50,7 +50,7 @@ allAuthors.TypeName = "Authors";
 var authors = allAuthors["Default"]; 
 ``` 
 
-##  Creating a Query in Code by Chaining Data sources
+##  Creating a Query in Code by Piping / Chaining Data sources
 What the visual-designer does is configure how DataSources are attached, mapping their in/out streams and adding parameters. 
 
 You can also do this in code, but it's fairly advanced. You would usually want to do this, if you want to use a filter or something, but need to provide parameters which aren't available in the Visual Query Designer. Here's a simple example:
@@ -105,5 +105,5 @@ Maybe you want to create an XML DataSource or a DNN-Users DataSource. This is ea
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [eav-core-code]: https://github.com/2sic/eav-server/tree/master/ToSic.Eav.Core 
-[blog-custom-ds]: (http://2sxc.org/en/blog/post/new-2sxc7-create-your-own-custom-datasource-for-visual-query)
+[blog-custom-ds]: http://2sxc.org/en/blog/post/new-2sxc7-create-your-own-custom-datasource-for-visual-query
 [app-ds-code]: http://2sxc.org/en/apps/app/tutorial-use-a-custom-developed-datasource
