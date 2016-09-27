@@ -170,6 +170,7 @@ _Till we find time to document more, please consult the [source][source]_
 Todo: must document more about this
 
 In short: 
+
 1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
 2. for the path-parameter, use a path starting with `app-query/[queryname]` - 2sxc will take care of all the path resolutions if the path starts with `app-query/` 
 
@@ -180,6 +181,7 @@ _Till we find time to document more, please consult the [source][source]_
 TODO - must document more about what the web-apis are (link to more documentation)
 
 In short: 
+
 1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
 2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
 
