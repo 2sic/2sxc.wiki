@@ -23,11 +23,12 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
 
 ## JavaScript API Documentation - huge TODO
-6. JavaScript APIs (todo)
-  5. JavaScript with [$2sxc](JavaScript-$2sxc) (todo)
-  6. Angular and 2sxc with 2sxc4ng (todo)
-  7. Knockout and 2sxc (todo)
-  8. jQuery with 2sxc (todo)
+
+5. JavaScript with [$2sxc](JavaScript-$2sxc) (todo)
+6. Angular and 2sxc with 2sxc4ng (todo)
+6. React and 2sxc
+7. Knockout and 2sxc (todo)
+8. jQuery with 2sxc (todo)
 
 ## More API Documentation - huge TODO
 5. URL and REST API for retrieving / changing data (todo)
