@@ -4,7 +4,7 @@
 [//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
 [//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
 
-# Helper: @Edit Object in Razor / .net
+# Edit / @Edit Object in Razor / .net
 [//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
 ## Purpose / Description

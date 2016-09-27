@@ -12,8 +12,8 @@ it also include instructions how to export/import data, working with the image r
 
 ## API Documentation - huge TODO
 4. C# .net API Documentations - work in progress (todo)
-  1. [C# API in a normal Razor Template](Razor-Templates) (todo)
-  2. Core Objects like App, [Data](Razor-Data), [Edit](Razor-Edit), [Link](Razor-Link) (todo)
+  1. [C# API in a normal Razor Template](Razor-Templates) 
+  2. Core Objects like [App](Razor-App), [Data](Razor-Data), [Edit](Razor-Edit), [Link](Razor-Link)
   2. [Dynamic Entities](Dynamic-Entity) (DynamicEntity / AsDynamic)
   2. IEntity - the complex data object for advanced use cases (todo)
   2. Querying Data and Data Sources with code and LINQ (todo)
