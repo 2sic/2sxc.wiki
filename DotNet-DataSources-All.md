@@ -38,7 +38,7 @@ This is explained in the [DataSource documentation](DotNet-DataSource).
 ## All Public DataSources
 These are all the data sources which are either provided in the default installation of 2sxc, or which are available for you to install (manually). 
 
-{"gitdown": "assets/dotnet/all-data-sources.html"}
+{"gitdown": "Razor-Data"}
 
 ## Notes and Clarifications
 [//]: # "just add your special cases etc. here"
