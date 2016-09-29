@@ -48,95 +48,94 @@ These are all the data sources which are either provided in the default installa
 
 
 
-
-<table border="0" cellpadding="0" cellspacing="0" width="780" style="border-collapse:
- collapse;table-layout:fixed;width:586pt">
- <colgroup><col width="158" style="mso-width-source:userset;mso-width-alt:5778;width:119pt">
+<table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
+ collapse;table-layout:fixed;width:488pt">
+ <colgroup><col width="130" style="mso-width-source:userset;mso-width-alt:4754;width:98pt">
  <col width="84" style="mso-width-source:userset;mso-width-alt:3072;width:63pt">
- <col width="538" style="mso-width-source:userset;mso-width-alt:19675;width:404pt">
+ <col width="436" style="mso-width-source:userset;mso-width-alt:15945;width:327pt">
  </colgroup><tbody><tr height="20" style="height:15.0pt">
-  <td height="20" class="xl6722490" align="left" width="158" style="height:15.0pt;
-  width:119pt;font-size:11.0pt;color:black;font-weight:700;text-decoration:
-  none;text-underline-style:none;text-line-through:none;font-family:Calibri;
+  <td height="20" class="xl6722490" align="left" width="130" style="height:15.0pt;
+  width:98pt;font-size:11.0pt;color:black;font-weight:700;text-decoration:none;
+  text-underline-style:none;text-line-through:none;font-family:Calibri;
   border-top:.5pt solid black;border-right:none;border-bottom:.5pt solid black;
-  border-left:none">DataSource Name</td>
+  border-left:none">Data Source</td>
   <td class="xl6722490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:700;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:.5pt solid black;
   border-right:none;border-bottom:.5pt solid black;border-left:none">Purpose</td>
-  <td class="xl6722490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6722490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:700;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:.5pt solid black;
-  border-right:none;border-bottom:.5pt solid black;border-left:none">Descrption
+  border-right:none;border-bottom:.5pt solid black;border-left:none">Description
   and Full Name</td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/App.cs">App</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Organize</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Provides each content-type on the out-stream, so that you can
   use ds["any-type-name"] as if there was a table for each
   type.<br>
-    &gt; ToSic.Eav.DataSources.App</td>
+    <font class="font522490">ToSic.Eav.DataSources.App</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/AttributeFilter.cs">AttributeFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Modify Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Removes properties on the
   entities, typically before you stream it to JSON, so that only the fields you
   want are transmitted .<br>
-    &gt; ToSic.Eav.DataSources.AttributeFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.AttributeFilter</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">CsvDataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Lets you read a CSV file and provide the data as Entities for
   further use.<br>
-    &gt; ToSic.Eav.DataSources.CsvDataSource</td>
+    <font class="font522490">ToSic.Eav.DataSources.CsvDataSource</font></td>
  </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+ <tr height="80" style="height:60.0pt">
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DataTableDataSource.cs">DataTable
   DataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Lets you convert a .net DataTable
   object into a DataSource. This is great for when you find it easier to
   generate a DataTable, and this will auto-provide it as a stream.<br>
-    &gt; ToSic.Eav.DataSources.DataTableDataSource</td>
+    <font class="font522490">ToSic.Eav.DataSources.DataTableDataSource</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DeferredPipelineQuery.cs">Deferred
   Pipeline Query</a></td>
@@ -144,93 +143,93 @@ These are all the data sources which are either provided in the default installa
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">This is used internally, because it will auto-generate an
   entire query-pipeline from configuration and query it, but only if
   accessed.<br>
-    &gt; ToSic.Eav.DataSources.DeferredPipelineQuery</td>
+    <font class="font522490">ToSic.Eav.DataSources.DeferredPipelineQuery</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityIdFilter.cs">EntityIdFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Return only 0, 1 or more items
   which fit the IDs in the string provided.<br>
-    &gt; ToSic.Eav.DataSources.EntityIdFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.EntityIdFilter</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityTypeFilter.cs">EntityTypeFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Returns only items which are of a certain content-type.<br>
-    &gt; ToSic.Eav.DataSources.EntityTypeFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.EntityTypeFilter</font></td>
  </tr>
  <tr height="80" style="height:60.0pt">
-  <td height="80" class="xl6522490" align="left" width="158" style="height:60.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/OwnerFilter.cs">OwnerFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Returns only items which are
   "owned" = created by a specific person. Great for tools where the
   users have their own data / registrations which they can still modify.<br>
-    &gt; ToSic.Eav.DataSources.OwnerFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.OwnerFilter</font></td>
  </tr>
  <tr height="80" style="height:60.0pt">
-  <td height="80" class="xl6522490" align="left" width="158" style="height:60.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Paging.cs">Paging</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Special</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Returns only a specific amount of items after skiping another
   amount; also provides a stream telling you how many items / pages are in the
   stream, to let you assemble a pager UI element<br>
-    &gt; ToSic.Eav.DataSources.Paging</td>
+    <font class="font522490">ToSic.Eav.DataSources.Paging</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PassThrough.cs">PassThrough</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">This data source doesn't actually
   do anything - it just lets the data on the in to the out. For internal and
   testing stuff. <br>
-    &gt; ToSic.Eav.DataSources.PassThrough</td>
+    <font class="font522490">ToSic.Eav.DataSources.PassThrough</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ExternalDataDataSource.cs">ExternalData
   DataSource</a></td>
@@ -238,235 +237,240 @@ These are all the data sources which are either provided in the default installa
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">This is a base-class for all kinds of external data sources
   (like Csv…) because it provides more information related to enabling cachning
   etc.<br>
-    &gt; ToSic.Eav.DataSources.ExternalDataDataSource</td>
+    <font class="font522490">ToSic.Eav.DataSources.ExternalDataDataSource</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/BaseDataSource.cs">BaseDataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">This is just the very bottom base
   class.<br>
-    &gt; ToSic.Eav.DataSources.BaseDataSource</td>
+    <font class="font522490">ToSic.Eav.DataSources.BaseDataSource</font></td>
  </tr>
  <tr height="100" style="height:75.0pt">
-  <td height="100" class="xl6522490" align="left" width="158" style="height:75.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="100" class="xl6522490" align="left" width="130" style="height:75.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PublishingFilter.cs">PublishingFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">This is part of the "Unpublished-Data" concept. Since
   each item could be either published or draft, this helps you show the correct
   ones for the current user based on his edit-rights. It's automatically in the
   default pipeline, unless you explicitly don't want it. <br>
-    &gt; ToSic.Eav.DataSources.PublishingFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.PublishingFilter</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/RelationshipFilter.cs">RelationshipFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">This helps you find items which
   are related to another item - like "All Books by Author Daniel
   Mettler"<br>
-    &gt; ToSic.Eav.DataSources.RelationshipFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.RelationshipFilter</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/SqlDataSource.cs">SqlDataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">This lets you get data from any SQL data base. It also has
   powerful script-injection protection, so messy parameters won't hurt
   it.<br>
-    &gt; ToSic.Eav.DataSources.SqlDataSource</td>
+    <font class="font522490">ToSic.Eav.DataSources.SqlDataSource</font></td>
  </tr>
  <tr height="80" style="height:60.0pt">
-  <td height="80" class="xl6522490" align="left" width="158" style="height:60.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/StreamFallback.cs">StreamFallback</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Choose Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Use this to choose from multiple
   in-streams which data to show. It will use all the in-streams sorted A-Z, and
   return the first stream which can deliver data. The remaining streams will
   not be queried. <br>
-    &gt; ToSic.Eav.DataSources.StreamFallback</td>
+    <font class="font522490">ToSic.Eav.DataSources.StreamFallback</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Filter</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Returns all items where a specified property matches the
   filter. Very powerfull, with filters like contains, between, etc.<br>
-    &gt; ToSic.Eav.DataSources.ValueFilter</td>
+    <font class="font522490">ToSic.Eav.DataSources.ValueFilter</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueSort.cs">ValueSort</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Sort</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Sorts the items in the stream
   asc/desc based on a property. <br>
-    &gt; ToSic.Eav.DataSources.ValueSort</td>
+    <font class="font522490">ToSic.Eav.DataSources.ValueSort</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/CacheAllStreams.cs">CacheAllStreams</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Caching</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Every stream on this "In" are also available on the
   "Out" but cached a certain amount of time or till the upstream
   source is invalidated. <br>
-    &gt; ToSic.Eav.DataSources.Caches.CacheAllStreams</td>
+    <font class="font522490">ToSic.Eav.DataSources.Caches.CacheAllStreams</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/BaseCache.cs">BaseCache</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">The base class for all system
   caches (QuickCache, FarmCache, etc.)<br>
-    &gt; ToSic.Eav.DataSources.Caches.BaseCache</td>
+    <font class="font522490">ToSic.Eav.DataSources.Caches.BaseCache</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/QuickCache.cs">QuickCache</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">The quick and simple cache used by default internally.<br>
-    &gt; ToSic.Eav.DataSources.Caches.QuickCache</td>
+    <font class="font522490">ToSic.Eav.DataSources.Caches.QuickCache</font></td>
  </tr>
- <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+ <tr height="60" style="height:45.0pt">
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">DnnFormAndList</a></td>
+  Calibri"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn
+  FormAndList</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Will let you access Form-And-List
   aka UDT (Universal Data Table) data.<br>
-    &gt; ToSic.SexyContent.Environment.Dnn7.DataSources.DnnFormAndList</td>
+    <font class="font522490">ToSic.SexyContent.Environment.Dnn7.<br>
+    DataSources.DnnFormAndList</font></td>
  </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+ <tr height="80" style="height:60.0pt">
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnSqlDataSource.cs">DnnSqlDataSource</a></td>
+  Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnSqlDataSource.cs">DnnSql
+  DataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">SqlDataSource with predefines the DB to be the DNN-DB and
   nothing else, based on the SqlDataSource<br>
-    &gt; ToSic.SexyContent.Environment.Dnn7.DataSources.DnnSqlDataSource</td>
+    <font class="font522490">ToSic.SexyContent.Environment.Dnn7.<br>
+    DataSources.DnnSqlDataSource</font></td>
  </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+ <tr height="80" style="height:60.0pt">
+  <td height="80" class="xl6522490" align="left" width="130" style="height:60.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri"><a href="https://github.com/2sic/2sxc/blob/master/SexyContent/DataSources/ModuleDataSource.cs">ModuleDataSource</a></td>
+  Calibri"><a href="https://github.com/2sic/2sxc/blob/master/SexyContent/DataSources/ModuleDataSource.cs">Module
+  DataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Will get the content-items
   assigned to a DNN-Module. This is used internally on each view, but can also
   be used when using module-data to configure a query. <br>
-    &gt; ToSic.SexyContent.DataSources.ModuleDataSource</td>
+    <font class="font522490">ToSic.SexyContent.DataSources.ModuleDataSource</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="158" style="height:45.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/2sxc/blob/master/SexyContent/DataSources/ViewDataSource.cs">ViewDataSource</a></td>
   <td class="xl6622490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">internal use</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">This is technically just the target of a pipeline, which is
   then routed to the Razor/Token View. Basically just does a full pass-through.
   <br>
-    &gt; ToSic.SexyContent.DataSources.ViewDataSource</td>
+    <font class="font522490">ToSic.SexyContent.DataSources.ViewDataSource</font></td>
  </tr>
- <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="158" style="height:30.0pt;
-  width:119pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+ <tr height="60" style="height:45.0pt">
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
   Calibri;border-top:none;border-right:none;border-bottom:.5pt solid black;
   border-left:none"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnUserProfileDataSource.cs">DnnUserProfile
@@ -475,23 +479,22 @@ These are all the data sources which are either provided in the default installa
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:none;border-right:none;
   border-bottom:.5pt solid black;border-left:none">Get Data</td>
-  <td class="xl6622490" align="left" width="538" style="width:404pt;font-size:11.0pt;
+  <td class="xl6622490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:none;border-right:none;
   border-bottom:.5pt solid black;border-left:none">Get DNN users and profiles
   to create user directories, details-pages etc.<br>
-    &gt;
-  ToSic.SexyContent.Environment.Dnn7.DataSources.DnnUserProfileDataSource</td>
+    <font class="font522490">ToSic.SexyContent.Environment.Dnn7.<br>
+    DataSources.DnnUserProfileDataSource</font></td>
  </tr>
  <!--[if supportMisalignedColumns]-->
  <tr height="0" style="display:none">
-  <td width="158" style="width:119pt"></td>
+  <td width="130" style="width:98pt"></td>
   <td width="84" style="width:63pt"></td>
-  <td width="538" style="width:404pt"></td>
+  <td width="436" style="width:327pt"></td>
  </tr>
  <!--[endif]-->
 </tbody></table>
-
 
 
 
