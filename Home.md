@@ -23,15 +23,16 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 2. [IEntity](DotNet-Entity) - the complex data object for advanced use cases
 1. [DataSource](DotNet-DataSource) and [DataStream](DotNet-DataStream), the core concept for data read/processing/delivery
   1. [List of all DataSource Objects](DotNet-DataSources-All)
-2. Querying Data and Data Sources with code and LINQ (todo)
-2. [WebService API](WebApi) to create your own web services in your apps (todo)
+  2. Querying Data and Data Sources with code and LINQ (TODO)
+2. [WebService API](WebApi) to create your own web services in your apps (TODO)
 1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
 
-## JavaScript API Documentation - huge TODO
+## JavaScript API Documentation - TODO
 
-5. JavaScript with [$2sxc](JavaScript-$2sxc) (todo)
-6. Angular and 2sxc with 2sxc4ng (todo)
-6. React and 2sxc
+5. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO: 50% done)
+6. Angular 1 and 2sxc with 2sxc4ng (TODO)
+6. Angular 2 and 2sxc (todo)
+6. React and 2sxc (todo)
 7. Knockout and 2sxc (todo)
 8. jQuery with 2sxc (todo)
 
