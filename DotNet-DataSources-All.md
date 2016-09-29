@@ -500,14 +500,13 @@ These are all the data sources which are either provided in the default installa
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* ...
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
+* ...
 
 More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
 
