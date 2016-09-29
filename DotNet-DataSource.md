@@ -12,12 +12,41 @@ There are many data-sources, and most of them will...
 
 So DataSources can be joined together to do amazing things, like
 
-1. a `CsvDataSource` can read a CSV-file...
+1. a `CsvDataSource` can read a CSV-file and provide the data as a stream on Entities on `csvDs["Default"]`...
 2. ...and pipe the result it to a `CacheDataSource` which caches the data for x-minutes
 3. ...then pipe it to a `ValueFilterDataSource`, which only shows the items where the _Country_ matches the Url-parameters _country_
 4. ...then pipe it to a ValueSortDataSource, ordering it by _LastName_ and then _FirstName_
 5. ...then pipe it to _another_ `CacheDataSource` so that this common filter/sort combination will be kept for 5 minutes
 6. and then the result can be used in a Template or streamed as JSON to a JavaScript SPA.
+
+## Understanding Data-Flow between DataSource Objects
+Each DataSource has a list of out-streams available on the `.Out["StreamName"]` property, but usually access directly just with the `DataSourceName["StreamName"]`. This is what also happens when you use the [Data](Razor-Data) object and write `foreach(var item in Data["Default"])`. 
+
+Aside from consuming data in your your template, most data-sources will simply offer the Out-Stream to other DataSources for further processing. Technically it's mapped like this:
+
+* `Cache.Out["Default"]` > `ContentTypeFilter.In["Default"]`
+* ... then some magic happens inside the `ContentTypeFilter`
+* ... then the `ContentTypeFilter.Out["Default"]` has the resulting items, which can again be used as an In on another DataSource, or simply used in your template
+
+Most DataSources will only have one In-stream and one Out-stream, but this is very variable depending on your need. 
+
+## Understanding Configuration of Each DataSource Object
+When you're using the visual query designer, the configuration created is saved as an Entity (aka Content-Item) which must be injected into the DataSource configuration automatically. But when you use the object is your code, your code must be able to provide other values. But how does this work?
+
+This explanation is just background in case you run into some issues: 
+
+1. Each DataSource object has a property called `Configuration` which is a dictionary containing all configuration properties the data source will care about. For example, the `EntityIdFilter` has a Configuration with only one property which is called `EntityIds`. 
+2. The each property is first initialized with a Token-Template. For example, the CsvDataSource has a  
+`Configuration.Add(DelimiterKey, "[Settings:Delimiter||\t]");`  
+which says that the delimiter should come from the Settings-Entity field `Delimiter` and if not provided, fall back to `\t` (which is a tab character)
+3. For the programmer who wants to set a number or whatever, this would be fairly unreliable to access from outside, so the DataSource should also have a real property which internally also modifies the dictionary. For example, the CsvDataSource has a string-property `Delimiter` which internally will get/set the in the Configuration dictionary.  
+3. When the DataSource is first _sucked_ from, which happens when something tries to access the Out-Property, it will automatically run a token-engine to resolve the values, then run whatever action the data-source wants.
+
+So how does each scenario work out?
+
+1. If the programmer overwrote the `Delimiter` property, then internally the `Configuration["Delimiter"]` is now not a token any more, but instead just a character like `,`. So the token-engine won't change anything. 
+1. If the programmer didn't do anything but the [visual query][vqd] engine gave a settings-entity to the system, then the token is resolved and whatever the user entered is used. 
+1. if the neither the programmer nor the user provided settings, then the token-engine will resolve to the fallback and use the `\t` as was defined.
 
 ## Common Use Cases of DataSource in C# Code 
 
@@ -107,3 +136,4 @@ Maybe you want to create an XML DataSource or a DNN-Users DataSource. This is ea
 [eav-core-code]: https://github.com/2sic/eav-server/tree/master/ToSic.Eav.Core 
 [blog-custom-ds]: http://2sxc.org/en/blog/post/new-2sxc7-create-your-own-custom-datasource-for-visual-query
 [app-ds-code]: http://2sxc.org/en/apps/app/tutorial-use-a-custom-developed-datasource
+[vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer
