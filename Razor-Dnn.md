@@ -207,12 +207,12 @@ The `@Dnn.User` is of the type [UserInfo](user-info). It has the following prope
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [Blog App](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke)
+* ...
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc 8.4
+1. Introduced in 2sxc 1.0
 2. 
 
 [//]: # "This is a comment - for those who have never seen this"
