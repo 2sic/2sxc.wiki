@@ -81,11 +81,20 @@ The actions can be a combination of known button-names. Here's the current [Java
 ## More About the Prefill
 Basically this is a .net object which will be serialized to JSON and used to prefill a new item. Usually you'll just create a new, anonymous object like `new { Title = "xyz", Date = ... }`.
 
-TODO: get some examples with prefilling
-* a text value
+example
+```cs
+@Edit.Toolbar(actions: "new", 
+  contentType: "${10:BlogPost}", 
+  prefill: new { Title = "Hello", Color = "red" } )
+```
+
+TODO: get more examples with prefilling
 * a page-id
 * a related entity (like a category)
 * a date
+
+### Limitations in Prefil as of 08.05
+* adding multiple related entities in the same field (like prefilling multiple categories) isn't supported yet
 
 ## Styling the Toolbar
 As of now there are only limited stying functions: 

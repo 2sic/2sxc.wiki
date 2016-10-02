@@ -17,6 +17,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 2. Core Objects:
   1. [App](Razor-App)
   2. [Data](Razor-Data)
+  2. [Dnn](Razor-Dnn)
   3. [Edit](Razor-Edit)
   4. [Link](Razor-Link)
 2. [Dynamic Entities](DotNet-DynamicEntity) (DynamicEntity / AsDynamic)

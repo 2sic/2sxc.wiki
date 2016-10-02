@@ -18,7 +18,8 @@ work-in-progress
 * [Dynamic Entity](DotNet-DynamicEntity)
 * [Razor Templates](Razor-Templates)
 ...
+* [@App in Razor](Razor-App)
 * [@Data in Razor](Razor-Data)
+* [@Dnn in Razor](Razor-Dnn)
 * [@Edit in Razor](Razor-Edit)
 * [@Link in Razor](Razor-Link)
-* [@App in Razor](Razor-App)
