@@ -47,7 +47,7 @@ The main things that the _dynamic entity_ does for you, are
 _note:_ this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item. 
 4. **Toolbar** - the default toolbar for this content-item.  
 _note:_ for more control you should use `Edit.Toolbar(...)` instead, which is the recommended way to create toolbars since 2sxc 8.4
-1. _AnyProperty_ any normal property of the content-item can be accessd directly. It's correctly .net typed (string, etc.)
+1. **_AnyProperty_** any normal property of the content-item can be accessd directly. It's correctly .net typed (string, etc.)
 
 The following Methods exist on all dynamic entities
 
