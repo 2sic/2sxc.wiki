@@ -48,15 +48,38 @@ Internally, a lot will happen to actually turn that into a real, usually floatin
 2. it will then pass it to a toolbar creator which will either create a standard-list of buttons, or a custom one
 3. the resulting buttons/links will be placed in `<li>` items and added to the `<ul>` tag
 
-But you could also do a whole lot more, and more custom (2sxc 8.6.0 beta)
+But you could also do a whole lot more, and custom stuff (2sxc 8.6.0 beta)
 
 ```html
 <ul class="sc-menu" data-toolbar='{
-    groups: [
-
+    "groups": [
+        {
+            "name": "my default list",
+            "buttons": "edit,add,more"
+        },
+        {
+            "name": "list buttons",
+            "buttons: "sort,moveup,movedown,more"
+        },
+        {
+            "name": "really advanced stuff",
+            "buttons": [
+                "app",
+                "zone",
+                {
+                    "command":{ 
+                        "action": "custom",
+                        "customCode": "alert(\'hello\')"
+                    }
+                    "icon": "icon-sxc-bomb"
+                },
+                "more"
+            ]
+        }
     ],
-    defaults: {
-
+    "defaults": {
+        "entityId": 740,
+        "contentType": "BlogPost"
     }
     }'></ul>
 ```
