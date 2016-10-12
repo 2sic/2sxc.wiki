@@ -46,20 +46,25 @@ Every action in the UI is a command, and for it to run, it must know a few thing
     }
 ```
 
-Commands are always alone, but a toolbar can show many buttons for this. The full syntax for a button would be:
+Commands are standalone, but a toolbar can show many buttons for this. The full syntax for a button would be:
 
 ```javascript
 
-    // the full syntax
+    // the object as used internally
     var newButton = {
-        icon: "icon-sxc-plus",  // optional, as it will be looked up if missing
         command: {
             action: "new",
             contentType: "BlogPost"
-        }
+        },
+        // all this is optional
+        icon: "icon-sxc-plus",      // if missing, is auto-retrieved
+        classes: "",                // for additional decoration of the  <a> tag
+        title: "this is a button",  // a text which will also be checked for translation
+        dynamicClasses: undefined,  // could be a function that adds more classes
+        showCondition: true         // true by default
     }
 
-    // and the semi-shorthand (which internally will be expanded to the above)
+    // and a shorthand (which internally will be expanded to the above)
     var newButtonQuick = {
         action: "new",
         contentType: "BlogPost"
@@ -85,7 +90,7 @@ now many buttons can be combined into an array of buttons
         }
     ]
 
-    // or the more compact form
+    // or the most compact form
     var buttonsShort = [
         action: "new,edit,add",
         defaults: {

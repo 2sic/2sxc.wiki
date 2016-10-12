@@ -55,3 +55,8 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
   2. React and Flex with 2sxc
 
 etc.
+
+## Beta documentation for 2sxc 8.6
+* [js actions](JavaScript-Edit-Commands)
+* [js toolbars](JavaScript-Toolbars-and-Buttons)
+* [html toolbars](Html-Toolbars-and-Buttons)
