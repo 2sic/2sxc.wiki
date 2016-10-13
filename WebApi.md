@@ -37,7 +37,7 @@ The custom controller **DemoController** must have the same name as the file and
 * [ValidateAntiForgeryToken] ensures that a security token from the cookies is validated before the mehod is invoked
 You can implement any other methods.
 
-This custom controller can be called with JavaScript and the **2sxc4ng** API like this: 
+The custom controller can be called with JavaScript and the 2sxc4ng API like this: 
 
 ```JavaScript
    return $http.get("app-api/Demo/Get").then(function (result) {
@@ -45,29 +45,19 @@ This custom controller can be called with JavaScript and the **2sxc4ng** API lik
    });
 ```
 
-The **2sxc4ng** API ensures that the GET request is send to the correct url.
+The 2sxc4ng API ensures that the GET request is send to the correct url /DesktopModules/2sxc/API/app-api/Demo/Get.
 
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
+## Notes
+* Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)
+* **Sxc.Serializer.Prepare(...)** converts the object returned by App.Data["MyData"].List to a dynamic object
 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
-[//]: About get methods and access levels 
-
-## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
-You should find some code examples in this demo App
-* todo
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/docs)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in 2sxc 06.05
-2. 
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
