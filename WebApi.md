@@ -1,40 +1,48 @@
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
-# Asp.net WebAPI in 2sxc
+# ASP.net WebAPI in 2sxc
 ## Purpose / Description
-You can create your own custom WebAPI in 2sxc to allow external systems 
-(mostly javascripts in the browser) to interact with your server. 
-The setup builds upon the ASP.net WebAPI and the DNN WebAPI, and 
-simply enhances it a bit to automate the initial wiring/bootstrapping, and to ensure that the C# code is syntactically similar to the Razor code. 
+You can create your own custom WebAPI in 2sxc to allow external systems to interact with your server. 
+The setup builds upon the ASP.net WebAPI and DNN WebAPI. It enhances the bootstrapping, and provides you the syntactical goodies in C# known from Razor. 
 
 ## How to use
-All your WebAPIs are C# files stored in a special folder called **api**. They have to end with **...Controller.cs** as is the convention in asp.net. 
-
-As of now, the documentation here is incomplete. Read more in the [existing documentation](http://2sxc.org/en/Docs-Manuals/Feature/feature/3361). 
-
-
-## the rest is not documented yet
-
-todo
+All your WebAPIs are C# files stored in a special folder called **api**. They have to end with **...Controller.cs** as is the convention in ASP.net. A simple file named **DemoController.cs** could look like the following:
 
 ```c#
-    // Some Code
+   using DotNetNuke.Security;
+   using DotNetNuke.Web.Api;
+   using ToSic.SexyContent.WebApi;
+   using System;
+   using System.Collections.Generic;
+   using System.Linq;
+   using System.Net.Http;
+   using System.Web.Http;
 
+   public class DemoController : SxcApiController
+   {
+	[HttpGet]
+	[DnnModuleAuthorize(AccessLevel = SecurityAccessLevel.Anonymous)]
+	[ValidateAntiForgeryToken]
+	public object Get()
+	{
+		return new
+		{ 
+			Data = Sxc.Serializer.Prepare(App.Data["MyData"].List)
+		};
+	}
+   }
 ```
 
+Our custom controller must extend the **SxcApiController** controller. It has one **Get** method that returns all items of the **MyData** data type. Note that the **Get** method is decorated with some attributes:
+* [HttGet] defines that the method must by invoked by the HTTP GET method
+* [DnnModuleAuthorize(AccessLevel = ...)] defines the permission a invoker must have (in our case none)
+* [ValidateAntiForgeryToken] ensures that a token from the cookies is validated before the mehod is invoked
 
-todo: using it in JS
+The custom controller can be called from JavaScript and with the **2sxc4ng** API like this: 
 
-```javascript
-    // maybe more code
-
+```JavaScript
+   return $http.get("app-api/Demo/Get").then(function (result) {
+         // return results.data.Data; 
+   });
 ```
-
-todo: using it in AngularJS
 
 More explanations 
 
