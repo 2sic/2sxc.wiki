@@ -51,9 +51,6 @@ The 2sxc4ng API ensures that the GET request is send to the correct url /Desktop
 * Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)
 * **Sxc.Serializer.Prepare(...)** converts the object returned by App.Data["MyData"].List to a dynamic and serializable object
 
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
