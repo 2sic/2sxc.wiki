@@ -1,10 +1,10 @@
 # ASP.net WebAPI in 2sxc
 ## Purpose / Description
-You can create your own custom WebAPI in 2sxc to allow external systems to interact with your server. 
-The setup builds upon the ASP.net WebAPI and DNN WebAPI. It enhances the bootstrapping, and provides you the syntactical goodies in C# known from Razor. 
+You can create your own custom WebAPI in 2sxc to allow external systems to interact with your data. 
+The setup builds upon the ASP.net and DNN WebAPI. It enhances the bootstrapping and provides you the syntactical 2sxc goodies in C# known from Razor. 
 
 ## How to use
-All your WebAPIs are C# files saved in a special folder called **api**. The folder must be in your 2sxc app root, and the files have to end with **...Controller.cs**, as is the convention in ASP.net. A file named **DemoController.cs** could look like:
+All your WebAPIs are C# files saved in the special folder called **api**. The folder must be in root of your 2sxc app, and the files have to end with **...Controller.cs** (this is a convention in ASP.net). A file named **DemoController.cs** could look like the following:
 
 ```c#
    using DotNetNuke.Security;
@@ -31,10 +31,11 @@ All your WebAPIs are C# files saved in a special folder called **api**. The fold
    }
 ```
 
-Our custom controller **DemoController** must have the same name as the file, and extends the **SxcApiController** controller. It has one method that returns all items of the **MyData** data type. Note that the method is decorated with some attributes:
+The custom controller **DemoController** must have the same name as the file and extends the **SxcApiController** controller. It has a method returning all items of the **MyData** data type. The method is decorated with several attributes:
 * [HttGet] defines that the method must be invoked with HTTP GET
 * [DnnModuleAuthorize(AccessLevel = ...)] defines the permission an invoker must have
 * [ValidateAntiForgeryToken] ensures that a security token from the cookies is validated before the mehod is invoked
+You can implement any other methods.
 
 This custom controller can be called with JavaScript and the **2sxc4ng** API like this: 
 
