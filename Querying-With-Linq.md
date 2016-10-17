@@ -75,6 +75,6 @@ Find index of a specific element in the list.
     var items = AsDynamic(Data["Default"]);
 }
 @foreach(var item in items) {
-    <h1>Item number @items.IndexOf(item)</h1> @* contains the index of item *@
+    <h1>Item number @items.IndexOf(item)</h1>
 }
 ```
