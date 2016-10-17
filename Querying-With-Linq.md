@@ -40,11 +40,41 @@ items = items.OrderBy(p => p.Name);
 ```
 
 ## First / Last
+Get first or last element of the list.
+```C#
+var items = AsDynamic(Data["Default"]);
+var first = items.First(); // contains the first element
+var last = items.Last(); // contains the last element
+```
 
 ## Select
+Transform list into a new list, selecting only specified field(s).
+```C#
+var items = AsDynamic(Data["Default"]);
+var names = items.Select(p => p.Name); // names is a list of all names
+```
 
-## Take
+## Take / Skip
+Paging functions: Take only n elements, skip m elements
+```C#
+var items = AsDynamic(Data["Default"]);
+items = items.Skip(10).Take(10); // Skips the first 10 elements and select only 10 
+```
 
 ## Count
+Count number of elements in a list.
+```C#
+var items = AsDynamic(Data["Default"]);
+var count = items.Count(); // contains the number of elements in the list
+```
 
 ## IndexOf
+Find index of a specific element in the list.
+```C#
+@{
+    var items = AsDynamic(Data["Default"]);
+}
+@foreach(var item in items) {
+    <h1>Item number @items.IndexOf(item)</h1> @* contains the index of item *@
+}
+```
