@@ -1,33 +1,23 @@
-# work in progress for 2sxc 08.06.00 beta
+# WIP (work in progress) for 2sxc 08.06.00
 
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
-# JavaScript: CMS UI Actions / Edit Actions
-[//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
+# JavaScript: Command List
 
 ## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
-Whenever you press a button in the edit-ui, a edit-command is handled by the javascript layer. These commands always call an **Action**
+Whenever you press a button in the edit-ui, a edit-command is handled by the javascript layer. Here you'll find a list of available commands.
 
-Note that you don't usually need to know this. These are fairly advanced use cases. 
+_Note: You rarely need to know this. These are fairly advanced use cases._ 
 
 ## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
-
-In most cases you don't have to even think about this, because the hover-buttons will automatically build the [command](JavaScript-Edit-Command) as needed and thereby execute an **action**. But there are cases where you may want to do so yourself - for example with very custom buttons or if you want to automate something. 
+In most cases you don't have to even think about this, because the hover-buttons will automatically build and call the **[command](JavaScript-Edit-Command)**. But there are cases where you may want to do so yourself - for example with very custom buttons or if you want to automate something. 
 
 To see how you could use them, you should
 * read about [commands](JavaScript-Edit-Command)
-* read about Toolbars todo
+* read about Toolbars TODO
 
 
 ## All Actions & Parameters
 
-A command is always a call to start an action. To understand more, check out the [source code][actionsjs]. These are the currently available actions and their parameters:
+To understand the internals, check out the [source code][actionsjs]. These are the currently available actions and their parameters:
 
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
  collapse;table-layout:fixed;width:488pt">
