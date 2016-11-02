@@ -1,16 +1,8 @@
 # WIP (work in progress) for 2sxc 08.06.00
 
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
 # JavaScript: Toolbars and Buttons
-[//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
 ## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
 When a user is logged on and has edit permissions, he should see buttons to edit his content or perform other actions. This is all done in HTML / JavaScript.
 
 ## How to use
@@ -36,17 +28,17 @@ var toolbarHtml = $2sxc(740).manage.getToolbar({
 
 The following terms help you understand what we're doing:
 
-1. 2sxc has many [actions](JavaScript-Edit-Actions), which are these terms like `new`, `edit` etc. and can be run using a command.
-2. a [command](JavaScript-Edit-Commands) is an order to execute an action with the necessary parameters like  
+1. 2sxc has many [commands](JavaScript-Edit-Commands) like `new`, `edit` etc. ready to be run
+2. you **run** a [command](JavaScript-Edit-Commands) with the necessary parameters like  
 `command = { action: 'new', contentType: 'BlogPost'};`
-3. a **button** will run such a command when clicked, but for it to work, the button must have the command ready, including the necessary parameters. Technically a button is like  
-`btn = { command: { action: "...", ...}, icon: "...", ... };`
-4. a **button group** is basically an array of buttons, plus some shared specs like  
-`group = [ { command: ...}, { command: ...}, { }, { }];`
-5. a **toolbar** is technically a list of _button groups_ and again some shared specs / defaults, like  
+3. a **button** will run such a command when clicked, but for it to work, the button must have the command ready, including the necessary parameters. A button is defined like  
+`btn = { command: { action: "...", ...}, icon: "...", ... };`  
+4. a **button group** is an array of buttons, plus some shared specs like  
+`group = { buttons: [ { command: ...}, { }, { }], defaults: {...}, ... };`
+5. a **toolbar** is an array of _button groups_ and again some shared specs / defaults, like  
 `toolbar = { groups: [ ... ], defaults: ...};`
 
-The real object tree of a toolbar is fairly sophisticated, and in most cases you can use shorthands which will be expanded internally before use. So you'll write
+The full object tree of a toolbar is fairly sophisticated, and in most cases you can use shorthands which will be expanded internally before use. So you'll write
 
 ```javascript
 // this is what you would normally write
