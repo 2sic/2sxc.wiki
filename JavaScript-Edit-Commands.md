@@ -428,4 +428,4 @@ You should find some code examples in this demo App
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[example]: https://github.com/2sic/2sxc/blob/master/src/inpage/actions/2sxc._actions.js
+[actionsjs]: https://github.com/2sic/2sxc/blob/master/src/inpage/actions/2sxc._actions.js
