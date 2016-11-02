@@ -72,7 +72,7 @@ Every action in the UI is a command, and for it to run, it must know a few thing
     }
 ```
 
-## All Actions & Parameters
+## All Commands & Parameters
 
 To understand the internals, check out the [source code][actionsjs]. These are the currently available actions and their parameters:
 

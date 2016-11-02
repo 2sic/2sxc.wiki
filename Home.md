@@ -58,6 +58,5 @@ etc.
 
 ## Beta documentation for 2sxc 8.6
 * [js commands](JavaScript-Edit-Commands)
-* [js commands list](JavaScript-Edit-Commands)
 * [js toolbars](JavaScript-Toolbars-and-Buttons)
 * [html toolbars](Html-Toolbars-and-Buttons)

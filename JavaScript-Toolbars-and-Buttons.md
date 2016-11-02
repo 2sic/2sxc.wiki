@@ -1,4 +1,4 @@
-# work in progress for 2sxc 08.06.00 beta
+# WIP (work in progress) for 2sxc 08.06.00
 
 [//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
 
