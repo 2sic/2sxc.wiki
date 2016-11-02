@@ -40,7 +40,28 @@ var btn = {
 The above example shows all than can currently be configured one a button. 
 
 ## Some functioning code
-You may wonder how to actually use this. Here's an example:
+You may wonder how to actually use this. Here's an JSON example:
+
+```html
+<p class="sc-element">
+    mouse over this to see inline-json version
+    <ul class="sc-menu" data-toolbar='[{
+            "command": { 
+                "action": "new",
+                "contentType": "Category"
+            },
+            "title": "create Category"
+        }, {
+            "command": { 
+                "action": "new",
+                "contentType": "Author"
+            },
+            "title": "create Author"
+    }]'></ul>
+</p>
+```
+
+Here's a more sophisticated (but also more reusable) example:
 
 ```html
 <p class="sc-element">
