@@ -60,4 +60,5 @@ etc.
 * [js commands](JavaScript-Edit-Commands)
 * [js toolbars](JavaScript-Toolbars-and-Buttons)
 * [html toolbars](Html-Toolbars-and-Buttons)
+* [html button](Html-Toolbars-Button)
 * [js custom commands](Html-Toolbars-Custom-Code)

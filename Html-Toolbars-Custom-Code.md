@@ -1,6 +1,6 @@
 # WIP (work in progress) for 2sxc 08.06.00
 
-# TODO JavaScript: Custom Commands in a Toolbar
+# TODO Html: Buttons with Custom Code in a Toolbar
 
 ## Purpose / Description
 In some cases you want to add buttons to a toolbar, which run custom JavaScript code. 
