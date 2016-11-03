@@ -1,27 +1,19 @@
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
-# JavaScript: The $2sxc object
-[//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
+# JS: The $2sxc Controller
 
 ## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
 The $2sxc-object is the core JavaScript object helping you to access data of your view or WebAPIs of your 2sxc-App. 
 
-You (mainly) need this, if you need the view-data as an asyc-JS call. 
+You (mainly) need this, if you need the view-data as an asyc-JS call, wish to work with REST calls or want to have more control over the edit-experience with custom buttons etc. 
+
 So if your JS in your view only manipulates the DOM or stuff already in the HTML, you usually don't need this. 
-One exception is if your script wants to interact with the edit-mode, then you also need $2sxc.
 
 ## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
-
 Always follow these three steps
 
 1. *add a script-tag* to include the 2sxc.api.min.js - usually  
-`<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="true"></script>`
+`<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="true"></script>`  
+_note 1: in edit-mode this is included automatically_  
+_note 2: always use lower-case paths and the minified version_
 2. *call the `$2sxc(...)` constructor* to get a sxc-controller for your module (as each module on the page will have an own $2sxc controller)
 3. *access the API-commands* of the sxc-controller
 
@@ -46,80 +38,46 @@ The code above shows
 3. how to ask if we're in edit-mode
 
 What's missing is that the moduleId is usually dynamic, so you can't hardwire it into your JS code. 
-To solve this, there are a few different ways to get the right moduleID, explained in the section Initialization [todo].
+To solve this, there are a few different ways to get the right moduleID, explained in the next section _Initialization_.
 
-## Important Features explained
 
-### Including the $2sxc API JavaScript File
-Basically each template that needs the file should include it, to be sure it's always there when needed. 
-If done incorrectly, this won't cause problems, because various features ensure you're safe:
-
-1. if the file is included multiple times, it will only execute once
-2. if the file is included [minified][asset-optimization] and unminified, it too will only be executed once
-3. if you need to debug the JS for whatever reason with [F12 in the browser][F12] a sourcemap is included
-4. for more advanced debuging, just include the unminified version
-
-Note that the entire code is packed in an IIFE, so the only global variable created is the `$2sxc`.
-
-### Everything is Cached
-We optimized for just about every thinkable situation, so the $2sxc will build a controller-object for a module, 
-but following calls to it will use the cached information. Example:
-
-```javascript
-
-var sxc = $2sxc(42); // initial call, will build controller for Module 42
-var sxc2 = $2sxc(42); // second call, will use cached controller
-var sxc3 = $2sxc(domNodeInsideTheModule42); // another call, will also used cached controller
-
-```
-
-### Metadata Needed by $2sxc to Work
-The $2sxc object needs a few pieces of information to work properly, which are stored in a JSON in the HTML. 
-So the Module-DIV-Tag is actually enhanced with additional pieces of information. 
-This structure is open and easy to read, but the structure can change from time to time, 
-so don't read/rely on that JSON, use the $2sxc to access any information. 
-
-There are even situations where additional metadata in inserted into the HTML rendered by your template. This has to do with inner-content (see next section) and the same "don't rely on the JSON" applies. 
-
-### Module-Instances and Content-Blocks
-This is a very advanced topic, so if you're new - just skip this. Also if you use content-blocks you don't need to understand this, it's just included for completeness. 
-
-A 2sxc-module can contain many [2sxc-content-blocks since version 8.4][content-blocks] because an item could have independent, inner content-blocks. Because of this, the controller may need an additional parameter, so instead of `$2sxc(moduleId)` it can also use `$2sxc(moduleId, contentBlockId)`. 
-
-As mentioned above, you never need to work with this, it's included for completeness. Since the now recommended method to initialized $2sxc is not with the moduleId but with a DOM-node, that call will automatically resolve everything correctly. 
- 
 
 ## Initialization of the $2sxc for a Module
-Basically there are three initializers:
+We have three initializers:
 
 1. `$2sxc(DomNode)` - recommended
 2. `$2sxc(moduleId)` - oldest way, very common
 3. `$2sxc(moduleId, contentBlockId)` - a special version for [internal use only](#module-instances-and-content-blocks)
 
 ### The recommended DOM-Node Initializer
-We recommend the *DOM-Node syntax*, because in that mode $2sxc will go up through the DOM-tree and find the module it's in (or the content-block), and auto-configure itself. What's nice about this is that this method works without any server-side support (which you need for the other methods). 
+We recommend the *DOM-Node syntax*, because in that mode $2sxc will go up through the DOM-tree and find the module it's in (or the content-block), and auto-configure itself. What's nice about this is that this method works without any server-side support (which you need for the other methods). Here's a simple example: 
+
+```html
+<a onclick='$2sxc(this).manage.run("layout")'>layout</a>
+```
+In the above example, the dom-node is given by the current click, which puts the current `<a>` node in the `this` object.
+
+Here's a JS example 
 
 ```javascript
 var x = $(".myApp");    // get ANY dom element inside this 2sxc app 
-
 var sxc1 = $2sxc(x);    // use it
 
-// one liner example
+// the same thing in 1 line
 var sxc2 = $2sxc($("#SomeNodeInThePage"));
 ```
 
-Note that the simple example above assumes, that there is only one item on the page, but there can often be more. So you'll usually need to do something like this
+Note that the simple example above assumes that there is only one item on the page, but there can often be more. So you'll usually need to do something like this
 
 ```javascript
-// pseudo code
-foreach(var gal in ...) {  // loop through all DOMs of this template
-    initGallery(gal);
-}
-...
-function initGallery(galTag) {
-    var sxc = $2sxc(galTag);
-    ...
-}
+// note that we cannot work before the page-onready. 
+// so our code is in a $(our-code);
+$(function(){
+    $("some-jquery-selector").each(function(index, element){
+        var sxc = $2sxc(element);
+        // now do something...
+    });
+});
 
 ```
 
@@ -142,7 +100,61 @@ $(function () {
 })
 ```
 
-There's also a JS use case, for example one used in the TimeLineJS, where a jQuery find all timeline modules on a page and initializes them, thereby retrieving the ModuleID from a DOM element, which contains the (server-fed) module-id. If you're interested, here's the [Token-template](https://github.com/2sic/app-timelinejs/blob/master/Timeline.html#L6) and here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
+There's also a JS use case, for example one used in the [TimeLineJS][TimeLineJS], where a jQuery find all timeline modules on a page and initializes them, thereby retrieving the ModuleID from a DOM element, which contains the (server-fed) module-id. If you're interested, here's the [Token-template](https://github.com/2sic/app-timelinejs/blob/master/Timeline.html#L6) and here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
+
+
+
+## The API of an Initialized $2sxc(...)
+TODO
+
+* ...
+* [`manage`][manage] - to create your own buttons, toolbars or run CMS commands
+
+
+
+
+
+## Important Features explained (Technical)
+
+### Including the $2sxc API JavaScript File
+Basically each template that needs the file should include it, to be sure it's always there when needed. 
+If done incorrectly, this won't cause problems, because various features ensure you're safe:
+
+1. if the file is included multiple times, it will only execute once
+2. if the file is included [minified][asset-optimization] and unminified, it too will only be executed once
+3. if you need to debug the JS for whatever reason with [F12 in the browser][F12] a sourcemap is included
+4. for more advanced debuging, just include the unminified version
+
+Note that the entire code is packed in an IIFE, so the only global variable created is the `$2sxc`.
+
+### Everything is Cached
+We optimized for just about every thinkable situation, so the $2sxc will build a controller-object for a module, 
+but following calls to it will use the cached information. Example:
+
+```javascript
+var sxc = $2sxc(42); // initial call, will build controller for Module 42
+var sxc2 = $2sxc(42); // second call, will use cached controller
+var sxc3 = $2sxc(domNodeInsideTheModule42); // another call, will also used cached controller
+```
+
+### Metadata Needed by $2sxc to Work
+The $2sxc object needs a few pieces of information to work properly, which are stored in a JSON in the HTML. 
+So the Module-DIV-Tag is actually enhanced with additional pieces of information. 
+This structure is open and easy to read, but the structure can change from time to time, 
+so don't read/rely on that JSON, use the $2sxc to access any information. 
+
+There are even situations where additional metadata in inserted into the HTML rendered by your template. This has to do with inner-content (see next section) and the same "don't rely on the JSON" applies. 
+
+### Module-Instances and Content-Blocks
+This is a very advanced topic, so if you're new - just skip this. Also if you use content-blocks you don't need to understand this, it's just included for completeness. 
+
+A 2sxc-module can contain many [2sxc-content-blocks since version 8.4][content-blocks] because an item could have independent, inner content-blocks. Because of this, the controller may need an additional parameter, so instead of `$2sxc(moduleId)` it can also use `$2sxc(moduleId, contentBlockId)`. 
+
+As mentioned above, you never need to work with this, it's included for completeness. Since the now recommended method to initialized $2sxc is not with the moduleId but with a DOM-node, that call will automatically resolve everything correctly. 
+ 
+
+
+
 
 
 ## Working with the Template-Data-Object
@@ -230,3 +242,4 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 [TimeLineJS]: http://2sxc.org/en/apps/app/timelinejs-app-for-dnn-dotnetnuke
 [catalog]: http://2sxc.org/en/apps
 [source]: https://github.com/2sic/2sxc/blob/master/Js/2sxc.api.js
+[manage]: JavaScript-Manage-Controller

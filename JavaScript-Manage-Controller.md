@@ -1,9 +1,7 @@
-# WIP for 2sxc 8.6!
-
 # JS: Manage Everything With the `manage` Controller
 
 ## Purpose / Description
-The `manage` object helps you manage content, by providing you with information like the `isEditMode` and allowing you to `run(...)` [commands][commands] or to get [buttons or toolbars][html-toolbar]. 
+The `manage` object helps you manage content, allowing you to `run(...)` [commands][commands] or to get [buttons or toolbars][html-toolbar]. 
 
 ## How to use
 Each content-block (usually a DNN-Module) has it's own 2sxc-controller, which also gives you a prepared manage-object to work with. Here's an example
@@ -47,22 +45,19 @@ Basically the manage-property _only exists_ when the user has edit permissions, 
 ## Properties and Methods
 We try to keep APIs very light, so all the internal properties/objects are not documented and should not be used. These properties and methods can be treated as stable:
 
-* bool `.isEditMode` - true if this is editable
 * void `.run(...)` - used to run a [command][commands]
 * string `.getButton(...)` - used to generate HTML for a single button (which when pressed, runs a command) - see [buttons and toolbars][html-toolbar]
 * string `.getToolbar(...)` - used to generate HTML for a toolbar (with buttons, which run commands) - see [buttons and toolbars][html-toolbar]
 
-## Demo App and further links (TODO)
-[//]: # "Apps which provide sample code using this"
-
+## Demo App and further links
 You should find some code examples in this demo App
 * [JS Manage / Toolbar API Tutorial App][jsapp]
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc 02.00
-2. Officially released & documented for use in 2sxc 08.06
+1. Introduced in 2sxc v02.00
+2. Officially released & documented for use in 2sxc v08.06
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [commands]:JavaScript-Edit-Commands
