@@ -51,11 +51,10 @@ We try to keep APIs very light, so all the internal properties/objects are not d
 
 ## Demo App and further links
 You should find some code examples in this demo App
+
 * [JS Manage / Toolbar API Tutorial App][jsapp]
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
 1. Introduced in 2sxc v02.00
 2. Officially released & documented for use in 2sxc v08.06
 

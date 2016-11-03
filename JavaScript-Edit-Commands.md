@@ -50,29 +50,39 @@ $(function() {
 ```
 
 
+## Running a Command
+Always use the sxc-controller of a module, then access the `.manage.run(...)` method to run a command. There are 3 calls you can use:
 
-## A Command Before It Is Executed
+* `run("layout")` - for simple commands requiring only the name
+* `run("new", { contentType: "BlogPost" })` - for additional parameters
+* `run({ action: "new", contentType: "BlogPost" })` - does the same as above
+* `run(..., event)` - if you had an event like click, it's best to always include it as last parameter
+
+### Some Examples
 Every action in the UI is a command, and for it to run, it must know a few things, like
 
 ```javascript
+    var sxc = $2sxc(7523);  // get sxc for moduleId 7523
     var newCommand = {
         action: "new", 
         contentType: "BlogPost"
-    }
+    };
+    sxc.manage.run(newCommand);
 
     var editItemCommand = {
         action: "edit",
         entityId: 760
-    }
+    };
+    sxc.manage.run(editItemCommand);
 
-    var editSlot7Command = {
-        action: "edit",
+    var editSlot7Params = {
         useModuleList: true,
         sortOrder: 7
-    }
+    };
+    sxc.manage.run("edit", editSlot7Params);
 ```
 
-## All Commands & Parameters
+## All Commands & Parameters (todo - update)
 
 To understand the internals, check out the [source code][actionsjs]. These are the currently available actions and their parameters:
 
@@ -400,32 +410,15 @@ To understand the internals, check out the [source code][actionsjs]. These are t
 
 
 
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-TODO: write about...
-
-* the event which is sometimes used/needed
-* hints about using the $2sxc(...)
-
-## Read also 
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-
-* ...
-
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
 You should find some code examples in this demo App
-* ...
 
-...More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* [JS Manage / Toolbar API Tutorial App][jsapp]
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
 1. Used inside 2sxc since 01.00
 2. Official API since 2sxc 08.06
 
-[//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[actionsjs]: https://github.com/2sic/2sxc/blob/master/src/inpage/actions/2sxc._actions.js
+[actionsjs]: https://github.com/2sic/2sxc-ui/blob/master/src/inpage/commands/commands.definitions.js
+[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars

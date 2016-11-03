@@ -30,7 +30,8 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 
 ## JavaScript API Documentation - TODO
 
-5. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO: 50% done)
+5. JavaScript with [$2sxc](JavaScript-$2sxc) (60% done)
+5. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
 6. Angular 1 and 2sxc with 2sxc4ng (TODO)
 6. Angular 2 and 2sxc (todo)
 6. React and 2sxc (todo)
@@ -57,7 +58,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 etc.
 
 ## Beta documentation for 2sxc 8.6
-* [js commands](JavaScript-Edit-Commands)
+* [js commands](JavaScript-Edit-Commands) - 75% - needs update
 * [js toolbars](JavaScript-Toolbars-and-Buttons)
 * [html toolbars](Html-Toolbars-and-Buttons)
 * [html button](Html-Toolbars-Button)
