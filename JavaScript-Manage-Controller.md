@@ -56,7 +56,7 @@ We try to keep APIs very light, so all the internal properties/objects are not d
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* TODO
+* [JS Manage / Toolbar API Tutorial App][jsapp]
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
@@ -67,3 +67,4 @@ You should find some code examples in this demo App
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [commands]:JavaScript-Edit-Commands
 [html-toolbar]:Html-Toolbars-and-Buttons
+[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
