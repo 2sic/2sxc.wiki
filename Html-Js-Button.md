@@ -1,7 +1,7 @@
-# Html/JS: Toolbar Button Definition
+# Html & JS: Button Definitions
 
 ## Purpose / Description
-When you create custom buttons in a floating toolbar, you can customize quite a bit, like the icon and more. This is explained here. 
+When you create custom buttons in a floating toolbar you can customize everything including the icon and more. This is explained here. 
 
 ## How to use
 A short example of a slightly customized button definition:
@@ -110,8 +110,8 @@ Note that retrieving defaults requires the button to know which command it's for
 1. string `title` a text which is shown on mouse-over. Note that 2sxc will try to run it through the translator, so you can also use placeholders like `Toolbar.Metadata`
 1. string `classes` comma separated list of class-names like `makeRed,glowHover`
 1. function `dynamicClasses(settings)` can be used to dynamically build classes depending on the situation
-1. bool/function ~~`showCondition`~~ (API still experimental) - used to dynamically choose if this button should be shown or not
-1. bool ~~`disabled`~~ (API still experimental) would disable the click on a button. 
+1. bool/function ~~`showCondition`~~ (_API still experimental_) - used to dynamically choose if this button should be shown or not
+1. bool ~~`disabled`~~ (_API still experimental_) would disable the click on a button. 
 
 ## Demo App and further links
 You should find some code examples in this demo App
@@ -121,7 +121,6 @@ You should find some code examples in this demo App
 ## History
 
 1. Introduced in 2sxc 08.06
-2. 
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [definitions]: https://github.com/2sic/2sxc-ui/blob/master/src/inpage/commands/commands.definitions.js
