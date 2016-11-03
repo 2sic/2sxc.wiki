@@ -1,6 +1,6 @@
 # WIP for 2sxc 8.6!
 
-# JavaScript: Manage Content using JavaScript with the `manage` Object
+# JavaScript: Manage Content-Blocks With the `manage` Object
 
 ## Purpose / Description
 The `manage` object helps you manage content, by providing you with information like the `isEditMode` and allowing you to `run(...)` [commands][commands] or to get [buttons or toolbars][html-toolbar]. 
@@ -62,9 +62,9 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in 2sxc 02.00
-2. Officially released for use in 2sxc 08.06
+2. Officially released & documented for use in 2sxc 08.06
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands]:(JavaScript-Edit-Commands)
-[html-toolbar]:(Html-Toolbars-and-Buttons)
+[commands](JavaScript-Edit-Commands)
+[html-toolbar](Html-Toolbars-and-Buttons)

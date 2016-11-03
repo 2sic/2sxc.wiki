@@ -32,7 +32,7 @@ var btn = {
     command: { 
         // some command here
     },
-    icon: "con-sxc-code", 
+    icon: "icon-sxc-code", 
     title: "this is my special button", 
     classes: "redButton",
 }
