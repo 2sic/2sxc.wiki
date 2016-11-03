@@ -21,7 +21,7 @@ Here's a basic example showing a [2sxc-toolbar][TODO] with a custom code:
 }'></ul>
 
 ```
-This shows 2sxc-toolbar with 1 button, calling the [command](JavaScript-Edit-Commands) **custom** and giving it the code **customCode** which will be executed. 
+This shows 2sxc-toolbar with 1 button, calling the [command](JavaScript-Commands) **custom** and giving it the code **customCode** which will be executed. 
 
 Here's a more extensive example:
 ```html

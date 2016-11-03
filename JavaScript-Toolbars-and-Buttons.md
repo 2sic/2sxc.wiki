@@ -28,15 +28,18 @@ var toolbarHtml = $2sxc(740).manage.getToolbar({
 
 The following terms help you understand what we're doing:
 
-1. 2sxc has many [commands](JavaScript-Edit-Commands) like `new`, `edit` etc. ready to be run
-2. you **run** a [command](JavaScript-Edit-Commands) with the necessary parameters like  
+1. 2sxc has many [commands](JavaScript-Commands) like `new`, `edit` etc. which you can **run** with parameters like:  
 `command = { action: 'new', contentType: 'BlogPost'};`
-3. a **button** will run such a command when clicked, but for it to work, the button must have the command ready, including the necessary parameters. A button is defined like  
+3. a **button** will run such a command when clicked, but for it to work, the button must have the command ready, including the necessary parameters. In JavaScript a button is defined like:   
 `btn = { command: { action: "...", ...}, icon: "...", ... };`  
+and will later be converted to HTML like  
+`<a onclick='$2sxc(this).manage.run({"action": "new", "contentType": "Dummy"})'>new</a>`
 4. a **button group** is an array of buttons, plus some shared specs like  
-`group = { buttons: [ { command: ...}, { }, { }], defaults: {...}, ... };`
-5. a **toolbar** is an array of _button groups_ and again some shared specs / defaults, like  
-`toolbar = { groups: [ ... ], defaults: ...};`
+`group = { buttons: [ { command: ...}, { }, { }], defaults: {...}, ... };`  
+this will later be converted to a list of `<li>` nodes containing buttons
+5. a **toolbar** contains an array of _button groups_ and again some shared specs / defaults, like    
+`toolbar = { groups: [ ... ], defaults: ...};`  
+which will also be converted to the list of `<li>` nodes, but shows only one group at a time until the user presses a `more` button
 
 The full object tree of a toolbar is fairly sophisticated, and in most cases you can use shorthands which will be expanded internally before use. So you'll write
 
@@ -82,7 +85,7 @@ In most cases you just care about the shorthand. But in advanced cases where you
 ## Buttons and Button Configuration
 Buttons are of html, basically a `<a click="...">[some-icon]</a>`. When the button is created, it must already know what it's for, which is why the command must be prepared when the button is created. 
 
-Note also that the button is often passed around as plain text/html, which is why it can't rely on hidden variables to keep track of anything. This is why the `onclick` is so verbose, like `onclick="$2sxc(4030).manage.run({"action": "edit", "enityId": 42 })`. This is to ensure it always survives the text-round-trip. 
+Note also that the button is often passed around as plain text/html, which is why it can't rely on hidden variables to keep track of anything. This is why the `onclick` is so verbose, like `onclick="$2sxc(4030).manage.run({"action": "edit", "entityId": 42 })`. This is to ensure it always survives the text-round-trip. 
 
 This is the **full** object-structure which the button generator `getButton(...)` understands:
 
@@ -191,130 +194,22 @@ var tb2 = {
 ```
 
 
-## A Command Before It Is Executed
-Every action in the UI is a command, and for it to run, it must know a few things, like
+## Commands
+Read about [commands][commands] here. It also includes a full list of currently available commands. 
 
-```javascript
-    var newCommand = {
-        action: "new", 
-        contentType: "BlogPost"
-    }
-
-    var editItemCommand = {
-        action: "edit",
-        entityId: 760
-    }
-
-    var editSlot7Command = {
-        action: "edit",
-        useModuleList: true,
-        sortOrder: 7
-    }
-```
-
-Commands are standalone, but a toolbar can show many buttons for this. The full syntax for a button would be:
-
-```javascript
-
-    // the object as used internally
-    var newButton = {
-        command: {
-            action: "new",
-            contentType: "BlogPost"
-        },
-        // all this is optional
-        icon: "icon-sxc-plus",      // if missing, is auto-retrieved
-        classes: "",                // for additional decoration of the  <a> tag
-        title: "this is a button",  // a text which will also be checked for translation
-        dynamicClasses: undefined,  // could be a function that adds more classes
-        showCondition: true         // true by default
-    }
-
-    // and a shorthand (which internally will be expanded to the above)
-    var newButtonQuick = {
-        action: "new",
-        contentType: "BlogPost"
-    }
-
-```
-
-now many buttons can be combined into an array of buttons
-
-```javascript
-    var buttons = [
-        {
-            action: "new",
-            contentType: "BlogPost"
-        },{
-            action: "edit",
-            useModuleList: true,
-            sortOrder: 2
-        },{
-            action: "add",
-            useModuleList: true,
-            sortOrder: 2
-        }
-    ]
-
-    // or the most compact form WRONG
-    var buttonsShort = [
-        action: "new,edit,add",
-        defaults: {
-            contentType: "BlogPost",
-            useModuleList: true,
-            sortOrder: 2
-        }
-    ]
-
-```
-
-
-```html
-
-```
-
-```c#
-    // Some Code
-
-```
-Short explanation for the code
-
-```javascript
-    // maybe more code
-
-```
-More explanations 
-
-## How it works
-[//]: # "Some explanations on the functionality"
-...
-
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
-
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
 
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
 
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* [JS Manage / Toolbar API Tutorial App][jsapp]
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in 2sxc v01.00
+2. Public API since 2sxc v08.06
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[commands]:(JavaScript-Commands)
+[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
