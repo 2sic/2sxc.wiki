@@ -1,5 +1,3 @@
-# WIP (work in progress) for 2sxc 08.06.00
-
 # JS: Toolbars and Buttons
 
 ## Purpose / Description
@@ -222,6 +220,6 @@ You should find some code examples in this demo App
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands]:(JavaScript-Commands)
+[commands]:JavaScript-Commands
 [jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
-[custom-button]:(Html-Toolbars-Custom-Code)
+[custom-button]:Html-Toolbars-Custom-Code

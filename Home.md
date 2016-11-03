@@ -59,9 +59,9 @@ etc.
 
 ## Beta documentation for 2sxc 8.6
 * [js commands](JavaScript-Commands) - 90% - needs update
-* [js toolbars](JavaScript-Toolbars-and-Buttons)
+* [js toolbars](JavaScript-Toolbars-and-Buttons) - 99%
 * [js buttons]
 * [html toolbars](Html-Toolbars-and-Buttons)
-* [html button](Html-Toolbars-Button)
+* [html / js button](Html-Toolbars-Button) - 90%
 * [html custom buttons](Html-Toolbars-Custom-Code) - 99%
 * [js manage content](JavaScript-Manage-Controller) - 99%

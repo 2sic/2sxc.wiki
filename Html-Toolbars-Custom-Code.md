@@ -23,33 +23,44 @@ This shows 2sxc-toolbar with 1 button, calling the [command][commands] **custom*
 
 Here's a more extensive example:
 ```html
-<ul class="sc-menu" data-toolbar='{"groups": [
-    { "buttons": [
-        { 
-            "command": { 
-                "action": "custom", 
-                "customCode": "alert(\"custom button!\")"
+<div class="sc-element">
+    custom js action
+    <ul class="sc-menu" data-toolbar='{"groups": [
+        { "buttons": [
+            { 
+                "command": { 
+                    "action": "custom", 
+                    "customCode": "alert(\"custom button!\")"
+                },
+                "icon": "icon-sxc-code", 
+                "title": "my custom code"
+            },{
+                "command": {
+                    "action": "custom", 
+                    "customCode": "someCustomAction(settings, event, sxc);"
+                }, 
+                "icon": "icon-sxc-code", 
+                "title": "my custom code"
             },
-            "icon": "icon-sxc-code", 
-            "title": "my custom code"
-        },{
-            "command": {
-                "action": "custom", 
-                "customCode": "console.log(\"found these settings: \", settings); console.log(\"and this event: \", event); console.log(\"for this sxc: \", sxc);alert(\"check js console output\"); "
-            }, 
-            "icon": "icon-sxc-code", 
-            "title": "my custom code"
-        },
-        "layout", 
-        "more"
-    ]}, {
-        "buttons": "layout,more"
-    }
-]}'></ul>
+            "layout", 
+            "more"
+        ]}, {
+            "buttons": "layout,more"
+        }
+    ], "debug": true}'></ul>
+</div>
 
+<script>
+    function someCustomAction(settings, event, sxc) {
+        console.log("found these settings: ", settings); 
+        console.log("for this click event: ", event); 
+        console.log("in the context of this sxc: ", sxc);
+        alert("check js console output");
+    }
+</script>
 ```
 
-The above example also provides a custom icon, a title and a second button which also knows about the **event** (the click), the **settings** (like the entityId) and the **manager** (the cms).
+The above example also provides a custom icon, a title and a second button which also knows about the **event** (the click), the **settings** (like the entityId) and the **sxc** (the controller).
 
 ## How it works
 Internally, the **command** custom is meant to simply execute the code which is in the attribute `customCode`. That's all it does. 
@@ -83,4 +94,4 @@ You should find some code examples in this demo App
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands]:(JavaScript-Commands)
+[commands]:JavaScript-Commands

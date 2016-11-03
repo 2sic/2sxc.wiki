@@ -115,28 +115,13 @@ More explanations
 [//]: # "just add your special cases etc. here"
 ...
 
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
-
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
-You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* [JS Manage / Toolbar API Tutorial App](http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars)
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in 2sxc v02.00
+2. Published API for use in templates in 2sxc v08.06
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[todo]:page-name

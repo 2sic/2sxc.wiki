@@ -58,6 +58,6 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
+[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
+[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
