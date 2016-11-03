@@ -28,7 +28,7 @@ Here's a simple example of a template-file:
         var modId = 17;
         var sxc = $2sxc(modId);
         alert("edit mode: " + sxc.isEditMode());
-    })
+    });
 </script>
 ```
 
@@ -100,31 +100,30 @@ $(function () {
 })
 ```
 
-You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
+You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-TimeLineJS/blob/master/assets/scripts.js).  
 
 
-## The API of an Initialized $2sxc(...)
-TODO
+## The API of an Initialized $2sxc(...) (TODO)
 
-* `.data` - todo...
-* `.id` - the id of this sxc-controller, usually the module-id
-* ~~`.cbid`~~ - internal use
+* object `.data` - todo...
+* int `.id` - the id of this sxc-controller, usually the module-id
+* ~~int `.cbid`~~ - internal use
 * bool `.isEditMode()` - looks up if this module is editable
-* `.webApi` - todo...
-* ~~`.showDetailedHttpError`~~ internal use
-* [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands
+* object `.webApi` - todo...
+* ~~void `.showDetailedHttpError(...)`~~ internal use
+* object [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands
 
 
 
 
 ## Custom Toolbars, Buttons and Commands
-Read the [manage][manage] documentation to discover more about the `getToolbar(...)`, `getButton(...)` or `run(...)` methods which let you customize the toolbars, buttons and use other UI elements like links to do something. 
+Read the [manage][manage] documentation to discover more about the `getToolbar(...)`, `getButton(...)` or `run(...)` methods which let you customize the toolbars, buttons and use other UI elements like links to run commands like "show layout selector". 
 
 
 
 
 
-## Working with the JSON Data of the Current Module (TODO!)
+## Working with the JSON Data of the Current Module (TODO)
 
 1. The data object and how-to use, probably using the example of [TimeLineJS][TimeLineJS]
 2. Using the load-event, reload, and the "one" event
@@ -134,7 +133,7 @@ Short note: The data is loaded using jQuery and when it's returned and processed
 
 _Till we find time to document more, please consult the [source][source]_
 
-## Working with REST / HTTP Async Stuff
+## Working with REST / HTTP Async Stuff  (TODO)
 TODO - must document more about
 
 1. The `webApi` properties, with get, post, delete, put
@@ -144,7 +143,7 @@ Short note: the WebAPIs work like classic javascript promises. So not like the d
 
 _Till we find time to document more, please consult the [source][source]_
 
-## Using App-Queries with $2sxc
+## Using App-Queries with $2sxc  (TODO)
 Todo: must document more about this
 
 In short: 
@@ -155,7 +154,7 @@ In short:
 _Till we find time to document more, please consult the [source][source]_
 
 
-## Working with Custom C# App WebAPIs (TODO!)
+## Working with Custom C# App WebAPIs (TODO)
 TODO - must document more about what the web-apis are (link to more documentation)
 
 In short: 
@@ -237,7 +236,7 @@ _Till we find time to document more, please consult the [source][source]_
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [TimelineJS][TimeLineJS]
+* [TimeLineJS][TimeLineJS]
 * all the JS-apps including AngularJS in the [app-catalog][catalog]
 
 More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
