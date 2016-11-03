@@ -12,8 +12,7 @@ You need this in advanced use cases. _otherwise you don't need this_. Such advan
 
 ## How to use
 
-1. *add a script-tag* to include the 2sxc.api.min.js - usually  
-`<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="true"></script>`  
+1. *add a script-tag* to include the 2sxc.api.min.js 
 _note 1: in edit-mode this happens automatically_  
 _note 2: always use lower-case paths and the minified version_
 2. *call the `$2sxc(...)` constructor* to get a sxc-controller for your module (as each module on the page will have an own $2sxc controller)
