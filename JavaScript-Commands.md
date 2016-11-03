@@ -1,5 +1,3 @@
-# WIP (work in progress) for 2sxc 08.06.00
-
 # JavaScript: Calling Commands of the CMS
 
 ## Purpose / Description
@@ -81,6 +79,9 @@ Every action in the UI is a command, and for it to run, it must know a few thing
     };
     sxc.manage.run("edit", editSlot7Params);
 ```
+
+## Command With Custom Code
+There is a command called **custom** which is meant to be used for this. Check out the example on [Custom Code](Html-Toolbars-Custom-Code)
 
 ## All Commands & Parameters (todo - update)
 
@@ -415,10 +416,11 @@ You should find some code examples in this demo App
 
 * [JS Manage / Toolbar API Tutorial App][jsapp]
 
+[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
+
 ## History
 1. Used inside 2sxc since 01.00
 2. Official API since 2sxc 08.06
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [actionsjs]: https://github.com/2sic/2sxc-ui/blob/master/src/inpage/commands/commands.definitions.js
-[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars

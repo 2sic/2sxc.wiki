@@ -1,12 +1,10 @@
-# WIP (work in progress) for 2sxc 08.06.00
-
-# TODO Html: Buttons with Custom Code in a Toolbar
+# Html: Buttons with Custom Code in a Toolbar
 
 ## Purpose / Description
 In some cases you want to add buttons to a toolbar, which run custom JavaScript code. 
 
 ## How to use
-Here's a basic example showing a [2sxc-toolbar][TODO] with a custom code:
+Here's a basic example showing a 2sxc-toolbar with a custom code:
 
 ```html
 <ul class="sc-menu" data-toolbar='{
@@ -21,7 +19,7 @@ Here's a basic example showing a [2sxc-toolbar][TODO] with a custom code:
 }'></ul>
 
 ```
-This shows 2sxc-toolbar with 1 button, calling the [command](JavaScript-Commands) **custom** and giving it the code **customCode** which will be executed. 
+This shows 2sxc-toolbar with 1 button, calling the [command][commands] **custom** and giving it the code **customCode** which will be executed. 
 
 Here's a more extensive example:
 ```html
@@ -37,7 +35,7 @@ Here's a more extensive example:
         },{
             "command": {
                 "action": "custom", 
-                "customCode": "console.log(\"found these settings: \", settings); console.log(\"and this event: \", event); console.log(\"for this manager: \", manager);alert(\"check js console output\"); "
+                "customCode": "console.log(\"found these settings: \", settings); console.log(\"and this event: \", event); console.log(\"for this sxc: \", sxc);alert(\"check js console output\"); "
             }, 
             "icon": "icon-sxc-code", 
             "title": "my custom code"
@@ -54,35 +52,35 @@ Here's a more extensive example:
 The above example also provides a custom icon, a title and a second button which also knows about the **event** (the click), the **settings** (like the entityId) and the **manager** (the cms).
 
 ## How it works
-[//]: # "Some explanations on the functionality"
-...
+Internally, the **command** custom is meant to simply execute the code which is in the attribute `customCode`. That's all it does. 
 
 ## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
+
+### JSON Encode if using data-toolbar attribute
+If you're adding this in the HTML, then everything must be correctly JSON encoded (which isn't exactly fun). So if you plan to do that, we recommend to put most of the JS in an external file and just put the call to it in the button itself. 
+
+### More Specs On Click
+The second example shows 3 additional variables which are available inside the click event. They are
+
+* settings - these are the parameters passed in, like entityId
+* event - this is the JS event like click
+* sxc - this is the current sxc-controller - you can also access sxc.manage if you need it
+
 
 ## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* [commands][commands] 
 
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
 
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* [JS Manage / Toolbar API Tutorial App][jsapp]
+
+[jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in 2sxc v08.06
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:(Razor-SexyContentWebPage.CustomizeData)
-[InstancePurpose]:(Razor-SexyContentWebPage.InstancePurpose)
-[CustomizeSearch]:(Razor-SexyContentWebPage.CustomizeSearch)
+[commands]:(JavaScript-Commands)

@@ -63,5 +63,5 @@ etc.
 * [js buttons]
 * [html toolbars](Html-Toolbars-and-Buttons)
 * [html button](Html-Toolbars-Button)
-* [html custom buttons](Html-Toolbars-Custom-Code)
+* [html custom buttons](Html-Toolbars-Custom-Code) - 99%
 * [js manage content](JavaScript-Manage-Controller) - 99%
