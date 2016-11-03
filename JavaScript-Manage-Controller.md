@@ -1,6 +1,6 @@
 # WIP for 2sxc 8.6!
 
-# JavaScript: Manage Content-Blocks With the `manage` Object
+# JS: Manage Everything With the `manage` Controller
 
 ## Purpose / Description
 The `manage` object helps you manage content, by providing you with information like the `isEditMode` and allowing you to `run(...)` [commands][commands] or to get [buttons or toolbars][html-toolbar]. 
