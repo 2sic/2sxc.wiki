@@ -28,10 +28,15 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 2. [WebService API](WebApi) to create your own web services in your apps
 1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
 
-## JavaScript API Documentation - TODO
+## JavaScript and HTML API Documentation - TODO
 
-5. JavaScript with [$2sxc](JavaScript-$2sxc) (60% done)
-5. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
+### JavaScript and HTML Basics
+1. JavaScript with [$2sxc](JavaScript-$2sxc) (60% done)
+1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
+1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons)
+1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
+
+### Using 2sxc with Popular JS Libraries (TODO)
 6. Angular 1 and 2sxc with 2sxc4ng (TODO)
 6. Angular 2 and 2sxc (todo)
 6. React and 2sxc (todo)
@@ -58,9 +63,3 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 etc.
 
 ## Beta documentation for 2sxc 8.6
-* [js commands](Html-Js-Commands) - 90% - needs update
-* [js toolbars](JavaScript-Toolbars-and-Buttons) - 99%
-* [html toolbars](Html-Toolbars-and-Buttons) - 90%
-* [html / js button](Html-Js-Button) - 99%
-* [html custom buttons](Html-Js-Command-Custom-Code) - 99%
-* [js manage content](JavaScript-Manage-Controller) - 99%
