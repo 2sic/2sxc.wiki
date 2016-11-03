@@ -1,6 +1,6 @@
 # WIP (work in progress) for 2sxc 08.06.00
 
-# JavaScript: Toolbars and Buttons
+# JS: Toolbars and Buttons
 
 ## Purpose / Description
 When a user is logged on and has edit permissions, he should see buttons to edit his content or perform other actions. This is all done in HTML / JavaScript.
@@ -23,6 +23,13 @@ var toolbarHtml = $2sxc(740).manage.getToolbar({
     entityId: 203
 });
 ```
+
+So this is really it. There are only two commands you must know:
+
+1. `...getButton(...)`
+2. `...getToolbar(...)`
+
+The rest of the magic lies in the configuration objects which you pass into these buttons. So let's continue with that.
 
 ## A Deeper Look Inside the System
 
@@ -198,6 +205,10 @@ var tb2 = {
 Read about [commands][commands] here. It also includes a full list of currently available commands. 
 
 
+## Custom Buttons with Custom Commands
+You can easily create custom buttons with custom icons, parameters and even custom scripts. It's not well documented yet, but it's best to just look through the tutorial app below. It's also explained more in the [Html Custom Code][custom-button] 
+
+
 ## Demo App and further links
 You should find some code examples in this demo App
 
@@ -213,3 +224,4 @@ You should find some code examples in this demo App
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [commands]:(JavaScript-Commands)
 [jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
+[custom-button]:(Html-Toolbars-Custom-Code)
