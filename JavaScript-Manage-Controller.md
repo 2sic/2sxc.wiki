@@ -47,10 +47,10 @@ Basically the manage-property _only exists_ when the user has edit permissions, 
 ## Properties and Methods
 We try to keep APIs very light, so all the internal properties/objects are not documented and should not be used. These properties and methods can be treated as stable:
 
-* isEditMode (bool) - true if this is editable
-* run(...) - used to run a [command][commands]
-* getButton(...) - used to generate HTML for a single button (which when pressed, runs a command) - see [buttons and toolbars][html-toolbar]
-* getToolbar(...) - used to generate HTML for a toolbar (with buttons, which run commands) - see [buttons and toolbars][html-toolbar]
+* bool `.isEditMode` - true if this is editable
+* void `.run(...)` - used to run a [command][commands]
+* string `.getButton(...)` - used to generate HTML for a single button (which when pressed, runs a command) - see [buttons and toolbars][html-toolbar]
+* string `.getToolbar(...)` - used to generate HTML for a toolbar (with buttons, which run commands) - see [buttons and toolbars][html-toolbar]
 
 ## Demo App and further links (TODO)
 [//]: # "Apps which provide sample code using this"
