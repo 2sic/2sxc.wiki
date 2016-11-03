@@ -58,7 +58,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 etc.
 
 ## Beta documentation for 2sxc 8.6
-* [js commands](JavaScript-Commands) - 90% - needs update
+* [js commands](Html-Js-Commands) - 90% - needs update
 * [js toolbars](JavaScript-Toolbars-and-Buttons) - 99%
 * [html toolbars](Html-Toolbars-and-Buttons) - 90%
 * [html / js button](Html-Js-Button) - 99%

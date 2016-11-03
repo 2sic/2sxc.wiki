@@ -33,7 +33,7 @@ The rest of the magic lies in the configuration objects which you pass into thes
 
 The following terms help you understand what we're doing:
 
-1. 2sxc has many [commands](JavaScript-Commands) like `new`, `edit` etc. which you can **run** with parameters like:  
+1. 2sxc has many [commands](Html-Js-Commands) like `new`, `edit` etc. which you can **run** with parameters like:  
 `command = { action: 'new', contentType: 'BlogPost'};`
 3. a **button** will run such a command when clicked, but for it to work, the button must have the command ready, including the necessary parameters. In JavaScript a button is defined like:   
 `btn = { command: { action: "...", ...}, icon: "...", ... };`  
@@ -220,6 +220,6 @@ You should find some code examples in this demo App
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands]:JavaScript-Commands
+[commands]:Html-Js-Commands
 [jsapp]:http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars
 [custom-button]:Html-Js-Command-Custom-Code

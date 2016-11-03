@@ -1,4 +1,4 @@
-# Html: Buttons with Custom Code in a Toolbar
+# Html & Js: Buttons with Custom Code in a Toolbar
 
 ## Purpose / Description
 In some cases you want to add buttons to a toolbar, which run custom JavaScript code. 
@@ -94,4 +94,4 @@ You should find some code examples in this demo App
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands]:JavaScript-Commands
+[commands]:Html-Js-Commands

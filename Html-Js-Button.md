@@ -124,4 +124,4 @@ You should find some code examples in this demo App
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [definitions]: https://github.com/2sic/2sxc-ui/blob/master/src/inpage/commands/commands.definitions.js
-[commands]:JavaScript-Commands
+[commands]:Html-Js-Commands
