@@ -3,25 +3,27 @@
 ## Purpose / Description
 The $2sxc-object is the core JavaScript object helping you to access data of your view or WebAPIs of your 2sxc-App. 
 
-You (mainly) need this, if you need the view-data as an asyc-JS call, wish to work with REST calls or want to have more control over the edit-experience with custom buttons etc. 
+You need this in advanced use cases. _otherwise you don't need this_. Such advanced cases are:
 
-So if your JS in your view only manipulates the DOM or stuff already in the HTML, you usually don't need this. 
+1. When you want to use view-data as an asyc-JS call
+1. if you wish to work with WebAPI REST calls 
+1. if you want more control over the edit-experience with custom buttons etc. 
+ 
 
 ## How to use
-Always follow these three steps
 
 1. *add a script-tag* to include the 2sxc.api.min.js - usually  
 `<script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="true"></script>`  
-_note 1: in edit-mode this is included automatically_  
+_note 1: in edit-mode this happens automatically_  
 _note 2: always use lower-case paths and the minified version_
 2. *call the `$2sxc(...)` constructor* to get a sxc-controller for your module (as each module on the page will have an own $2sxc controller)
-3. *access the API-commands* of the sxc-controller
+3. *work with the API* of the sxc-controller
 
 Here's a simple example of a template-file:
 
 ```HTML
 <script type="text/javascript" src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" 
-    data-enableoptimizations="true"></script></script>
+    data-enableoptimizations="true"></script>
 <script>
     $(function () {
         var modId = 17;
@@ -37,8 +39,7 @@ The code above shows
 2. how the sxc-object is resolved
 3. how to ask if we're in edit-mode
 
-What's missing is that the moduleId is usually dynamic, so you can't hardwire it into your JS code. 
-To solve this, there are a few different ways to get the right moduleID, explained in the next section _Initialization_.
+The moduleId is usually dynamic, so you can't hardwire it with `var modId = 17` into your JS code. This is explained in the next section _Initialization_.
 
 
 
@@ -47,9 +48,9 @@ We have three initializers:
 
 1. `$2sxc(DomNode)` - recommended
 2. `$2sxc(moduleId)` - oldest way, very common
-3. `$2sxc(moduleId, contentBlockId)` - a special version for [internal use only](#module-instances-and-content-blocks)
+3. ~~`$2sxc(moduleId, contentBlockId)`~~ - a special version for [internal use only](#module-instances-and-content-blocks)
 
-### The recommended DOM-Node Initializer
+### The Recommended HTML/DOM-Node Initializer
 We recommend the *DOM-Node syntax*, because in that mode $2sxc will go up through the DOM-tree and find the module it's in (or the content-block), and auto-configure itself. What's nice about this is that this method works without any server-side support (which you need for the other methods). Here's a simple example: 
 
 ```html
@@ -100,25 +101,85 @@ $(function () {
 })
 ```
 
-There's also a JS use case, for example one used in the [TimeLineJS][TimeLineJS], where a jQuery find all timeline modules on a page and initializes them, thereby retrieving the ModuleID from a DOM element, which contains the (server-fed) module-id. If you're interested, here's the [Token-template](https://github.com/2sic/app-timelinejs/blob/master/Timeline.html#L6) and here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
-
+You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-timelinejs/blob/master/assets/scripts.js).  
 
 
 ## The API of an Initialized $2sxc(...)
 TODO
 
-* ...
-* [`manage`][manage] - to create your own buttons, toolbars or run CMS commands
+* `.data` - todo...
+* `.id` - the id of this sxc-controller, usually the module-id
+* ~~`.cbid`~~ - internal use
+* bool `.isEditMode()` - looks up if this module is editable
+* `.webApi` - todo...
+* ~~`.showDetailedHttpError`~~ internal use
+* [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands
+
+
+
+
+## Custom Toolbars, Buttons and Commands
+Read the [manage][manage] documentation to discover more about the `getToolbar(...)`, `getButton(...)` or `run(...)` methods which let you customize the toolbars, buttons and use other UI elements like links to do something. 
 
 
 
 
 
-## Important Features explained (Technical)
+## Working with the JSON Data of the Current Module (TODO!)
+
+1. The data object and how-to use, probably using the example of [TimeLineJS][TimeLineJS]
+2. Using the load-event, reload, and the "one" event
+3. The structure of the returned data
+
+Short note: The data is loaded using jQuery and when it's returned and processed, a callback will be executed. This is different from modern promise-implementations but easy to use anyhow. We haven't changed this, because it's trivial and we don't want to break existing code. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+## Working with REST / HTTP Async Stuff
+TODO - must document more about
+
+1. The `webApi` properties, with get, post, delete, put
+2. the `getActionUrl` which auto-maps calls to the correct path
+
+Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+## Using App-Queries with $2sxc
+Todo: must document more about this
+
+In short: 
+
+1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
+2. for the path-parameter, use a path starting with `app-query/[queryname]` - 2sxc will take care of all the path resolutions if the path starts with `app-query/` 
+
+_Till we find time to document more, please consult the [source][source]_
+
+
+## Working with Custom C# App WebAPIs (TODO!)
+TODO - must document more about what the web-apis are (link to more documentation)
+
+In short: 
+
+1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
+2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
+
+
+Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
+
+_Till we find time to document more, please consult the [source][source]_
+
+
+
+
+
+
+
+
+## Technical Features Explained
 
 ### Including the $2sxc API JavaScript File
-Basically each template that needs the file should include it, to be sure it's always there when needed. 
-If done incorrectly, this won't cause problems, because various features ensure you're safe:
+Each template that needs the $2sxc-file when not logged in must include it, to be sure it's always there when needed. Note that we've included various features to prevent duplicate execution. 
 
 1. if the file is included multiple times, it will only execute once
 2. if the file is included [minified][asset-optimization] and unminified, it too will only be executed once
@@ -154,53 +215,6 @@ As mentioned above, you never need to work with this, it's included for complete
  
 
 
-
-
-
-## Working with the Template-Data-Object
-TODO - must document more about...
-
-1. The data object and how-to use, probably using the example of TimeLineJS
-2. Using the load-event, reload, and the "one" event
-3. The structure of the returned data
-
-Short note: The data is loaded using jQuery and when it's returned and processed, a callback will be executed. This is different from modern promise-implementations but easy to use anyhow. We haven't changed this, because it's trivial and we don't want to break existing code. 
-
-_Till we find time to document more, please consult the [source][source]_
-
-## Working with REST / HTTP Async Stuff
-TODO - must document more about
-
-1. The `webApi` properties, with get, post, delete, put
-2. the `getActionUrl` which auto-maps calls to the correct path
-
-Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
-
-_Till we find time to document more, please consult the [source][source]_
-
-## Using App-Queries with $2sxc
-Todo: must document more about this
-
-In short: 
-
-1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
-2. for the path-parameter, use a path starting with `app-query/[queryname]` - 2sxc will take care of all the path resolutions if the path starts with `app-query/` 
-
-_Till we find time to document more, please consult the [source][source]_
-
-
-## Working with Custom C# App WebAPIs
-TODO - must document more about what the web-apis are (link to more documentation)
-
-In short: 
-
-1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
-2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
-
-
-Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
-
-_Till we find time to document more, please consult the [source][source]_
 
 
 
@@ -241,5 +255,5 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 [content-blocks]: http://2sxc.org/en/blog/post/designing-articles-with-inner-content-blocks-new-in-8-4-like-modules-inside-modules
 [TimeLineJS]: http://2sxc.org/en/apps/app/timelinejs-app-for-dnn-dotnetnuke
 [catalog]: http://2sxc.org/en/apps
-[source]: https://github.com/2sic/2sxc/blob/master/Js/2sxc.api.js
+[source]: https://github.com/2sic/2sxc-ui/blob/master/src/js-api/2sxc.api/2sxc.api.js
 [manage]: JavaScript-Manage-Controller
