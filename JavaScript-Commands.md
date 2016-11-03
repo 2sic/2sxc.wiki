@@ -81,7 +81,7 @@ Every action in the UI is a command, and for it to run, it must know a few thing
 ```
 
 ## Command With Custom Code
-There is a command called **custom** which is meant to be used for this. Check out the example on [Custom Code](Html-Toolbars-Custom-Code)
+There is a command called **custom** which is meant to be used for this. Check out the example on [Custom Code](Html-Js-Command-Custom-Code)
 
 ## All Commands & Parameters (todo - update)
 
