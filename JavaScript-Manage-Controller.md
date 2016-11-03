@@ -64,7 +64,6 @@ You should find some code examples in this demo App
 1. Introduced in 2sxc 02.00
 2. Officially released & documented for use in 2sxc 08.06
 
-[//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[commands](JavaScript-Edit-Commands)
-[html-toolbar](Html-Toolbars-and-Buttons)
+[commands]:(JavaScript-Edit-Commands)
+[html-toolbar]:(Html-Toolbars-and-Buttons)
