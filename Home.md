@@ -28,10 +28,10 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 2. [WebService API](WebApi) to create your own web services in your apps
 1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
 
-## JavaScript and HTML API Documentation - TODO
+## JavaScript and HTML API Documentation
 
 ### JavaScript and HTML Basics
-1. JavaScript with [$2sxc](JavaScript-$2sxc) (60% done)
+1. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO ca. 60% documented)
 1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
 1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons)
 1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
@@ -63,3 +63,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 etc.
 
 ## Beta documentation for 2sxc 8.6
+2. must create blog about...
+  1. custom toolbars
+  1. custom buttons
+  1. calling commands without a toolbar/button 
