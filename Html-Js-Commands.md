@@ -87,6 +87,9 @@ There is a command called **custom** which is meant to be used for this. Check o
 
 To understand the internals, check out the [source code][actionsjs]. These are the currently available actions and their parameters:
 
+
+
+
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
  collapse;table-layout:fixed;width:488pt">
  <colgroup><col width="130" style="mso-width-source:userset;mso-width-alt:4754;width:98pt">
@@ -166,16 +169,14 @@ To understand the internals, check out the [source code][actionsjs]. These are t
     * sortOrder: [number] (important so it knows the position</td>
  </tr>
  <tr height="20" style="height:15.0pt">
-  <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
-  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">dash-view
-  / dash</td>
+  <td height="20" class="xl6822490" align="left" width="130" style="height:15.0pt;
+  width:98pt"><s>dash-view</s></td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">todo</td>
+  text-line-through:none;font-family:Calibri">-</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">todo</td>
+  text-line-through:none;font-family:Calibri">internal, don't use this</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
@@ -359,8 +360,8 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
   #D9D9D9 none">Change settings on the template currently used.</td>
  </tr>
- <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+ <tr height="60" style="height:45.0pt">
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
   text-underline-style:none;text-line-through:none;font-family:Calibri">contentitems</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
@@ -370,7 +371,8 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Opens the dialog to manage
   content-items for the current template. Will use the settings of the current
-  template to open.<span style="mso-spacerun:yes">&nbsp;</span></td>
+  template to open. <br>
+    * contentType (optional) - name of data-type to manage/open</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
@@ -444,7 +446,7 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   <td height="40" class="xl6722490" align="left" width="130" style="height:30.0pt;
   width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Custom-Code">custom</a></td>
+  Calibri"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Custom-Code" target="_parent">custom</a></td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Special</td>
