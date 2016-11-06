@@ -87,44 +87,11 @@ var toolbar = {
 ```
 In most cases you just care about the shorthand. But in advanced cases where you really want to affect the behaviour, you may go want to go deeper. 
 
-## Buttons and Button Configuration
-Buttons are of html, basically a `<a click="...">[some-icon]</a>`. When the button is created, it must already know what it's for, which is why the command must be prepared when the button is created. 
+## Buttons and Commands
 
-Note also that the button is often passed around as plain text/html, which is why it can't rely on hidden variables to keep track of anything. This is why the `onclick` is so verbose, like `onclick="$2sxc(4030).manage.run({"action": "edit", "entityId": 42 })`. This is to ensure it always survives the text-round-trip. 
-
-This is the **full** object-structure which the button generator `getButton(...)` understands:
-
-```javascript
-// full version
-var btn = {
-    title: "some title - ideally from translation table",
-    icon: "some icon like icon-sxc-bomb",
-    command: {
-        action: "some action name like new",
-        moreParamsAsNeeded: "..."
-    },
-    showCondition: someValueOr function(itemSettings) {
-        return true;
-    },
-    classes: "btn-xyz my-class",
-    dynamicClasses: function(itemSettings) {
-        if( (new Date()).getDay() === 1 )
-            return "color-monday";
-    }
-};
-
-// typically more compact edition (will be expanded at runtime)
-var btn2 = {
-    title: "my button!",
-    icon: "icon-sxc-list",
-    action: "layout"
-};
-
-// or the totally compact edition
-var btn3 = "layout";
-```
-
-In case you're wondering where the remaining settings come from: depending on where the button is, it will pick up more information from its surroundings (like if it's in a toolbar, then the toolbar usually knows more about the item it should change), and otherwise it gets the settings (like icon, title, etc.) from the [action](JavaScript-Edit-Actions). 
+1. [Buttons are explained in more details here](Html-Js-Button)
+1. [Commands which run when a button is pressed are here](Html-Js-Commands)
+1. [Custom commands which run your JS are here](Html-Js-Command-Custom-Code)
 
 ## Button group
 

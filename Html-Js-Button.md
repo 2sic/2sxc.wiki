@@ -3,6 +3,8 @@
 ## Purpose / Description
 When you create custom buttons in a floating toolbar you can customize everything including the icon and more. This is explained here. 
 
+Buttons are of html, basically a `<a click="...">[some-icon]</a>`. When the button is created, it must already know what it's for, which is why the command must be prepared when the button is created. 
+
 ## How to use
 A short example of a slightly customized button definition:
 
@@ -36,6 +38,39 @@ var btn = {
 };
 ```
 The above example shows all than can currently be configured one a button. 
+
+And here's a much more complex example. This is the **full** object-structure which the button generator `getButton(...)` understands:
+
+```javascript
+// full version
+var btn = {
+    title: "some title - ideally from translation table",
+    icon: "some icon like icon-sxc-bomb",
+    command: {
+        action: "some action name like new",
+        moreParamsAsNeeded: "..."
+    },
+    showCondition: someValueOr function(itemSettings) {
+        return true;
+    },
+    classes: "btn-xyz my-class",
+    dynamicClasses: function(itemSettings) {
+        if( (new Date()).getDay() === 1 )
+            return "color-monday";
+    }
+};
+
+// typically more compact edition (will be expanded at runtime)
+var btn2 = {
+    title: "my button!",
+    icon: "icon-sxc-list",
+    action: "layout"
+};
+
+// or the totally compact edition
+var btn3 = "layout";
+```
+
 
 ## Some functioning code
 You may wonder how to actually use this. Here's an JSON example:
@@ -116,6 +151,9 @@ Note that retrieving defaults requires the button to know which command it's for
 1. function `dynamicClasses(settings)` can be used to dynamically build classes depending on the situation
 1. bool/function ~~`showCondition`~~ (_API still experimental_) - used to dynamically choose if this button should be shown or not
 1. bool ~~`disabled`~~ (_API still experimental_) would disable the click on a button. 
+
+## Some more Notes
+Because the button is often passed around as plain text/html, it can't rely on hidden variables to keep track of anything. This is why the `onclick` is so verbose, like `onclick="$2sxc(4030).manage.run({"action": "edit", "entityId": 42 })`. This is to ensure it always survives the text-round-trip. 
 
 ## Demo App and further links
 You should find some code examples in this demo App
