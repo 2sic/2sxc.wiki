@@ -95,7 +95,7 @@ In most cases you just care about the shorthand. But in advanced cases where you
 
 ## Button group
 
-todo...
+This is just a simple object containing an array of buttons and some more settings which are rarely used and not documented yet. 
 
 ```javascript
 var group = {
@@ -165,10 +165,8 @@ var tb2 = {
 
 ```
 
-
-## Commands
-Read about [commands][commands] here. It also includes a full list of currently available commands. 
-
+## Toolbar settings
+You can customize _hover behaviour_, _show behaviour_ and more. Read about it in the [toolbar settings](Html-Js-Toolbar-Settings).
 
 ## Custom Buttons with Custom Commands
 You can easily create custom buttons with custom icons, parameters and even custom scripts. It's not well documented yet, but it's best to just look through the tutorial app below. It's also explained more in the [Html Custom Code][custom-button] 
