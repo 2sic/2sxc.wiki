@@ -33,7 +33,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 ### JavaScript and HTML Basics
 1. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO ca. 60% documented)
 1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
-1. In-page edit toolbars for [html](Html-Js-Toolbar) or [javascript](JavaScript-Toolbars-and-Buttons)
+1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons)
 1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
 
 ### Using 2sxc with Popular JS Libraries (TODO)

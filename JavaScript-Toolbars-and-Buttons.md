@@ -6,7 +6,7 @@ When a user is logged on and has edit permissions, he should see buttons to edit
 ## How to use
 [//]: # "usually start with some demo code, as it's probably the quickest way to learn"
 
-The most common use-case is actually to provide some HTML, which the JavaScript will pick up automatically and convert into a menu. You can read more about this in [Html Toolbars and Buttons](Html-Js-Toolbar). 
+The most common use-case is actually to provide some HTML, which the JavaScript will pick up automatically and convert into a menu. You can read more about this in [Html Toolbars and Buttons](Html-Toolbars-and-Buttons). 
 
 You can also generate the html as needed - for example when working with a javascript template in AngularJS, React, Ember etc. Here's a small example:
 
@@ -166,7 +166,7 @@ var tb2 = {
 ```
 
 ## Toolbar settings
-You can customize _hover behaviour_, _show behaviour_ and more. Read about it in the [toolbar settings](Html-Js-Toolbar-Settings).
+You can customize _hover behaviour_, _show behaviour_ and more. Read about it in the [toolbar settings](Html-Toolbars-and-Buttons-Settings).
 
 ## Custom Buttons with Custom Commands
 You can easily create custom buttons with custom icons, parameters and even custom scripts. It's not well documented yet, but it's best to just look through the tutorial app below. It's also explained more in the [Html Custom Code][custom-button] 
