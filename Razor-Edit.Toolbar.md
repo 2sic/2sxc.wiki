@@ -45,6 +45,10 @@ this is a comma-separated string overriding the default buttons which the toolba
 this is necessary if you want a _new_ button which would open the dialog to create a new item, and you don't have a target-item which already tells the system what type to use. This allows you to create a button for a new "Category" and another button for a new "BlogPost" etc.
 4. `prefill` object, optional  
 allows a _new_ dialog to receive values as a prefill, for example to already specify a date, title, category, etc.
+1. `toolbar` object, optional _new in v08.06_  
+a full toolbar configuration object - see the [JS documentation for Toolbar](Html-Js-Toolbar)
+1. `settings` object, optional _new in v08.06_  
+the settings used by a toolbar like alignment - see the [JS documentation for settings](Html-Js-Toolbar-Settings)
 
 ## The Toolbar Actions
 _Note:_ at the moment, the buttons are grouped into bundles like

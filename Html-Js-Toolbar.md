@@ -16,16 +16,16 @@ The most common use-case is actually to provide some HTML, which the JavaScript 
 
 ```HTML
 <!-- this is the default toolbar for content assigned to this module -->
-<ul class="sc-menu" data-toolbar='{"sortOrder":0,"useModuleList":true,"isPublished":true}'></ul>
+<ul class="sc-menu" toolbar='{"sortOrder":0,"useModuleList":true,"isPublished":true}'></ul>
 
 <!-- this is a default toolbar for content-items not assigned to this module -->
-<ul class="sc-menu" data-toolbar='{"isPublished":true,"entityId":6875}'></ul>
+<ul class="sc-menu" toolbar='{"isPublished":true,"entityId":6875}'></ul>
 
 <!-- this could be a custom toolbar for showing a new-button only -->
-<ul class="sc-menu" data-toolbar='{"contentType":"BlogPost","action":"new"}'></ul>
+<ul class="sc-menu" toolbar='{"contentType":"BlogPost","action":"new"}'></ul>
 
 <!-- this would have two buttons, each configured in a way --> 
-<ul class='sc-menu' data-toolbar='[{
+<ul class='sc-menu' toolbar='[{
     "action":"edit", 
     "useModuleList":true, 
     "sortOrder": 0, 

@@ -84,11 +84,15 @@ Here's a more sophisticated (but also more reusable) example:
     // note that we cannot create the toolbars before the page-onready. Because of this
     // our code which creates the toolbar must be delayed, like in a $(our-code);
     $(function(){
-        $("toolbars2Buttons").each(function(index, element){
-            var controller = $2sxc(element);
-            var toolbar = controller.manage.getToolbar(toolbars2Buttons);
-            $(element).replaceWith(toolbar);
-        });
+        if(typeof $2sxc != "undefined")   // continue if $2sxc exists; it may be missing in non-edit modes
+            $("toolbars2Buttons").each(function(index, element){
+                var controller = $2sxc(element);
+                if(!controller.isEditMode())    // check if this specific module currently allows editing
+                    return;
+                    
+                var toolbar = controller.manage.getToolbar(toolbars2Buttons);
+                $(element).replaceWith(toolbar);
+            });
     });
 </script>
 ```

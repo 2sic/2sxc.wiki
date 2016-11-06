@@ -103,12 +103,12 @@ $(function () {
 You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-TimeLineJS/blob/master/assets/scripts.js).  
 
 
-## The API of an Initialized $2sxc(...) (TODO)
+## The API of an Initialized $2sxc(...)
 
 * object `.data` - todo...
 * int `.id` - the id of this sxc-controller, usually the module-id
 * ~~int `.cbid`~~ - internal use
-* bool `.isEditMode()` - looks up if this module is editable
+* bool `.isEditMode()` - looks up if this module is editable - this can vary on each module
 * object `.webApi` - todo...
 * ~~void `.showDetailedHttpError(...)`~~ internal use
 * object [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands

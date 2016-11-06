@@ -6,7 +6,7 @@ When a user is logged on and has edit permissions, he should see buttons to edit
 ## How to use
 [//]: # "usually start with some demo code, as it's probably the quickest way to learn"
 
-The most common use-case is actually to provide some HTML, which the JavaScript will pick up automatically and convert into a menu. You can read more about this in [Html Toolbars and Buttons](Html-Toolbars-and-Buttons). 
+The most common use-case is actually to provide some HTML, which the JavaScript will pick up automatically and convert into a menu. You can read more about this in [Html Toolbars and Buttons](Html-Js-Toolbar). 
 
 You can also generate the html as needed - for example when working with a javascript template in AngularJS, React, Ember etc. Here's a small example:
 
