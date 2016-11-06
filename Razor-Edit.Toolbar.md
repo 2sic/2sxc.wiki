@@ -40,13 +40,13 @@ The `Edit.Toolbar()` has 3 parameters
 1. `target` [DynamicEntity][DynamicEntity], optional  
 this is a content item which will be toolbared
 2. `actions` string, optional  
-this is a comma-separated string overriding the default buttons which the toolbar will create. TODO
+this is a comma-separated string overriding the default buttons which the toolbar will create, containing [command names](Html-Js-Commands). 
 3. `contentType` string, optional  
 this is necessary if you want a _new_ button which would open the dialog to create a new item, and you don't have a target-item which already tells the system what type to use. This allows you to create a button for a new "Category" and another button for a new "BlogPost" etc.
 4. `prefill` object, optional  
 allows a _new_ dialog to receive values as a prefill, for example to already specify a date, title, category, etc.
 1. `toolbar` object, optional _new in v08.06_  
-a full toolbar configuration object - see the [JS documentation for Toolbar](Html-Js-Toolbar)
+a full toolbar configuration object - see the [JS documentation for Toolbar](Html-Js-Toolbar). If you use this, you cannot also specify _actions_, _contentType_ or _prefill_ as those would want to configure the same information. 
 1. `settings` object, optional _new in v08.06_  
 the settings used by a toolbar like alignment - see the [JS documentation for settings](Html-Js-Toolbar-Settings)
 
