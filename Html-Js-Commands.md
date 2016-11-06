@@ -30,6 +30,33 @@ In most cases you don't have to even think about this, because the hover-buttons
 
 These examples example gets the $2sxc-controller related to the `<a>` tag using `$2sxc(this)` and thereby giving it a context so it knows what module-id, etc. Then it executes the command. 
 
+Here's a fairly realistic setup using Razor and custom buttons in HTML:
+
+```html
+@if(Permissions.UserMayEditContent)
+{
+
+
+<ol>
+    <li>
+        <a onclick='$2sxc(this).manage.run({"action": "layout"})'>layout</a>
+    </li>
+    <li>
+        <a onclick='$2sxc(this).manage.run({"action": "new", "contentType": "Dummy"})'>new</a>
+    </li>
+    <li>
+        <a onclick='$2sxc(this).manage.run({"action": "edit", "entityId": @Content.EntityId})'>edit #@Content.EntityId</a>
+    </li>
+    <li>
+        <a onclick='$2sxc(this).manage.run({"action": "edit", "useModuleList": true, "sortOrder": 0 })'>edit slot 0 of module list</a>
+    </li>
+    <li>manage table of <a onclick='$2sxc(this).manage.run({"action": "contentitems"})'>items of the type used in this template</a> or of 
+        <a onclick='$2sxc(this).manage.run({"action": "contentitems", contentType: "Quotes"})'>Quotes</a>
+    </li>
+</ol>
+}
+```
+
 Maybe you also want to put the command-construction in more code, like this:
 
 ```javascript
