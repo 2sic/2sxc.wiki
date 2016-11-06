@@ -67,3 +67,5 @@ etc.
   1. custom toolbars
   1. custom buttons
   1. calling commands without a toolbar/button 
+  1. aligning toolbars / floating
+  1. mobile editing :)
