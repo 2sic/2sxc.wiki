@@ -15,16 +15,16 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 
 1. [C# API in a normal Razor Template](Razor-Templates) 
 2. Core Objects:
-  1. [App](Razor-App)
-  2. [Data](Razor-Data)
-  2. [Dnn](Razor-Dnn)
-  3. [Edit](Razor-Edit)
-  4. [Link](Razor-Link)
+    1. [App](Razor-App)
+    2. [Data](Razor-Data)
+    2. [Dnn](Razor-Dnn)
+    3. [Edit](Razor-Edit)
+    4. [Link](Razor-Link)
 2. [Dynamic Entities](DotNet-DynamicEntity) (DynamicEntity / AsDynamic)
 2. [IEntity](DotNet-Entity) - the complex data object for advanced use cases
 1. [DataSource](DotNet-DataSource) and [DataStream](DotNet-DataStream), the core concept for data read/processing/delivery
-  1. [List of all DataSource Objects](DotNet-DataSources-All)
-  2. [Querying Data and Data Sources with code and LINQ](Querying-With-Linq)
+    1. [List of all DataSource Objects](DotNet-DataSources-All)
+    2. [Querying Data and Data Sources with code and LINQ](Querying-With-Linq)
 2. [WebService API](WebApi) to create your own web services in your apps
 1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
 
@@ -32,9 +32,10 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 
 ### JavaScript and HTML Basics
 1. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO ca. 60% documented)
-1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
-1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons) with [settings](Html-Js-Toolbar-Settings)
-1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
+1. [Overview to Editing Content](Overview-Edit) with things like
+    1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
+    1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons) with [settings](Html-Js-Toolbar-Settings)
+    1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
 
 ### Using 2sxc with Popular JS Libraries (TODO)
 6. Angular 1 and 2sxc with 2sxc4ng (TODO)
