@@ -1,4 +1,4 @@
-# Overview to Editing Content and Data in DNN / 2sxc
+# Overview: Edit Content or Data in DNN / 2sxc
 
 ## Purpose / Description
 When users edit content they usually use in-page buttons to access edit-dialogs and more. Here is a short overview and links to what you need to know.
