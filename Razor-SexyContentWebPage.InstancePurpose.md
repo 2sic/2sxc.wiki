@@ -14,7 +14,7 @@ Note that it's of the type `InstancePurposes` which is an enum containing
 
 ```c#
 if(InstancePurpose = InstancePurposes.IndexingForSearch){
-    // alternate behaviour
+    // alternate behavior
 }
 
 ```

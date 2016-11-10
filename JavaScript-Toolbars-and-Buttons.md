@@ -85,7 +85,7 @@ var toolbar = {
     }]
 }
 ```
-In most cases you just care about the shorthand. But in advanced cases where you really want to affect the behaviour, you may go want to go deeper. 
+In most cases you just care about the shorthand. But in advanced cases where you really want to affect the behavior, you may go want to go deeper. 
 
 ## Buttons and Commands
 
@@ -166,7 +166,7 @@ var tb2 = {
 ```
 
 ## Toolbar settings
-You can customize _hover behaviour_, _show behaviour_ and more. Read about it in the [toolbar settings](Html-Js-Toolbar-Settings).
+You can customize _hover behavior_, _show behavior_ and more. Read about it in the [toolbar settings](Html-Js-Toolbar-Settings).
 
 ## Custom Buttons with Custom Commands
 You can easily create custom buttons with custom icons, parameters and even custom scripts. It's not well documented yet, but it's best to just look through the tutorial app below. It's also explained more in the [Html Custom Code][custom-button] 

@@ -9,7 +9,7 @@
 
 ## Purpose / Description
 [//]: # "short description / purpose, 2-3 lines"
-Basically you can always link around to other pages, websites or views using normal `<a href="...">text</a>` html. And often you just want to add some parameters to the current Url like `?id=27` - but the behaviour of this can be very different depending on the DNN settings. The `Link` object helps you handle this. 
+Basically you can always link around to other pages, websites or views using normal `<a href="...">text</a>` html. And often you just want to add some parameters to the current Url like `?id=27` - but the behavior of this can be very different depending on the DNN settings. The `Link` object helps you handle this. 
 
 
 ## How to use
