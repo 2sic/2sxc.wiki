@@ -65,8 +65,4 @@ etc.
 
 ## Beta documentation for 2sxc 8.6
 2. must create blog about...
-  1. custom toolbars
   1. custom buttons
-  1. calling commands without a toolbar/button 
-  1. aligning toolbars / floating
-  1. mobile editing :)

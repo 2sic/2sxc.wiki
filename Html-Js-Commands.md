@@ -516,6 +516,7 @@ To understand the internals, check out the [source code][actionsjs]. These are t
 You should find some code examples in this demo App
 
 * [JS Manage / Toolbar API Tutorial App](http://2sxc.org/en/apps/app/tutorial-for-the-javascript-apis-and-custom-toolbars)
+* Blog post about [Calling commands from links](http://2sxc.org/en/blog/post/create-links-which-run-cms-commands-new-2sxc-8-6)
 
 ## History
 1. Used inside 2sxc since 01.00

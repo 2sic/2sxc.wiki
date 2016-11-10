@@ -35,3 +35,9 @@ If you want to do more than the default toolbars do, you want to read about:
 1. There is also a more technical article if you want to see deeper into the [JavaScript](JavaScript-Toolbars-and-Buttons).
 1. [Commands](Html-Js-Commands) to understand which commands the CMS can run, and how to call them from normal links
 1. [Custom Code Buttons](Html-Js-Command-Custom-Code) to create buttons which run your custom code
+
+## Read also
+1. Blog post about [Introducing Shake - Mobile Content Editing just turned sexy](http://2sxc.org/en/blog/post/introducing-shake-mobile-content-editing-just-turned-sexy)
+1. Blog post about [Toolbars for Designers and Developers](http://2sxc.org/en/blog/post/toolbar-for-designers-and-devs-in-2sxc-8-6)
+1. Blog post about [Customize in-page toolbars](http://2sxc.org/en/blog/post/customize-edit-toolbar-hover-alignment-more-button-look-and-feel)
+1. Blog post about [Calling commands from links](http://2sxc.org/en/blog/post/create-links-which-run-cms-commands-new-2sxc-8-6)
