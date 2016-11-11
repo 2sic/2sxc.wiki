@@ -16,12 +16,15 @@ By default any page that has _any_ 2sxc module added will automatically load qui
 
 We also recommend to include the JS in the skin by default, so that quickE is already enabled on empty pages as well. Here's how:
 
-```Html
-TODO!
-
+```ascx
+<%@ Register tagprefix="Edit" tagname="QuickEdit" src="~/DesktopModules/ToSIC_SexyContent/DnnWebForms/Skins/QuickEdit.ascx" %>
+<Edit:QuickEdit runat="server" />
 ```
-
+The above lines first tell .net that this control QuickEdit exists, and then adds it to the page using the `<Edit:...>` tag. Note that this tag won't create any HTML, it will just tell DNN that it must load the relevant JavaScripts when a user is logged on. 
 Once it's included, it will just work automatically. 
+
+### Minor warning
+Right now (2016-11-11) there is still a styling issue with dnn-panes which are still empty. It's a bit tricky to add modules to them, we're still working on it. 
 
 ### Auto-Disabled Module-Quick-Edit on Details Pages
 By default quickE will change it's behavior if it finds inner-content blocks. The reason is that often inner-blocks are found on **child** pages of something, for example in blog-post details. If the user could insert both modules and inner-content on a details page, then the user would often _by accident_ insert modules (instead of content-blocks). The user would believe that he did the right thing, when in reality the newly added module would now show up on all other details-pages as well. 
