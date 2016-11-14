@@ -7,32 +7,19 @@
 # Html & JS: quickE - Quick Edit 2.0
 
 ## Purpose / Description
-quickE (pronounced quicky) is the quick-edit feature inside 2sxc to quickly add / move modules and inner content blocks. It supports touch and usually is used with a mouseover. 
+quickE (pronounced quicky) is the quick-edit feature inside 2sxc to quickly add / move modules and inner content blocks.
+This page explains the In-Browser things you must know, incl. JSON configuration
 
-Version 2.0 added configurability and more. 
+## Concept and Background
+For this please read [Concept-Quick-Edit](Concept-Quick-Edit), which also explains how to include it in a Skin etc.
 
 ## How to use
-By default any page that has _any_ 2sxc module added will automatically load quickE because it needs it to provide buttons/toolbars for inner content blocks. 
+Assuming that the $quickE is already on the page and you're logged on, there is not much to do for now. 
 
-We also recommend to include the JS in the skin by default, so that quickE is already enabled on empty pages as well. Here's how:
+Note that the internal API of $quickE is still prone to change, so anything you do which isn't officially documented could brake on a future upgrade. 
 
-```ascx
-<%@ Register tagprefix="Edit" tagname="QuickEdit" src="~/DesktopModules/ToSIC_SexyContent/DnnWebForms/Skins/QuickEdit.ascx" %>
-<Edit:QuickEdit runat="server" />
-```
-The above lines first tell .net that this control QuickEdit exists, and then adds it to the page using the `<Edit:...>` tag. Note that this tag won't create any HTML, it will just tell DNN that it must load the relevant JavaScripts when a user is logged on. 
-Once it's included, it will just work automatically. 
-
-### Minor warning
-Right now (2016-11-11) there is still a styling issue with dnn-panes which are still empty. It's a bit tricky to add modules to them, we're still working on it. 
-
-### Auto-Disabled Module-Quick-Edit on Details Pages
-By default quickE will change it's behavior if it finds inner-content blocks. The reason is that often inner-blocks are found on **child** pages of something, for example in blog-post details. If the user could insert both modules and inner-content on a details page, then the user would often _by accident_ insert modules (instead of content-blocks). The user would believe that he did the right thing, when in reality the newly added module would now show up on all other details-pages as well. 
-
-Now there are cases where this auto-disable shouldn't happen - for example in accordeon-style modules which are used on normal pages. This can be configured as explained below:
-
-## Configuring quickE Quick-Edit
-Since quickE 2.0 (released in 2sxc 8.6.1) you can now also configure it a bit. Here are the most important features
+## Configuring quickE Quick-Edit in HTML
+Since quickE 2.0 (released in 2sxc 8.7) you can now also configure it a bit. Here are the most important features
 
 1. enable / disable the entire quickE
 1. enable / disable module quick-edit
@@ -43,10 +30,10 @@ To do this, just add a `quick-edit-config="{...}"` attribute to any DOM node wit
 1. if you add it to a skin-dom-node, you can set "defaults" like "never enable at all"
 1. if you add it to a view-template, you can change the behavior if that view is included
 
-### Why include it in a View?
+## Why include configuration it in a View?
 As explained above, quickE changes it's behavior by default if it finds inner-content. This is desired on details-views, but not on templates which just create more complex content on a normal page. So on these templates, you could add a config to continue enabling module-quick-edit.
 
-### The Configuration Object Structure
+## The Configuration Object Structure
 ```JavaScript
 config = {
   enabled: true, // default
