@@ -78,9 +78,12 @@ But you could also do a whole lot more, and custom stuff (since 2sxc 08.06)
     }'></ul>
 ```
 
+as of now, two properties are handled
+1. `toolbar` or `data-toolbar` (see below)
+1. `settings` or `data-settings` - see [Toolbar Settings](Html-Js-Toolbar-Settings)
 
 ## More Background
-Basically the HTML can accept in the `data-toolbar`:
+Basically the HTML can accept in the `toolbar` or `data-toolbar` property:
 
 1. an object with some properties (like `entityId`) and _no_ action verbs --> then it will auto-generate all default buttons  
 `{ entityId: 17, isPublished: true }`

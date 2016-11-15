@@ -510,6 +510,8 @@ To understand the internals, check out the [source code][actionsjs]. These are t
 </tbody></table>
 
 
+## Beta Features
+Work in Progress: [ContentItems with Filters](Html-Js-Command-Content-Items)
 
 
 ## Demo App and further links
