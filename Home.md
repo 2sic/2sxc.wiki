@@ -39,7 +39,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
     1. customizing the [quickE (quick edit) experience](Html-Js-$quickE)
 
 ### Using 2sxc with Popular JS Libraries (TODO)
-6. Angular 1 and 2sxc with 2sxc4ng (TODO)
+6. [Angular 1 and 2sxc with 2sxc4ng](AngularJs-1-Overview) (TODO - ca. 75% documented but partially in external articles)
 6. Angular 2 and 2sxc (todo)
 6. React and 2sxc (todo)
 7. Knockout and 2sxc (todo)

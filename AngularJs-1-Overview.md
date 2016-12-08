@@ -1,0 +1,74 @@
+# AngularJs 1 Overview
+
+## Purpose / Description
+2sxc contains a special helper called *2sxc4ng* which takes care of starting your app inside DNN and providing you with toolbars and data from 2sxc.
+
+## How to use
+[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
+
+Until we find time to document everything, here's the short version
+
+1. To use 2sxc4ng you must include a JS file in your template, and you must bootstrap your app using this (not using the standard angularjs bootstrapping)  
+this is to ensure that multiple Angular apps can run on the same page, and to provide your app with the necessary context so it knows what module it's working on, etc.  
+[Heres an introduction to that][bootstrapping].
+2. To get your current sxc-controller there are two objects *$2sxc* and *sxc* which you can just include it in your function definition, like  
+`module.controller('AppCatalogCtrl', function ($2sxc, sxc, $http, ...) {`
+  1. The sxc is the one you want most, it is already set to your current instance, so you can ask it things like `sxc.manage` etc.
+  2. The $2sxc is the same as the global [$2sxc][$2sxc] object you know from jquery. You could of course also do `$2sxc(27).manage` to acces the manage, but that's unnecessarily complicated
+3. Additional services provided when bootstrapping with *2sxc4ng* is
+  1. `content` - a service which requests content-data from the current app / context
+  2. `query` - a service which gets data from app-queries
+4. Additional directives
+  1. `sxcToolbar` - a create-toolbar directive to provide in-app toolbars to edit/manage etc.
+
+
+Todo: a simple full example right here
+
+## Quick Toolbar Example (for 2sxc 8.7.1+)
+```html
+// a quick sxcToolbar example
+<li ng-repeat="app in apps">
+    <sxc-toolbar toolbar='{ "entityId": app.EntityId }' settings='{ "hover": "left", "align": "left" }'></sxc-toolbar>
+    ...
+</li>
+```
+
+## Quick example of the _content_ service
+Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
+
+## Quick example of the _query_ service
+Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
+
+
+## How it works
+[//]: # "Some explanations on the functionality"
+todo
+
+## Notes and Clarifications
+[//]: # "just add your special cases etc. here"
+todo
+
+## Read also
+[//]: # "Additional links - often within this documentation, but can also go elsewhere"
+
+* [Full explanation of bootstrapping and how/why etc.][bootstrapping] - which tells you why the current code is running so you could change the data added
+
+## Demo App and further links
+[//]: # "Apps which provide sample code using this"
+
+You should find some code examples in this demo App
+* [Various AngularJS based apps](http://2sxc.org/en/Apps/tag/AngularJS)
+
+## History
+[//]: # "If possible, tell when it was added or modified strongly"
+
+1. Introduced in 2sxc ??.??
+2. sxcToolbar released in 2sxc 8.7.1
+
+[//]: # "This is a comment - for those who have never seen this"
+[//]: # "The following lines are a list of links used in this page, referenced from above"
+[$2sxc]:JavaScript-$2sxc
+
+
+[bootstrapping]:http://2sxc.org/en/Learn/Simple-AngularJS-in-DNN-with-2sxc4ng
+[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
