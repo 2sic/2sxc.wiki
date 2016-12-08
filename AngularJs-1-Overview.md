@@ -16,10 +16,10 @@ this is to ensure that multiple Angular apps can run on the same page, and to pr
   1. The sxc is the one you want most, it is already set to your current instance, so you can ask it things like `sxc.manage` etc.
   2. The $2sxc is the same as the global [$2sxc][$2sxc] object you know from jquery. You could of course also do `$2sxc(27).manage` to acces the manage, but that's unnecessarily complicated
 3. Additional services provided when bootstrapping with *2sxc4ng* is
-  1. `content` - a service which requests content-data from the current app / context
-  2. `query` - a service which gets data from app-queries
+  1. `content(typename)` - a service which requests content-data from the current app / context, can also delete / create items etc.
+  2. `query(queryname)` - a service which gets data from app-queries
 4. Additional directives
-  1. `sxcToolbar` - a create-toolbar directive to provide in-app toolbars to edit/manage etc.
+  1. `sxcToolbar` - a create-toolbar directive to provide in-app toolbars to edit/manage etc. for `<sxc-toolbar toolbar="...">` tags
 
 
 Todo: a simple full example right here
