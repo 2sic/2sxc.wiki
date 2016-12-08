@@ -36,7 +36,23 @@ Quick example - this requires 2sxc 8.8
 
 ## Content
 This is a quick example of the _content_ service
-Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
+Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article
+
+Important: you can use the `content` service to 
+
+1. get all of a type
+2. get one of a type
+3. create one of a type (if permissions have been configured for that type)
+4. delete one of a type (permissions...)
+
+quick demo of syntax
+```javascript
+var cSrv = content("BlogPosts");
+var onePromise = cSrv.get(740);
+var allPromise = cSrv.get();
+var createPromise = cSrv.create({ "Title": "hello", "Body": "great article"});
+var deletePromise = cSrv.delete(7740); 
+```
 
 ## Query
 This is a quick example of the _query_ service
