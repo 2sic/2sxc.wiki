@@ -116,7 +116,6 @@ To understand the internals, check out the [source code][actionsjs]. These are t
 
 
 
-
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
  collapse;table-layout:fixed;width:488pt">
  <colgroup><col width="130" style="mso-width-source:userset;mso-width-alt:4754;width:98pt">
@@ -388,9 +387,10 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   #D9D9D9 none">Change settings on the template currently used.</td>
  </tr>
  <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
-  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">contentitems</td>
+  <td height="60" class="xl6722490" align="left" width="130" style="height:45.0pt;
+  width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
+  underline;text-underline-style:single;text-line-through:none;font-family:
+  Calibri"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Content-Items" target="_parent">contentitems</a></td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Admin</td>

@@ -1,6 +1,6 @@
 # Html & Js: contentitems Command
 
-## Purpose / Description **BETA**
+## Purpose / Description 
 This button opens the admin-dialog with all content-items. It has a (beta) feature which also allows you to add filters (since 2sxc 8.7).
 
 ## How to use
@@ -29,7 +29,7 @@ This shows a button which opens the table with all **Tag** items and filters for
 ```
 This shows 2sxc-toolbar with 2 buttons, one opening tag-management (filtered by ManualWeight), the other opens all BlogPosts filtering by Tag. It also has some settings which disable the hover. 
 
-## Possible filters **BETA**
+## Possible filters **beta**
 _remember that this is a beta-feature prone to change_
 
 The filters-object is a JS-object with properties. We're still working on the format, but for now it's probably
@@ -56,6 +56,7 @@ todo
 
 ## History
 1. Introduced in 2sxc v08.06
+2. Filters introduced in 2sxc v08.08
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
