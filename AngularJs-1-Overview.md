@@ -24,7 +24,8 @@ this is to ensure that multiple Angular apps can run on the same page, and to pr
 
 Todo: a simple full example right here
 
-## Quick Toolbar Example (for 2sxc 8.7.1+)
+## Toolbar
+Quick example - this requires 2sxc 8.8
 ```html
 // a quick sxcToolbar example
 <li ng-repeat="app in apps">
@@ -33,10 +34,13 @@ Todo: a simple full example right here
 </li>
 ```
 
-## Quick example of the _content_ service
+## Content
+This is a quick example of the _content_ service
 Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
 
-## Quick example of the _query_ service
+## Query
+This is a quick example of the _query_ service
+
 Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
 
 ```JavaScript
@@ -84,7 +88,7 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in 2sxc ??.??
-2. sxcToolbar released in 2sxc 8.7.1
+2. sxcToolbar released in 2sxc 8.8.0
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
