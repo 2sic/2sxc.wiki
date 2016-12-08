@@ -39,6 +39,27 @@ Todo: you can find some infos till then in the [bootstrapping][bootstrapping] ar
 ## Quick example of the _query_ service
 Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
 
+```JavaScript
+// this example assumes you added the query service in your constructor
+// it also assumes you created a visual-query called "All-blog-items"
+var qAll = query("All-blog-items");
+qAll.get().then(function (result) {
+    ... // some code here
+});
+
+// this assumes you want to query the data from the current view
+// so the real items assigned to this instance
+// or processed inside the view in a PrepareData() method
+var qCurrent = query();
+qCurrent.get().then(function (result) {
+    ... // some code here
+});
+```
+
+When working with queries that expect parameters, you can pass them in the `get()` call
+```
+qAll.get({ data: { "sort": "EntityTitle" },  }).then(...)
+```
 
 ## How it works
 [//]: # "Some explanations on the functionality"
