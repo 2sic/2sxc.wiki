@@ -85,9 +85,14 @@ qAll.get({ data: { "sort": "EntityTitle" },  }).then(...)
 [//]: # "Some explanations on the functionality"
 todo
 
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-todo
+## Notes and Clarifications On Bootstrapping
+Just fyi: in 2sxc 6.0 till 2sxc 8.8.0 the AngularJS bootstrapping needed to know the module-id. This was done by either
+
+1. providing an attribute like `iid="@Dnn.Module.ModuleId"` or for tokens `iid="[Module:ModuleId]"`
+2. providing the mod-id in the app name like `sxc-app="MyApp-@Dnn.Module.ModuleId"`
+
+This is because it needs if for webservice calls. In 2sxc 8.8.1 the bootstrapping will auto-detect the module id, so you don't have to provide it any more. 
+
 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
