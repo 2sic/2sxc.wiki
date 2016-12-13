@@ -46,11 +46,20 @@ config = {
 }
 ```
 
+## A Quick Razor Example
+If you want to add this attribute only when the user is editing the page, the best way to do it is like this:
+```razor
+<div @Edit.Attribute("quick-edit-config", new { modules = new {  enable = true }})>
+  ...
+</div>
+```
+
 ## Read also
 * [Inner Content Blocks](http://2sxc.org/en/blog/post/designing-articles-with-inner-content-blocks-new-in-8-4-like-modules-inside-modules) - blog about inner content-blocks
 
 ## Demo App and further links
 You should find some code examples in this demo App
+* [Accordion (collapsible sections)](https://github.com/2sic/app-accordion-bootstrap3)
 * [2sxc blog](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke)
 
 ## History
