@@ -36,12 +36,12 @@ As explained above, quickE changes it's behavior by default if it finds inner-co
 ## The Configuration Object Structure
 ```JavaScript
 config = {
-  enabled: true, // default
+  enable: true, // default
   modules: {
-   enabled: null // auto-detect, can also be true/false
+   enable: null // auto-detect, can also be true/false
   },
   innerBlocks: {
-   enabled: null // auto-detect, can also be true/false
+   enable: null // auto-detect, can also be true/false
   }
 }
 ```
