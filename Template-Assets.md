@@ -17,8 +17,13 @@ So far 2sxc will take care of your JS/CSS files by bundling and minifying them, 
 Here's a simple example for optimizing JS / CSS resources:
 
 ```html
-<link rel="stylesheet" href="@App.Path/assets/style.css"  data-enableoptimizations="true"/>
-<script type="text/javascript" src="@App.Path/assets/scripts.js" data-enableoptimizations="200:bottom"></script>
+<link rel="stylesheet" 
+    href="@App.Path/assets/style.css" 
+    data-enableoptimizations="true"/>
+<script type="text/javascript"  
+    src="@App.Path/assets/scripts.js" 
+    data-enableoptimizations="200:bottom">
+</script>
 ```
 The previous example includes a CSS and just optimizes it with default settings. It then adds a script-tag and specifies priority and placement inside the HTML document. 
 

@@ -10,6 +10,12 @@ it also include instructions how to export/import data, working with the image r
 3. The general [Roadmap](2sxc-Roadmap-and-History) 
 4. [App folder structure](App-folder-structure) and special files 
 
+## General View/Template Features
+
+1. [Auto-Optimization of JS/CSS](Template-Assets)
+2. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
+3. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
+
 ## C# / Razor API Documentation
 This is the C# .net API Documentations, usually meant for Razor-Templates, custom Web-APIs or when accessing 2sxc-instances from external code.
 
