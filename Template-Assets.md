@@ -1,58 +1,66 @@
 
-# Template Assets / Client Depedencies - JS and CSS Files
-TODO
+# Optimizing Template Assets / Client Depedencies (JS & CSS)
 
 ## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
-...
+Whenever a template needs additional files, specifically
+
+1. JavaScripts
+2. CSS Styles
+3. Image Resources
+4. Fonts
+
+These should be included in an optimized form to enhance performance dramatically. This is all about reducing the amount of server requests (very important for end-user performance) and delivering them in the order / places in the HTML-file, optimal for their purpose. 
+
+So far 2sxc will take care of your JS/CSS files by bundling and minifying them, at the position and order you need. 
 
 ## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
+Here's a simple example for optimizing JS / CSS resources:
 
-Introtext - then code:
-
-```c#
-    // Some Code
-
+```html
+<link rel="stylesheet" href="@App.Path/assets/style.css"  data-enableoptimizations="true"/>
+<script type="text/javascript" src="@App.Path/assets/scripts.js" data-enableoptimizations="200:bottom"></script>
 ```
-Short explanation for the code
-
-```javascript
-    // maybe more code
-
-```
-More explanations 
+The previous example includes a CSS and just optimizes it with default settings. It then adds a script-tag and specifies priority and placement inside the HTML document. 
 
 ## How it works
-[//]: # "Some explanations on the functionality"
-...
+Basically all `<script>` tags and all `<link rel="stylesheet">` tags can have a `data-enableoptimizations` attribute, which the system will parse according to the environments capabilities. In DNN 7/8/9 this means it can
 
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
+* can assign priorities (to ensure load-order)
+* can assign placement in the html-document (head, body, bottom)
+
+## Understanding Load-Order Priorities
+There is a fairly complicated article in the [dnn wiki about client resource management][dnn-api-docs] which explains most of it. In general you can say that all DNN scripts load with priorities below 100, the default for all standard scripts is 100, and from there you can order things as you need them. 
+
+We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or higher, and then place our own script (like an app-blog.min.js) at numbers like 200. 
+
+## Understanding Include Positions
+Position information can only be supplied in 2sxc 8.9 or higher. The three positions are:
+
+* `head` meaning that the resulting data is requested in the HTML header. So it will be loaded before the page is rendered, meaning it's available right from the start but also delays page-build. This is often detrimental in terms of page-load times.  
+_this is the default location for CSS files_
+* `body` meaning it will be loaded in the beginning of the HTML body tag. Again this means it's there very early, but will slow down page buildup.  
+_this is the default location for JS files_
+* `bottom` meaning it will be loaded at the end of the html document. This is actually great for page-loading performance to improve _above-the-fold_ loading. But it takes a bit of work to perfect its application. 
 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* [DNN API Documentation][dnn-api-docs]
+* [todo][CustomizeData]
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* basically this is used in every app in the app-catalog
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc ??.??
-2. 
+1. Introduced in Version 04.00 with true/false
+2. Enhanced in Version 06.00 with priority numbers
+3. Enhanced in 08.09 with position head/body/bottom
 
-[//]: # "This is a comment - for those who have never seen this"
+
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
-[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
-[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
+[dnn-api-docs]:http://www.dnnsoftware.com/wiki/client-resource-management-api
