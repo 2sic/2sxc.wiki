@@ -51,7 +51,7 @@ _this is the default location for JS files_
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
 * [DNN API Documentation][dnn-api-docs]
-* [todo][CustomizeData]
+* [Blog about problems with the DNN resource management](http://2sxc.org/en/blog/post/the-trouble-with-dnn-javascript-css-minification-aka-client-dependency-resource-management) in case you run into problems
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
