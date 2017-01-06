@@ -14,18 +14,33 @@ These should be included in an optimized form to enhance performance dramaticall
 So far 2sxc will take care of your JS/CSS files by bundling and minifying them, at the position and order you need. 
 
 ## How to use
-Here's a simple example for optimizing JS / CSS resources:
+Here's a trivial example for optimizing a CSS with default settings:
+
+```html
+<link rel="stylesheet" href="/style.css" 
+    data-enableoptimizations="true"/>
+```
+
+
+Here's a more typical example, showing an optimization for a style & js which are inside the app-folder. This example uses Razor, so we use `@App.Path` to ensure it's picking up the right folder (use `[App:Path]` in token-templates):
 
 ```html
 <link rel="stylesheet" 
     href="@App.Path/assets/style.css" 
-    data-enableoptimizations="true"/>
+    data-enableoptimizations="150"/>
+<link rel="stylesheet" 
+    href="@App.Path/assets/lazy.css" 
+    data-enableoptimizations="bottom"/>
 <script type="text/javascript"  
     src="@App.Path/assets/scripts.js" 
     data-enableoptimizations="200:bottom">
 </script>
 ```
-The previous example includes a CSS and just optimizes it with default settings. It then adds a script-tag and specifies priority and placement inside the HTML document. 
+The last example has
+
+1. a CSS with lower _priority_ (150 instead of the default 100)
+2. a css with which will be _placed_ at the page bottom (so it will load later)
+3. a script-tag and specifies _priority_ and _placement_ inside the HTML document
 
 ## How it works
 Basically all `<script>` tags and all `<link rel="stylesheet">` tags can have a `data-enableoptimizations` attribute, which the system will parse according to the environments capabilities. In DNN 7/8/9 this means it can
@@ -36,7 +51,7 @@ Basically all `<script>` tags and all `<link rel="stylesheet">` tags can have a 
 ## Understanding Load-Order Priorities
 There is a fairly complicated article in the [dnn wiki about client resource management][dnn-api-docs] which explains most of it. In general you can say that all DNN scripts load with priorities below 100, the default for all standard scripts is 100, and from there you can order things as you need them. 
 
-We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or higher, and then place our own script (like an app-blog.min.js) at numbers like 200. 
+We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or larger, and then place our own script (like an app-blog.min.js) at numbers like 200. 
 
 ## Understanding Include Positions
 Position information can only be supplied in 2sxc 8.9 or higher. The three positions are:
