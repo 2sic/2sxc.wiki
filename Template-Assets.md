@@ -49,8 +49,8 @@ There is a fairly complicated article in the [dnn wiki about client resource man
 
 We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or larger, and then place our own script (like an app-blog.min.js) at numbers like 200. 
 
-## Understanding Positions
-Position information can only be supplied in 2sxc 8.9 or higher. The three positions are:
+## Understanding Placement
+Placement information can only be supplied in 2sxc 8.9 or higher. The three positions are:
 
 * `head` meaning that the resulting data is requested in the HTML header. So it will be loaded before the page is rendered, meaning it's available right from the start but also delays page-build. This is often detrimental in terms of page-load times.  
 _this is the default location for CSS files_
