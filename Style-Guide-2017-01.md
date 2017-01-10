@@ -19,11 +19,19 @@ The wording of each guideline indicates how strong the recommendation is.
 
 * **Avoid** indicates something you should almost never do. Code examples to avoid have an unmistakeable red header.
 
+* ```diff  
++Do  
+```
+
 styling tests
 
-```diff +Do```
+```diff 
++Do
+```
 
-```diff -Don't```
+```diff
+- Don't
+```
 
 
 Introtext - then code:
