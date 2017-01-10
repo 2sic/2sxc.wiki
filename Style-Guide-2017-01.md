@@ -131,8 +131,21 @@ Provide localized (translated) names for everything the editor sees, to improve 
 
 
 ## File Structure
+### Provide an app-icon.png in each App folder
+#### Style xx.xx
+Create an icon for each apps and place it as app-icon.png in the main folder. 
+```diff
++ Do
+```
+* place a nice app-icon.png file containing the app-image and place it in the main folder
+* make sure it is square and at least 200x200, ideally 500x500px in size
+```diff
+? Why
+```
+1. In a future version, app-choice will also show an icon. Provide one today to be sure that it will look great.
+
 ### Place only Template-Files in the Main Folder
-The main folder of your app is the most used and should be optimized for work productivity. 
+The main folder of your app is the most used and should be optimized for work productivity and quick-access / quick-fixes. 
 #### Style xx.xx
 ```diff
 + Do
@@ -144,6 +157,8 @@ The main folder of your app is the most used and should be optimized for work pr
 ```
 1. This provides for a maximum overview when working on solutions
 2. It ensures the developer sees all views that exist
+
+Note: there are a few system files which will also reside in this folder, especially the `app-icon.png`. This of course will also be in this folder. 
 
 ### Use src and dist folders
 #### Style xx.xx
