@@ -19,7 +19,7 @@ The wording of each guideline indicates how strong the recommendation is.
 * is one that should always be followed. Always might be a bit too strong of a word. Guidelines that literally should always be followed are extremely rare. On the other hand, you need a really unusual case for breaking a Do guideline. testing
 
 ```diff
-? Consider
+! Consider
 ```
 
 * **Consider** guidelines should generally be followed. If you fully understand the meaning behind the guideline and have a good reason to deviate, then do so. Please strive to be consistent.
@@ -31,7 +31,7 @@ The wording of each guideline indicates how strong the recommendation is.
 
 ## Table Of Contents
 
-1. General Principles
+1. [General Principles](#general-principles)
 2. Solution Architecture
 3. Content Types
 4. Fields
@@ -49,15 +49,37 @@ The wording of each guideline indicates how strong the recommendation is.
 
 ## General Principles
 
-### Use an International Naming Strategy
 
-#### Style 01.01
+
+
+### Use Git to Version your Work
+#### Style 01.11
+2sxc supports git and github by placing everything in files, and also exporting the database into a git-versionable XML. 
+```diff
++ Do
+```
+* always initialize your solution (both _App_ or _Content_) into a local git
+* regularly commit your work into your local git
+```diff
+! Consider
+```
+* publish your work to a server git, like github or your company internal git-repo
+* adding a readme.md for everybody who is new to your system
+```diff
+? Why
+```
+* if ever you want to undo something later on, you'll be glad you have older versions
+* if ever you want to compare a deployed version with your dev-history, you'll be glad
+
+
+### Use International Naming Strategy
+#### Style 01.21
 Use English names for everything to improve understanding between developers and to avoid special characters/words of other languages. 
 
 ```diff
 + Do
 ```
-* english words for all content-types, fields, file-names, folder-names and variables
+* use english words for all content-types, fields, file-names, folder-names and variables
 
 ```diff
 ? Why
@@ -66,19 +88,63 @@ Use English names for everything to improve understanding between developers and
 * consistent setup, as often other languages will be added and English is the best shared language
 * fewer problems when writing code using English variable names and english property names
 
-#### Style 01.02
+
+### User Nice, Localized Naming for Editor UX
+#### Style 01.22
 Provide localized (translated) names for everything the editor sees, to improve his user experience. 
 ```diff
 + Do
 ```
 * after creating the english-named items you can translate them into any other culture to improve the end-user experience
+* use nice labels with spaces and more, making it easy to read
+* apply this for all content-types in the main _Content_ (as they are shown in normal drop-downs)
+* apply this for all view-names both in _Content_ as well as _Apps_
+* apply this to all field-names and help-texts
+```diff
+? Why
+```
+* great editor user experience
+* fewer editor mistakes and frustrations
 
 
 
 
-## How it works
-[//]: # "Some explanations on the functionality"
-...
+## Solution Architecture
+...to do...
+
+
+
+
+
+
+## Content-Types
+...to do...
+
+
+
+
+
+
+
+### Use Singular Naming for Content-Types
+#### Style 04.01
+```diff
+! Consider
+```
+* Use the singular form to name a content type, so `BlogPost` instead of `BlogPosts`, `Tag` instead of `Tags`
+
+```diff
+? Why
+```
+* _Content-Types_ describe the type of an item, not the collection of all items. So by definition it's not the table-of-Tags but the schema-of-a-tag-item.
+* consistency is key, and it helps to always do things the same way
+
+
+## Fields
+...to do...
+
+
+
 
 ## Notes and Clarifications
 [//]: # "just add your special cases etc. here"
