@@ -9,6 +9,7 @@ it also include instructions how to export/import data, working with the image r
 3. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
 3. The general [Roadmap](2sxc-Roadmap-and-History) 
 4. [App folder structure](App-folder-structure) and special files 
+5. [Style Guide (beta)](Style-Guide-2017-01) best-practices draft
 
 ## General View/Template Features
 

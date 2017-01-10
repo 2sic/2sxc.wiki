@@ -32,30 +32,42 @@ The wording of each guideline indicates how strong the recommendation is.
 ## Table Of Contents
 
 1. [General Principles](#general-principles)
-   1. General Principles
-   2. Solution Architecture
-2. Content-Types and Data
-   21. [Content Types](#content-types)
-4. Fields
-5. Using Items as Content
-6. Using Items as Data
-7. Working with Presentation
-8. Working with Demo-Data
-9. Querying Data
-10. Templates
-11. Tokens
-12. Razor
-13. JavaScript
+2. Solution Architecture
+3. File Structure
+1. [Content Types](#content-types)
+2. Fields
+3. Using Items as Content or Data
+5. Working with Presentation and Demo-Data
+3. Templates in General
+1. Token Templates
+2. Razor Templates
+3. JavaScript Templates
+4. Querying Data
 
 
 
 ## General Principles
 
 
+## Use Visual Studio Code
+### Style 01.11
+```diff
+! Consider
+```
+* use [Visual Studio Code](https://code.visualstudio.com/) and your preferred code editor
+```diff
+? Why
+```
+1. it's the most agile, best aligned code-editor for modern solutions on the MS-stack
+2. it's great for editing all kinds of modern file formats incl. HTML, Razor, Markdown, etc.
+3. it's great for quickly opening a single file or an App-folder
+4. it offers full Git integration
+5. there is a [2sxc code-snippet extension](https://marketplace.visualstudio.com/items?itemName=2sic.2sxc) for VS-Code
+
 
 
 ### Use Git to Version your Work
-#### Style 01.11
+#### Style 21.01
 2sxc supports git and github by placing everything in files, and also exporting the database into a git-versionable XML. 
 ```diff
 + Do
@@ -75,7 +87,7 @@ The wording of each guideline indicates how strong the recommendation is.
 
 
 ### Use International Naming Strategy
-#### Style 01.21
+#### Style 11.21
 Use English names for everything to improve understanding between developers and to avoid special characters/words of other languages. 
 
 ```diff
@@ -92,7 +104,7 @@ Use English names for everything to improve understanding between developers and
 
 
 ### User Nice, Localized Naming for Editor UX
-#### Style 01.22
+#### Style 11.22
 Provide localized (translated) names for everything the editor sees, to improve his user experience. 
 ```diff
 + Do
@@ -118,6 +130,25 @@ Provide localized (translated) names for everything the editor sees, to improve 
 
 
 
+## File Structure
+### Place only Template-Files in the Main Folder
+The main folder of your app is the most used and should be optimized for work productivity. 
+#### Style xx.xx
+```diff
++ Do
+```
+* place all templates and sub-templates in the main folder of the _App_ or the _Content_
+* place all non-template files in sub-folders
+```diff
+? Why
+```
+1. This provides for a maximum overview when working on solutions
+2. It ensures the developer sees all views that exist
+
+### Use src and dist folders
+#### Style xx.xx
+Modern developement uses many source files and much fewer runtime files. 
+
 
 ## Content-Types
 ...to do...
@@ -129,7 +160,7 @@ Provide localized (translated) names for everything the editor sees, to improve 
 
 
 ### Use Singular Naming for Content-Types
-#### Style 04.01
+#### Style 21.01
 ```diff
 ! Consider
 ```
