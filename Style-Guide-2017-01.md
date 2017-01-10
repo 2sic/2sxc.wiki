@@ -32,8 +32,8 @@ The wording of each guideline indicates how strong the recommendation is.
 ## Table Of Contents
 
 1. [General Principles](#general-principles)
-   10. General Principles
-   11. Solution Architecture
+   1. General Principles
+   2. Solution Architecture
 2. Content-Types and Data
    21. [Content Types](#content-types)
 4. Fields
