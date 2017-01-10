@@ -1,4 +1,4 @@
-# 2sxc Style Guide - Best Practices v2017.01
+# 2sxc Style Guide - Best Practices v2017.01 DRAFT
 
 ## Purpose / Description
 This _Style Guide_ should help you create best-practice solutions with 2sxc. It has the version **2017.01** so that you can reference it as your standard, and if larger recommendation changes are made or if the standard grows, we'll create a new standard. 
@@ -13,49 +13,68 @@ Each guideline describes either a good or bad practice, and all have a consisten
 
 The wording of each guideline indicates how strong the recommendation is.
 
-* ```diff
-+Do
+```diff
++ Do
 ```
 * is one that should always be followed. Always might be a bit too strong of a word. Guidelines that literally should always be followed are extremely rare. On the other hand, you need a really unusual case for breaking a Do guideline. testing
 
-* ```diff
-Consider
+```diff
+? Consider
 ```
 
 * **Consider** guidelines should generally be followed. If you fully understand the meaning behind the guideline and have a good reason to deviate, then do so. Please strive to be consistent.
 
-* ```diff
+```diff
 - Avoid
 ```
 * indicates something you should almost never do. Code examples to avoid have an unmistakeable red header.
 
-*  ```diff 
-+Do
+## Table Of Contents
+
+1. General Principles
+2. Solution Architecture
+3. Content Types
+4. Fields
+5. Using Items as Content
+6. Using Items as Data
+7. Working with Presentation
+8. Working with Demo-Data
+9. Querying Data
+10. Templates
+11. Tokens
+12. Razor
+13. JavaScript
+
+
+
+## General Principles
+
+### Use an International Naming Strategy
+
+#### Style 01.01
+Use English names for everything to improve understanding between developers and to avoid special characters/words of other languages. 
+
+```diff
++ Do
 ```
-test
+* english words for all content-types, fields, file-names, folder-names and variables
 
-styling tests
-
-```diff 
-+Do
+```diff
+? Why
 ```
+* easier to share both code and partial solutions
+* consistent setup, as often other languages will be added and English is the best shared language
+* fewer problems when writing code using English variable names and english property names
 
-
-
-
-Introtext - then code:
-
-```c#
-    // Some Code
-
+#### Style 01.02
+Provide localized (translated) names for everything the editor sees, to improve his user experience. 
+```diff
++ Do
 ```
-Short explanation for the code
+* after creating the english-named items you can translate them into any other culture to improve the end-user experience
 
-```javascript
-    // maybe more code
 
-```
-More explanations 
+
 
 ## How it works
 [//]: # "Some explanations on the functionality"
