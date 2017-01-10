@@ -191,12 +191,12 @@ Note: there are a few system files which will also reside in this folder, especi
 * it's a big help to keep them clearly desingnated 
 * the `src` with `dist` structure has been very established in the web and JS community
 
-### Structure the src folder by Topic/Component
+### Structure the folders by Topic/Component
 #### Style xx.xx
 ```diff
 + Do
 ```
-1. structure your subfolders by topic like _admin-icons_ containing both the icon-files and css
+1. structure your folders - especially in `src` - by topic containing all files of that topic, no matter what type
 2. place different file types (js/css) belonging to the same topic into the same folder
 ```diff
 - Avoid
