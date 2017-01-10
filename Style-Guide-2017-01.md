@@ -13,9 +13,9 @@ Each guideline describes either a good or bad practice, and all have a consisten
 
 The wording of each guideline indicates how strong the recommendation is.
 
-* ```diff  
-+Do  
-```  
+* ```diff
++Do
+```
 * is one that should always be followed. Always might be a bit too strong of a word. Guidelines that literally should always be followed are extremely rare. On the other hand, you need a really unusual case for breaking a Do guideline.
 
 * ```diff
