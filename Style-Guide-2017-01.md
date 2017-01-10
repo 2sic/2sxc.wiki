@@ -131,7 +131,24 @@ The wording of each guideline indicates how strong the recommendation is.
 
 
 
-## File Structure
+## File and Folder Structure
+### LIFT 
+#### Style xx.xx
+```diff
++ Do
+```
+1. structure the app such that you can Locate code quickly, Identify the code at a glance, keep the Flattest structure you can, and Try to be DRY.
+1. place a nice app-icon.png file containing the app-image and place it in the main folder
+2. make sure it is square and at least 200x200, ideally 500x500px in size
+```diff
+? Why
+```
+* LIFT Provides a consistent structure that scales well, is modular, and makes it easier to increase developer efficiency by finding code quickly. To confirm your intuition about a particular structure, ask: can I quickly open and start work in all of the related files for this feature?
+* consistent with [other style guides](https://angular.io/docs/ts/latest/guide/style-guide.html#04-01)
+
+See also [Locate](https://angular.io/docs/ts/latest/guide/style-guide.html#04-02), [Identify](https://angular.io/docs/ts/latest/guide/style-guide.html#04-03), [Flat](https://angular.io/docs/ts/latest/guide/style-guide.html#04-04) and [T-DRY](https://angular.io/docs/ts/latest/guide/style-guide.html#04-05) of the Angular Style Guide.
+
+
 ### Provide an app-icon.png in each App folder
 #### Style xx.xx
 ```diff
@@ -174,6 +191,24 @@ Note: there are a few system files which will also reside in this folder, especi
 * it's a big help to keep them clearly desingnated 
 * the `src` with `dist` structure has been very established in the web and JS community
 
+### Structure the src folder by Topic/Component
+#### Style xx.xx
+```diff
++ Do
+```
+1. structure your subfolders by topic like _admin-icons_ containing both the icon-files and css
+2. place different file types (js/css) belonging to the same topic into the same folder
+```diff
+- Avoid
+```
+1. organizing your folders by data-type (js, images, etc.)
+```diff
+? Why
+```
+* consistently works both for large and simple solutions
+* easier to maintain
+* easier to grow into larger solutions
+* consistent with recommendations of other style guides like the [Angular Style-Guide](https://angular.io/docs/ts/latest/guide/style-guide.html)
 
 
 
