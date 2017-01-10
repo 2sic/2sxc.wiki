@@ -32,8 +32,10 @@ The wording of each guideline indicates how strong the recommendation is.
 ## Table Of Contents
 
 1. [General Principles](#general-principles)
-2. Solution Architecture
-3. Content Types
+   10. General Principles
+   11. Solution Architecture
+2. Content-Types and Data
+   21. [Content Types](#content-types)
 4. Fields
 5. Using Items as Content
 6. Using Items as Data
@@ -132,6 +134,7 @@ Provide localized (translated) names for everything the editor sees, to improve 
 ! Consider
 ```
 * Use the singular form to name a content type, so `BlogPost` instead of `BlogPosts`, `Tag` instead of `Tags`
+* The localized name can be different as your editors need it
 
 ```diff
 ? Why
@@ -142,6 +145,18 @@ Provide localized (translated) names for everything the editor sees, to improve 
 
 ## Fields
 ...to do...
+
+
+
+
+## Using Items as Content
+...to do...
+
+
+
+
+
+
 
 
 
