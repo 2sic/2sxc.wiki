@@ -1,4 +1,4 @@
-# JS: The $2sxc Controller
+# JS: The $2sxc Manager
 
 ## Purpose / Description
 The $2sxc-object is the core JavaScript object helping you to access data of your view or WebAPIs of your 2sxc-App. 
@@ -102,102 +102,15 @@ $(function () {
 
 You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-TimeLineJS/blob/master/assets/scripts.js).  
 
+## Everything about the Module-Level `sxc` Controller
+In the [module sxc controller](JavaScript-sxc) you'll read about:
 
-## The API of an Initialized $2sxc(...)
-
-* object `.data` - todo...
-* int `.id` - the id of this sxc-controller, usually the module-id
-* ~~int `.cbid`~~ - internal use
-* bool `.isEditMode()` - looks up if this module is editable - this can vary on each module
-* object `.webApi` - todo...
-* ~~void `.showDetailedHttpError(...)`~~ internal use
-* object [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands
-
-
-
-
-## Custom Toolbars, Buttons and Commands
-Read the [manage][manage] documentation to discover more about the `getToolbar(...)`, `getButton(...)` or `run(...)` methods which let you customize the toolbars, buttons and use other UI elements like links to run commands like "show layout selector". 
-
-
-
-
-
-## Working with the JSON Data of the Current Module (TODO)
-
-1. The data object and how-to use, probably using the example of [TimeLineJS][TimeLineJS]
-2. Using the load-event, reload, and the "one" event
-3. The structure of the returned data
-
-Short note: The data is loaded using jQuery and when it's returned and processed, a callback will be executed. This is different from modern promise-implementations but easy to use anyhow. We haven't changed this, because it's trivial and we don't want to break existing code. 
-
-_Till we find time to document more, please consult the [source][source]_
-
-## Working with REST / HTTP Async Stuff  (TODO)
-TODO - must document more about
-
-1. The `webApi` properties, with get, post, delete, put
-2. the `getActionUrl` which auto-maps calls to the correct path
-
-Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
-
-Short Note that the $2sxc(...).webApi has 4 commands
-* get
-* post
-* delete
-* put
-
-Each of these has the following parameters
-1. `settings` _required_ string|object: a Url for the end-point OR a `{ ... }` settings object
-2. `params` _optional_ object: the url params like `{ id: 27, name: "hello" }`
-3. `data` _optional_ object: the data - in case of post / put, like `{ ... }`
-4. `preventAutoFail` _optional_ bool: if true, won't automatically show a default message on error, so that you can handle errors differently
-
-Quick examples:
-```JavaScript
-sxc.webApi.post("Form/ProcessForm", {}, data, true)
-    .success(function() {
-        // ....
-    })
-    .error(function() {
-        // ...
-    });
-```
-
-This will call the C# WebApi controller `FormController` in the `api` folder and go for its `ProcessForm` command. It will use no url-params, but put a `data` object in the body (as json), and will do error-handling itself. 
-
-_Till we find time to document more, please consult the [source][source]_
-
-## Using App-Queries with $2sxc  (TODO)
-Todo: must document more about this
-
-In short: 
-
-1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
-2. for the path-parameter, use a path starting with `app-query/[queryname]` - 2sxc will take care of all the path resolutions if the path starts with `app-query/` 
-
-_Till we find time to document more, please consult the [source][source]_
-
-
-## Working with Custom C# App WebAPIs (TODO)
-TODO - must document more about what the web-apis are (link to more documentation)
-
-In short: 
-
-1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
-2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
-
-You can read more about the [C# WebApi Server Side](DotNet-WebApi)
-
-Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
-
-_Till we find time to document more, please consult the [source][source]_
-
-
-
-
-
-
+1. The API of a module-level controller
+2. Calling commands, creating toolbars and buttons
+3. Working with JSON data of the current module
+4. Working with REST / HTTP Async Stuff
+5. Working with WebAPI calls, especially to your backend WebAPI in your api-folder
+6. Calling Queries (from the visual query designer)
 
 
 ## Technical Features Explained
@@ -240,17 +153,6 @@ As mentioned above, you never need to work with this, it's included for complete
 
 
 
-
-
-
-## Additional Properties of a Module Controller
-
-TODO - must document more about properties like
-
-1. isLoaded, lastRefresh, etc.
-2. that these are all internal-use and not guaranteed to stay stable in future versions
-
-_Till we find time to document more, please consult the [source][source]_
 
 ## Additional properties of the $2sxc Controller
 

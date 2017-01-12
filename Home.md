@@ -39,7 +39,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 ## JavaScript and HTML API Documentation
 
 ### JavaScript and HTML Basics
-1. JavaScript with [$2sxc](JavaScript-$2sxc) (TODO ca. 60% documented)
+1. JavaScript with [$2sxc Manager](JavaScript-$2sxc) and the [sxc Controller](JavaScript-Sxc) (TODO ca. 70% documented)
 1. [Overview to Editing Content](Overview-Edit) with things like
     1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
     1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons) with [settings](Html-Js-Toolbar-Settings)
