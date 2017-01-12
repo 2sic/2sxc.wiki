@@ -141,6 +141,31 @@ TODO - must document more about
 
 Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
 
+Short Note that the $2sxc(...).webApi has 4 commands
+* get
+* post
+* delete
+* put
+
+Each of these has the following parameters
+1. `settings` _required_ string|object: a Url for the end-point OR a `{ ... }` settings object
+2. `params` _optional_ object: the url params like `{ id: 27, name: "hello" }`
+3. `data` _optional_ object: the data - in case of post / put, like `{ ... }`
+4. `preventAutoFail` _optional_ bool: if true, won't automatically show a default message on error, so that you can handle errors differently
+
+Quick examples:
+```JavaScript
+sxc.webApi.post("Form/ProcessForm", {}, data, true)
+    .success(function() {
+        // ....
+    })
+    .error(function() {
+        // ...
+    });
+```
+
+This will call the C# WebApi controller `FormController` in the `api` folder and go for its `ProcessForm` command. It will use no url-params, but put a `data` object in the body (as json), and will do error-handling itself. 
+
 _Till we find time to document more, please consult the [source][source]_
 
 ## Using App-Queries with $2sxc  (TODO)
@@ -162,6 +187,7 @@ In short:
 1. use `$2sxc(...).webApi.get(...)` or `$2sxc(...).webApi.post(...)` etc.
 2. for the path-parameter, use a path starting with `app-api/[controller]/[action]` - 2sxc will take care of all the path resolutions if the path starts with `app-api/` 
 
+You can read more about the [C# WebApi Server Side](DotNet-WebApi)
 
 Short note: the WebAPIs work like classic javascript promises. So not like the data.on(event) implementation which is a bit special, this is very standard jQuery promise. 
 
