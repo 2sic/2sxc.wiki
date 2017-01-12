@@ -5,6 +5,7 @@
 When using [Inner Content](Concept-Inner-Content) the linked content-blocks (apps or pieces of content) must be rendered into the template. Here's how to do it in Razor. 
 
 ## How to use
+### Standalone Inner-Content - like a DNN Pane
 Here's a quick example which renders an area with all content-blocks: 
 
 ```razor
@@ -22,11 +23,14 @@ Here's a more manual example of doing the same thing, but done manually to demon
 ```
 If you care about doing it manually, read more about the [Edit object](Razor-Edit).
 
+### In WYSIWYG Inner-Content
+_this is new in 2sxc 8.9_
+
 Here's an example how to merge content-blocks with a html-text which has placeholders for each content-block, allowing a mix of text/apps. 
 ```razor
 @ToSic.SexyContent.ContentBlocks.Render.All(post, field: "WysiwygContent", merge: post.Body)
 ```
-
+There is a new parameter merge, where you fill in your WYSIWYG-field that contains the content-block(s).
 
 ## How it works
 
