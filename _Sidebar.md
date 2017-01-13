@@ -13,9 +13,6 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Roadmap](2sxc-Roadmap-and-History)
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
 
-## C# API Reference
+## API References
 * [Razor Templates](Razor-Templates)
-* Core objects: [@App](Razor-App), [@Data](Razor-Data), [@Dnn](Razor-Dnn), [@Edit](Razor-Edit), [@Link](Razor-Link)
-* [Dynamic Entity](DotNet-DynamicEntity) & [IEntity](DotNet-Entity)
-* [DataSource](DotNet-DataSource), [DataStream](DotNet-DataStream) & all [Sources](DotNet-DataSources-All)
-* 
+* [C# API](DotNet-Razor-CSharp-Overview)

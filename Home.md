@@ -17,19 +17,9 @@ it also include instructions how to export/import data, working with the image r
 2. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 3. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
 
-## C# / Razor API Documentation
-This is the C# .net API Documentations, usually meant for Razor-Templates, custom Web-APIs or when accessing 2sxc-instances from external code.
 
-1. [C# API in a normal Razor Template](Razor-Templates) 
-2. Core Objects: [App](Razor-App), [Data](Razor-Data), [Dnn](Razor-Dnn), [Edit](Razor-Edit), [Link](Razor-Link)
-2. [Dynamic Entities](DotNet-DynamicEntity) (DynamicEntity / AsDynamic)
-2. [IEntity](DotNet-Entity) - the complex data object for advanced use cases
-1. [DataSource](DotNet-DataSource) and [DataStream](DotNet-DataStream), the core concept for data read/processing/delivery
-    1. [List of all DataSource Objects](DotNet-DataSources-All)
-    2. [Querying Data and Data Sources with code and LINQ](Querying-With-Linq)
-2. [WebService API](DotNet-WebApi) to create your own web services in your apps
-1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
-1. [Content-Blocks API](Razor-Content-Blocks) to render inner-content (see also the [concept](Concept-Inner-Content))
+## C# / Razor API Documentation
+Find the [full overview here](DotNet-Razor-CSharp-Overview).
 
 ## JavaScript and HTML API Documentation
 
@@ -66,7 +56,3 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
   2. React and Flex with 2sxc
 
 etc.
-
-## Beta documentation for 2sxc 8.6
-2. must create blog about...
-  1. custom buttons

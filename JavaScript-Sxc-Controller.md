@@ -20,7 +20,7 @@ Here's a simple example (assuming you have the $2sxc manager):
 
 The code above shows
 
-1. how the sxc-object is resolved
+1. how the sxc-object is retrieved using the `$2sxc(...)` manager, based on the current context `this`
 2. how to ask if we're in edit-mode
 
 Here's another quick example, calling a C# web-api endpoint: 
@@ -33,19 +33,19 @@ sxc.webApi.post("Form/ProcessForm")
     });
 ```
 
-## Initialization of the Module `sxc` Controller
+## How to Get the Current Context's `sxc` Controller
 Before you continue, make sure you know how to resolve/get your `sxc`-controller, as it is unique for each DNN-Module. This is because each action needs to know which module it belongs to. Read about the 3 ways to get this in the [$2sxc Manager docs](JavaScript-$2sxc).
 
 
 ## The API of an Initialized Module `sxc` Controller
 
-* object `.data` - todo...
-* int `.id` - the id of this sxc-controller, usually the module-id
-* ~~int `.cbid`~~ - internal use
-* bool `.isEditMode()` - looks up if this module is editable - this can vary on each module
-* object `.webApi` - todo...
-* ~~void `.showDetailedHttpError(...)`~~ internal use
-* object [`.manage`][manage] - to create your own buttons, toolbars or run CMS commands
+* `.data` _object_: todo...
+* `.id` _int_: the id of this sxc-controller, usually the module-id
+* ~~`.cbid` _int_: internal use ~~
+* `.isEditMode()` _bool_: looks up if this module is editable - this can vary on each module
+* `.webApi...` _object_: helpers to call server side WebApis and REST resources
+* ~~`.showDetailedHttpError(...)` _void_: internal use ~~
+* [`.manage...`][manage] _object_ - to create your own buttons, toolbars or run CMS commands
 
 
 ## Custom Toolbars, Buttons and Commands
