@@ -21,12 +21,7 @@ it also include instructions how to export/import data, working with the image r
 This is the C# .net API Documentations, usually meant for Razor-Templates, custom Web-APIs or when accessing 2sxc-instances from external code.
 
 1. [C# API in a normal Razor Template](Razor-Templates) 
-2. Core Objects:
-    1. [App](Razor-App)
-    2. [Data](Razor-Data)
-    2. [Dnn](Razor-Dnn)
-    3. [Edit](Razor-Edit)
-    4. [Link](Razor-Link)
+2. Core Objects: [App](Razor-App), [Data](Razor-Data), [Dnn](Razor-Dnn), [Edit](Razor-Edit), [Link](Razor-Link)
 2. [Dynamic Entities](DotNet-DynamicEntity) (DynamicEntity / AsDynamic)
 2. [IEntity](DotNet-Entity) - the complex data object for advanced use cases
 1. [DataSource](DotNet-DataSource) and [DataStream](DotNet-DataStream), the core concept for data read/processing/delivery

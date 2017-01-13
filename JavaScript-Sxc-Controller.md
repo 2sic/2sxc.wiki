@@ -1,13 +1,11 @@
 # JS: The Sxc Controller Which Manages One Module
 
 ## Purpose / Description
-The module-specific `sxc`-controller is the core JavaScript object helping you to access data of your view or WebAPIs of your 2sxc-App. 
+The module-specific `sxc`-controller is the core JavaScript object helping you in these advanced cases:  
 
-You need this in advanced use cases. _otherwise you don't need this_. Such advanced cases are:
-
-1. When you want to use view-data as an asyc-JS call
-1. if you wish to work with WebAPI REST calls 
-1. if you want more control over the edit-experience with custom buttons etc. 
+1. if you want full control over the edit-experience with custom buttons etc. 
+1. when you want to use view-data as an asyc-JS call
+1. if you wish to work with WebAPI REST calls - of your own App-WebApi, 2sxc-WebApi or DNN-WebApi
 
 ## How to use
 First you must ensure that you have the [`$2sxc` manager](JavaScript-$2sxc) on your page, which will get you a module-specific `sxc` controller. Read about the [$2sxc manager](JavaScript-$2sxc) here. 
