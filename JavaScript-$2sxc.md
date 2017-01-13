@@ -103,7 +103,7 @@ $(function () {
 You can also find an example of finding all of our nodes and initializing them in the [TimeLineJS App][TimeLineJS]. If you're interested, here's the [js-initializer](https://github.com/2sic/app-TimeLineJS/blob/master/assets/scripts.js).  
 
 ## Everything about the Module-Level `sxc` Controller
-In the [module sxc controller](JavaScript-sxc) you'll read about:
+In the [module sxc controller](JavaScript-Sxc-Controller) you'll read about:
 
 1. The API of a module-level controller
 2. Calling commands, creating toolbars and buttons
