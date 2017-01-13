@@ -1,4 +1,4 @@
-# JS: The Sxc Controller Which Manages One Module
+# JS: The Module-Instance Sxc Controller
 
 ## Purpose / Description
 The module-specific `sxc`-controller is the core JavaScript object helping you in these advanced cases:  
