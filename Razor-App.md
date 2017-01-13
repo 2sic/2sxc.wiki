@@ -52,7 +52,7 @@ The app-object uses the `IApp` interface ([see code][iapp]) has the following si
 The App object gives you immediate acccess to all data in the app, through the `Data` property. Basically you can use it as follows:
 
 ### Get All Data Items of a Content Type
-`App.Data["ContentTypeName"]` will give you a stream of all entities of that type. In most cases you'll use an `AsDynamic(...)` to use it efficiently in loops etc. because most of the razor templating will prefer a [DynamicEntity][DynamicEntity] to a pure IEntity-object. Here's an example:
+`App.Data["ContentTypeName"]` will give you a [stream](DotNet-DataStream) of all entities of that type. In most cases you'll use an `AsDynamic(...)` to use it efficiently in loops etc. because most of the razor templating will prefer a [DynamicEntity][DynamicEntity] to a pure IEntity-object. Here's an example:
 
 ```cs
 @foreach(var post in AsDynamic(App.Data["BlogPost"]))
@@ -80,9 +80,9 @@ The queries you create in the app-configuration dialogs can do many things like 
     <li class='@("app-blog-tag" + tag.ManualWeight)'><a href='@Link.To("tag= " tag.Tag)' title="@tag.Name">@tag.Name</a></li>
 }
 ```
-Technically the `App.Query` is a `IDictionary<string, IDataSource>`, meaning that it's a dictionary using string identifiers (names), returning an `IDataSource` object. 
+Technically the `App.Query` is a `IDictionary<string, IDataSource>`, meaning that it's a dictionary using string identifiers (names), returning an [`IDataSource`](DotNet-DataSource) object. 
 
-It's important to realize that a DataSource can deliver multiple streams of data - a bit like delivering multiple tables. Each stream has a name, and you must specify which stream you want to work with. In the above example, we're using the `Default` stream as defined with `App.Query["SortedTags"]["Default"]`.
+It's important to realize that a [DataSource](DotNet-DataSource) can deliver multiple [streams of data](DotNet-DataStream) - a bit like delivering multiple tables. Each stream has a name, and you must specify which stream you want to work with. In the above example, we're using the `Default` stream as defined with `App.Query["SortedTags"]["Default"]`.
 
 ## Note about Unpublished / Draft Content-Items
 In case you're not aware of the draft/unpublished features in 2sxc, we want to note that each item can be live/draft, and each item could have a corresponding counterpart. So a draft-item _could_ have a live-item (but doesn't have to), and a live-item _could_ have a draft item. 
@@ -123,7 +123,7 @@ As you can see, the `HeadingsDecorators` or `DisclaimerPage` are best placed in 
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [Blog App][Blog App] showing many such features
+* [Blog App][Blog-App] showing many such features
 
 More links: 
 * [App Data Create/Update/Delete][app-data-api]

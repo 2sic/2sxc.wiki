@@ -13,22 +13,21 @@ it also include instructions how to export/import data, working with the image r
 
 ## General View/Template Features
 
-1. [Auto-Optimization of JS/CSS](Template-Assets)
-2. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
-3. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
-4. [Content-Editing](Overview-Edit) 
+1. [In-Page Content-Editing](Overview-Edit) 
+1. [Auto-Optimization of JS/CSS Assets](Template-Assets)
+1. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
+1. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
+
 
 
 ## API Documentation
-1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview)
-1. [JavaScript and HTML API Documentation](JavaScript-Overview)
-
-### JavaScript and HTML Basics
+1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview) - ca. 75%
+1. [JavaScript and HTML API Documentation](JavaScript-Overview) - ca. 75%
 
 
-### Using 2sxc with Popular JS Libraries (TODO)
-6. [Angular 1 and 2sxc with 2sxc4ng](AngularJs-1-Overview) (TODO - ca. 75% documented but partially in external articles)
-
+## ToDo: Next topics to document
+* LINQ examples on working with relationships, filtering etc. (2rm)
+* sxc-controller (JS) docs
 
 ## More API Documentation - huge TODO
 5. URL and REST API for retrieving / changing data (todo)

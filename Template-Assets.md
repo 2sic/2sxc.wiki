@@ -70,7 +70,7 @@ _this is the default location for JS files_
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* basically this is used in every app in the app-catalog
+* basically this is used in every app in the [app-catalog](http://2sxc.org/en/apps)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"

@@ -42,16 +42,11 @@ In this example, the Edit.ContextAttributes will add some attributes with JSON, 
 The `Edit`-object is always available in all Razor-templates and either...
 
 1. Tells you if it's edit-mode or not: `Edit.Enabled`
-1. Creates a Toolbar with `Edit.Toolbar(...)`
+1. Creates a Toolbar with `Edit.Toolbar(...)` - read about it on [Razor Edit.Toolbar](Razor-Edit.Toolbar).
     1. with  a content-item + optional specs as to which buttons
     2. without a content-item, but then needs to know what it's targeting (like the content-type)
-2. Or creates Context-Information for other edit-functionality with `Edit.ContextAttributes(...)` (this is advanced, and currently only needed for [inner-content][inner-content])
-
-## Using Edit.Toolbar
-Read more on [Razor Edit.Toolbar](Razor-Edit.Toolbar).
-
-## Using Edit.ContextAttributes
-Read more on [Razor Edit.ContextAttributes](Razor-Edit.ContextAttributes) 
+1. Or creates Context-Information for other edit-functionality with `Edit.ContextAttributes(...)` (this is advanced, and currently only needed for [inner-content][inner-content]) - read about it on [Razor Edit.ContextAttributes](Razor-Edit.ContextAttributes)
+1. create any attribute on the condition that the user may edit the page, using `Edit.Attribute(name, string|object)` for use in things like `<div class="..." @Edit.Attribute("data-enable-edit", "true") >...</div>`
 
 ## Notes and Clarifications
 ### Object and Interfaces

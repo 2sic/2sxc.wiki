@@ -17,6 +17,8 @@ You can create awesome solutions, customizing the edit-experience and working wi
 ## The quickE (Quick Edit) experience
 1. customizing the [quickE (quick edit) experience](Html-Js-$quickE)
 
+## Using 2sxc with Popular JS Libraries (TODO)
+6. [Angular 1 and 2sxc with 2sxc4ng](AngularJs-1-Overview) (TODO - ca. 75% documented but partially in external articles)
 
 
 [//]: # "This is a comment - for those who have never seen this"

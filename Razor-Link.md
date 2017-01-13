@@ -11,6 +11,7 @@
 [//]: # "short description / purpose, 2-3 lines"
 Basically you can always link around to other pages, websites or views using normal `<a href="...">text</a>` html. And often you just want to add some parameters to the current Url like `?id=27` - but the behavior of this can be very different depending on the DNN settings. The `Link` object helps you handle this. 
 
+_Note:_ DNN often has a problem with links, because depending on what page you are on, the behaviour is a bit different. This is especially important on the home page. Use `@Link.To(...)` to make sure everything works no matter what. 
 
 ## How to use
 [//]: # "usually start with some demo code, as it's probably the quickest way to learn"
@@ -28,8 +29,14 @@ This example creates a link to the current page, adding _either_ `?id=27` _or_ `
 [//]: # "Some explanations on the functionality"
 The `Link`-object is always available in all Razor-templates. Internally it uses the DNN API to get the correct url. 
 
-## Using @Edit.To
-TODO
+## Using @Link.To
+Example:
+
+```Razor
+@Link.To(parameters: "id=17")
+@Link.To(parameters: "id=403&category=all")
+
+```
 
 ## Notes and Clarifications
 ### Object and Interfaces

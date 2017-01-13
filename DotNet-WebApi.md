@@ -7,28 +7,28 @@ The setup builds upon the ASP.net and DNN WebAPI. It enhances the bootstrapping 
 All your WebAPIs are C# files saved in the special folder called **api**. The folder must be in root of your 2sxc app, and the files have to end with **...Controller.cs** (this is a convention in ASP.net). A file named **DemoController.cs** could look like the following:
 
 ```c#
-   using DotNetNuke.Security;
-   using DotNetNuke.Web.Api;
-   using ToSic.SexyContent.WebApi;
-   using System;
-   using System.Collections.Generic;
-   using System.Linq;
-   using System.Net.Http;
-   using System.Web.Http;
+using DotNetNuke.Security;
+using DotNetNuke.Web.Api;
+using ToSic.SexyContent.WebApi;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Net.Http;
+using System.Web.Http;
 
-   public class DemoController : SxcApiController
-   {
-	[HttpGet]
-	[DnnModuleAuthorize(AccessLevel = SecurityAccessLevel.Anonymous)]
-	[ValidateAntiForgeryToken]
-	public object Get()
-	{
-		return new
-		{ 
-			Data = Sxc.Serializer.Prepare(App.Data["MyData"].List)
-		};
-	}
-   }
+public class DemoController : SxcApiController
+{
+[HttpGet]
+[DnnModuleAuthorize(AccessLevel = SecurityAccessLevel.Anonymous)]
+[ValidateAntiForgeryToken]
+public object Get()
+{
+      return new
+      { 
+            Data = Sxc.Serializer.Prepare(App.Data["MyData"].List)
+      };
+}
+}
 ```
 
 The custom controller **DemoController** must have the same name as the file and extends the **SxcApiController** controller. It has a method returning all items of the **MyData** data type. The method is decorated with several attributes:
@@ -40,12 +40,12 @@ You can implement any other methods.
 The custom controller can be called with JavaScript and the 2sxc4ng API like this: 
 
 ```JavaScript
-   return $http.get("app-api/Demo/Get").then(function (result) {
-         return results.data.Data; 
-   });
+return $http.get("app-api/Demo/Get").then(function (result) {
+      return results.data.Data; 
+});
 ```
 
-The 2sxc4ng API ensures that the GET request is send to the correct url /DesktopModules/2sxc/API/app-api/Demo/Get.
+The 2sxc4ng API ensures that the GET request is send to the correct url /DesktopModules/2sxc/API/app-api/Demo/Get. You can also read more about the jQuery [sxc Controller](JavaScript-Sxc-Controller) to use 2sxc-WebApis from jQuery pages. 
 
 ## Notes
 * Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)

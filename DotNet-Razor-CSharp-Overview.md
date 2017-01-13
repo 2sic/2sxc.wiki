@@ -21,7 +21,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 
 ## Advanced APIs
 1. [WebService API](DotNet-WebApi) to create your own web services in your apps
-1. [External API](DotNet-External-Use) to access 2sxc-instances from external code 
+1. [External API](DotNet-External-Use) to access 2sxc-instances on the server from WebForms or other MVC components 
 1. [Content-Blocks API](Razor-Content-Blocks) to render inner-content (see also the [concept](Concept-Inner-Content))
 
 
