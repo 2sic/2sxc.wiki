@@ -17,6 +17,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 1. [DataSource](DotNet-DataSource) and [DataStream](DotNet-DataStream), the core concept for data read/processing/delivery
     1. [List of all DataSource Objects](DotNet-DataSources-All)
     2. [Querying Data and Data Sources with code and LINQ](Querying-With-Linq)
+    3. [how to create custom data sources](http://2sxc.org/en/blog/post/new-2sxc7-create-your-own-custom-datasource-for-visual-query)
 
 ## Advanced APIs
 1. [WebService API](DotNet-WebApi) to create your own web services in your apps

@@ -16,43 +16,34 @@ it also include instructions how to export/import data, working with the image r
 1. [Auto-Optimization of JS/CSS](Template-Assets)
 2. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 3. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
+4. [Content-Editing](Overview-Edit) 
 
 
-## C# / Razor API Documentation
-Find the [full overview here](DotNet-Razor-CSharp-Overview).
-
-## JavaScript and HTML API Documentation
+## API Documentation
+1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview)
+1. [JavaScript and HTML API Documentation](JavaScript-Overview)
 
 ### JavaScript and HTML Basics
-1. JavaScript with [$2sxc Manager](JavaScript-$2sxc) and the [sxc Controller](JavaScript-Sxc-Controller) (TODO ca. 70% documented)
-1. [Overview to Editing Content](Overview-Edit) with things like
-    1. Customize the edit experience (buttons, toolbars...) with the [manage controller](JavaScript-Manage-Controller)
-    1. In-page edit toolbars for [html](Html-Toolbars-and-Buttons) or [javascript](JavaScript-Toolbars-and-Buttons) with [settings](Html-Js-Toolbar-Settings)
-    1. internals of a [command (with full list)](Html-Js-Commands), of [buttons](Html-Js-Button) and creating [custom buttons](Html-Js-Command-Custom-Code)
-    1. customizing the [quickE (quick edit) experience](Html-Js-$quickE)
+
 
 ### Using 2sxc with Popular JS Libraries (TODO)
 6. [Angular 1 and 2sxc with 2sxc4ng](AngularJs-1-Overview) (TODO - ca. 75% documented but partially in external articles)
-6. Angular 2 and 2sxc (todo)
-6. React and 2sxc (todo)
-7. Knockout and 2sxc (todo)
-8. jQuery with 2sxc (todo)
+
 
 ## More API Documentation - huge TODO
 5. URL and REST API for retrieving / changing data (todo)
 5. ADAM - the Automatic Digital Asset Manager (todo)
 
-10. Advanced APIs and EAV APIs
-  1. DataSource API for creating your own DataSources (todo)
 11. Enhancing 2sxc with custom extensions
   1. Custom input field-types
   2. Custom data-types
-  3. Custom data sources
   4. Custom templating engines
   5. Custom JS connectors to other libraries
   6. ...
-12. Trending topics (todo)
-  1. Angular2 with 2sxc
-  2. React and Flex with 2sxc
 
+1. Future topics, lower priority
+  6. Angular2 and 2sxc (todo)
+  6. React and 2sxc (todo)
+  7. Knockout and 2sxc (todo)
+  8. jQuery with 2sxc (todo)
 etc.
