@@ -11,7 +11,7 @@ There are two common scenarios for this:
 ## Basic Concept
 _Inner Content_ links other content-blocks (apps, content) to a _Content Item_, allowing the template to then show this inner content where it wants to. 
 
-### An Item can have Many Sets of Inner-Content
+## An Item can have Many Sets of Inner-Content
 A template can have multiple sets of inner content. For example: 
 
 1. a real-estate app showing a details-page with 2 columns, each containing an variety of content-items, different from house-item to house-item. One house could have a gallery-app in the first column, while the other house would have a 3D walkthrough app and preferr to use the gallery in the second column
@@ -19,16 +19,18 @@ A template can have multiple sets of inner content. For example:
 
 To achieve this flexibility, the _Inner Content_ items are linked not only to a _Content Item_ but to a specific _field_ in that item. So each set of related items is stored in one field, and by using multiple fields you can have multiple sets of items. This allows the template to handle each set separately. 
 
-### Standalone Inner-Content - like a DNN Pane
+## Standalone Inner-Content - like a DNN Pane just for this item
 A common use case is to provide the editor with an area into which he/she can add as many content-blocks/apps as they want to. This feels like a DNN-pane - the editor just adds apps as he needs them. 
 
 This mode is common for mashup-apps and is mostly used on sophisticated details-pages with a clear area containing additional functionality. It's also common in
 layout-changing apps like the [accordion app][accordion].
 
-### In WYSIWYG Inner-Content
+## In WYSIWYG Inner-Content
 _this is new in 2sxc 8.9_
 
 Sometimes you may let the editor add inner-content blocks within a wysiwyg-field, so that normal written content can be interspersed with apps. This is common in news-style apps or blogs, where additional features are needed (galleries, code-snippets, etc.) but mixed with the main text and not in a separate area. 
+
+Here is a [blog tutorial on implementing Very Rich Text](http://2sxc.org/en/blog/post/tutorial-create-very-rich-text-inner-content-2-with-2sxc).
 
 ## The Parts that Make it Work
 For _Inner Content_ to work, the following parts play together:

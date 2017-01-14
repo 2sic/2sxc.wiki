@@ -37,6 +37,8 @@ Here's an example how to merge content-blocks with a html-text which has placeho
 ```
 There is a new parameter merge, where you fill in your WYSIWYG-field that contains the content-block(s).
 
+Here is a [blog tutorial on implementing Very Rich Text](http://2sxc.org/en/blog/post/tutorial-create-very-rich-text-inner-content-2-with-2sxc).
+
 ## How it works
 
 
