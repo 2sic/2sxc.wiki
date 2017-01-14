@@ -17,7 +17,7 @@ it also include instructions how to export/import data, working with the image r
 1. [Auto-Optimization of JS/CSS Assets](Template-Assets)
 1. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 1. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
-
+1. [Inner Content / Very-Rich-Text](Concept-Inner-Content)
 
 
 ## API Documentation
@@ -28,6 +28,7 @@ it also include instructions how to export/import data, working with the image r
 ## ToDo: Next topics to document
 * LINQ examples on working with relationships, filtering etc. (2rm)
 * sxc-controller (JS) docs
+* REST api for data, and opening access for external access
 
 ## More API Documentation - huge TODO
 5. URL and REST API for retrieving / changing data (todo)

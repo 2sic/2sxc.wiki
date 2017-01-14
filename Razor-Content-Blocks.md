@@ -5,7 +5,12 @@
 When using [Inner Content](Concept-Inner-Content) the linked content-blocks (apps or pieces of content) must be rendered into the template. Here's how to do it in Razor. 
 
 ## How to use
-### Standalone Inner-Content - like a DNN Pane
+There are two common use cases
+
+1. Virtual Panes at item level - in this case, the item has it's own pane for placing apps and content-blocks
+2. Very Rich Text - where you add content-blocks and apps in the WYSIWYG
+
+## Item-Level Virtual Panes
 Here's a quick example which renders an area with all content-blocks: 
 
 ```razor
@@ -23,7 +28,7 @@ Here's a more manual example of doing the same thing, but done manually to demon
 ```
 If you care about doing it manually, read more about the [Edit object](Razor-Edit).
 
-### In WYSIWYG Inner-Content
+## Very Rich Text
 _this is new in 2sxc 8.9_
 
 Here's an example how to merge content-blocks with a html-text which has placeholders for each content-block, allowing a mix of text/apps. 
