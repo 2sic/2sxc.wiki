@@ -10,7 +10,7 @@ Until we find time to document everything, here's the short version
 
 1. To use 2sxc4ng you must include a JS file in your template, and you must bootstrap your app using this (not using the standard angularjs bootstrapping)  
 this is to ensure that multiple Angular apps can run on the same page, and to provide your app with the necessary context so it knows what module it's working on, etc.  
-[Heres an introduction to that][bootstrapping].
+[Here's an introduction to that][bootstrapping].
 2. To get your current sxc-controller there are two objects *$2sxc* and *sxc* which you can just include it in your function definition, like  
 `module.controller('AppCatalogCtrl', function ($2sxc, sxc, $http, ...) {`
   1. The sxc is the one you want most, it is already set to your current instance, so you can ask it things like `sxc.manage` etc.
@@ -24,7 +24,25 @@ this is to ensure that multiple Angular apps can run on the same page, and to pr
 
 Todo: a simple full example right here
 
-## Toolbar
+
+## Including All Necessary Files
+You need three files + your code
+1. `2sxc.min.js` - only necessary, if you intend to work with 2sxc data items & toolbars, must come before _2sxc4ng_
+2. Angular - ideally from a CDN
+3. `2sxc4ng.min.js` - only necessary, if you intend to work with 2sxc data items & toolbars, must come after _angular_
+4. Your code
+
+Example:
+
+```html
+<script src="/desktopmodules/tosic_sexycontent/js/2sxc.api.min.js" data-enableoptimizations="100"></script> 
+<script src="//ajax.googleapis.com/ajax/libs/angularjs/1.6.1/angular.min.js" data-enableoptimizations="101"></script> 
+<script src="/desktopmodules/tosic_sexycontent/js/angularjs/2sxc4ng.min.js" data-enableoptimizations="110"></script> 
+<script src="@App.Path/dist/angular-app.min.js" data-enableoptimizations="120"></script> 
+```
+
+
+## Toolbar Directive
 Quick example - this requires 2sxc 8.8
 ```html
 // a quick sxcToolbar example
@@ -34,7 +52,7 @@ Quick example - this requires 2sxc 8.8
 </li>
 ```
 
-## Content
+## Content Service
 This is a quick example of the _content_ service
 Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article
 
@@ -54,7 +72,7 @@ var createPromise = cSrv.create({ "Title": "hello", "Body": "great article"});
 var deletePromise = cSrv.delete(7740); 
 ```
 
-## Query
+## Query Service
 This is a quick example of the _query_ service
 
 Todo: you can find some infos till then in the [bootstrapping][bootstrapping] article 
