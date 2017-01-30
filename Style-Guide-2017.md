@@ -1,7 +1,7 @@
-# 2sxc Style Guide - Best Practices v2017.01 DRAFT
+# 2sxc Style Guide - Best Practices v2017 DRAFT
 
 ## Purpose / Description
-This _Style Guide_ should help you create best-practice solutions with 2sxc. It has the version **2017.01** so that you can reference it as your standard, and if larger recommendation changes are made or if the standard grows, we'll create a new standard. 
+This _Style Guide_ should help you create best-practice solutions with 2sxc. It has the version **2017** so that you can reference it as your standard, and if larger recommendation changes are made or if the standard grows, we'll create a new standard. 
 
 This is the **current version**
 
@@ -71,7 +71,7 @@ The wording of each guideline indicates how strong the recommendation is.
 
 
 
-### Use Git to Version your Work
+### Use Git to Version your Work - In Local Systems as Well
 #### Style 21.01
 ```diff
 + Do
