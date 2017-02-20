@@ -23,6 +23,7 @@ it also include instructions how to export/import data, working with the image r
 ## API Documentation
 1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview) - ca. 75%
 1. [JavaScript and HTML API Documentation](JavaScript-Overview) - ca. 75%
+1. [REST API to get/edit/delete content-items and WebApi](WebApi) - ca. 50%
 
 
 ## ToDo: Next topics to document

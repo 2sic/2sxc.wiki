@@ -6,44 +6,56 @@ The WebApi is a set of http APIs which let you access content-items, lists of it
 
 `[root-path]/app/auto/content/BlogPost`
 
-...then your JS would receive a JSON with all BlogPost items. Accesing this:
+...then your JS would receive a JSON with all BlogPost items. More examples:
 
-`[root-path]/app/auto/content/BlogPost/1050`
-
-...would give you exactly one BlogPost item (with the id 1050). Doing an http POST to this
-
-`[root-path]/app/auto/content/BlogPost/1050`, for example with `{ "Title": "changed title"}`
-
-...would let you update the item 1050. This kind of a call
-
-`[root-path]/app/auto/query/BlogPostsByAuthor?Author=Daniel%20Mettler`
-
+1. Reading this: `[root-path]/app/auto/content/BlogPost/1050`  
+...would give you exactly one BlogPost item (with the id 1050). 
+1. Doing an http POST to this `[root-path]/app/auto/content/BlogPost/1050`  
+... with a POST body of `{ "Title": "changed title"}`  
+...would let you update the item 1050.
+1. This kind of a call `[root-path]/app/auto/query/BlogPostsByAuthor?Author=Daniel%20Mettler`  
 ...would run the pre-defined query and return the Blog Posts of this author
 
-## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
+## Understanding URLs for In-Context vs. External Use
+In most cases your JS will be part of your App, so it will be running inside a 2sxc-template. In this case, you can rely on auto-detection of the app, like
 
-Introtext - then code:
+`.../app/auto/content/...`
 
-```c#
-    // Some Code
+There are also cases where you want to access the app REST or WebApi from outside of the app itself. This can be from the skin (for example, to highlight all words to which your glossary-app has definitions), from another app, or from another website. In this case, auto-app detection won't work, so you'll have to specify the app-name (folder-name) in the request-path, like this:
 
-```
-Short explanation for the code
+`.../app/Glossary/content/...`
 
-```javascript
-    // maybe more code
+This applies to all endpoints like `content`, `query`, `api`. 
 
-```
-More explanations 
-
-## Available Endpoints
+## Available Endpoints in 2sxc 8.10+
 
 ### Query
 The Query endpoint can be accessed on
 
-* `.../app/auto/[your-query-name]`
-* `.../app/[your-app-name]/[your-query-name]`
+* `.../app/auto/[your-query-name]` when you're accessing a query of the current App
+
+Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
+
+Note that Query endpoints only support the http-verb GET.
+
+### C# WebAPI Endpoints
+[C# / .net WebApis](DotNet-WebApi) are custom WebAPIs of an app. You can find a good example on the [Mobius Forms App](https://2sxc.org/en/apps/app/mobius-forms). Calling these is as follows:
+
+* `.../app/auto/SomeController` when accessing a WebApi of the current app
+
+Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
+
+Your C# code determines what security is applied, and what http verbs are supported. 
+
+### Content Items Services
+The content-items services support all common REST verbs
+
+* `.../app/auto/content/[YourContentType]` - GET (retrieve list)
+* `.../app/auto/content/[your-content-type]/[item-id]` - GET (get one), POST (create/update), DELETE (delete)
+* `.../app/auto/content/[your-content-type]/[item-guid]` - GET (get one), POST (create/update), DELETE (delete)
+
+Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
+
 
 
 ## How it works
