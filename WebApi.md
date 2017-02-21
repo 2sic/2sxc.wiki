@@ -1,6 +1,8 @@
 # Http WebAPI and REST API
 _note that this documentation is for 2sxc 8.10+. Previous versions aready support most of these features with a different URL which still works, but those URLs are deprecated for the future._
 
+
+
 ## Purpose / Description
 The WebApi is a set of http APIs which let you access content-items, lists of items, queries or even custom c# APIs. For example, assume you have the [blog-app](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke) installed and your JS would request a JSON from this endpoint (logged in as host, so security is not an issue):
 
@@ -87,9 +89,8 @@ todo
 [//]: # "Apps which provide sample code using this"
 
 You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
+* [REST and WebApi Tutorial](http://2sxc.org/en/apps/app/tutorial-javascript-rest-api-using-jquery-and-angularjs)
 
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
