@@ -23,7 +23,7 @@ In your razor page (.cshtml file) you can add a script block implementing this, 
     /// <param name="searchInfos"></param>
     /// <param name="moduleInfo"></param>
     /// <param name="startDate"></param>
-    public override void CustomizeSearch(Dictionary<string, List<ISearchInfo>> searchInfos, ModuleInfo moduleInfo, DateTime startDate)
+    public override void CustomizeSearch(Dictionary<string, List<ToSic.SexyContent.Search.ISearchInfo>> searchInfos, DotNetNuke.Entities.Modules.ModuleInfo moduleInfo, DateTime startDate)
     {
         foreach (var si in searchInfos["Default"])
         {
