@@ -25,6 +25,10 @@ Here's a different example, how to create an _add new item_ button to create a n
 ```c#
 @* this will show an "add" button if the current user is an editor *@
 @Edit.Toolbar(actions: "new", contentType: "BlogPost")
+
+@* this will show an "edit" button for the current item *@
+@Edit.Toolbar(Content, actions: "edit")
+
 ```
 As you can see, the `actions: "new"` tells the toolbar to only show this one button, while the `contentType: "BlogPost"` says what content-type this new item should be. 
 
