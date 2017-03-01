@@ -31,6 +31,16 @@ var containsChuckNorris = items.Any(p => p.Name == "Chuck Norris");
 // if containsChuckNorris is true, at least one element has name "Chuck Norris"
 ```
 
+Here's another Any - to see if a relationship contains something. It's a bit more complex, because Razor needs to know what it's working with:
+```
+// filter - keep only those that have this Category
+// note that the compare must run on the EntityId because of object wrapping/unwrapping
+    postsToShow = postsToShow
+        .Where(p => (p.Categories as IEnumerable<dynamic>)
+            .Any(c => c.EntityId == ListContent.Category[0].EntityId))
+
+```
+
 ## OrderBy / OrderByDescending
 Order a list (IEnumerable) by a specific field.
 ```C#
