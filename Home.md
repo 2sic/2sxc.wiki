@@ -27,7 +27,7 @@ it also include instructions how to export/import data, working with the image r
 
 
 ## ToDo: Next topics to document
-* LINQ examples on working with relationships, filtering etc. (2rm)
+* [LINQ examples](DotNet-Data-Linq) on working with relationships, filtering etc. (2rm)
 * sxc-controller (JS) docs
 * REST api for data, and opening access for external access
 
