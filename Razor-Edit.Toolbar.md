@@ -1,17 +1,17 @@
 
 # @Edit.Toolbar(...) Method in Razor / .net
-[//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
+2sxc has a cool in-page toolbar system - here you'll find a [conceptual overview around the toolbar](Concept-InPage-Toolbars). These toolbars are usually hover-buttons like this: 
 
-## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
-Technically the entire Edit-UI is JavaScript based, so all the buttons, events etc. are client side scripts. Writing this JS would be complicated to say the least, so the `Edit.Toolbar(...)` provides the Razor-Template an intelligent, fast way to generate what's necessary. 
+![toobar example](./assets/inpage-toolbars/demo-with-2-hover-toolbars.jpg)
+
+Technically the entire Edit-UI is JavaScript based, so all the buttons, events etc. are client side scripts. Writing this JS would be complicated to say the least, so the `Edit.Toolbar(...)` provides the Razor-Template an intelligent, fast way to generate everything from Razor. 
 
 ## How to use
 [//]: # "usually start with some demo code, as it's probably the quickest way to learn"
 
 Here's a quick example of using the `Edit` object in a Razor template: 
 
-```html
+```razor
 <h1>
     @Content.Title 
     @Edit.Toolbar(Content)
@@ -22,7 +22,7 @@ This example shows the title and will add the standard editing-buttons for the `
 
 Here's a different example, how to create an _add new item_ button to create a new BlogPost-item.
 
-```c#
+```razor
 @* this will show an "add" button if the current user is an editor *@
 @Edit.Toolbar(actions: "new", contentType: "BlogPost")
 
@@ -45,7 +45,7 @@ Here are a few snippets that you'll typically need, saving you from reading all 
 2. `Edit.Toolbar(employee, actions: "edit")` creates a toolbar for the item `employee` but only with the `edit`-button.
 3. `Edit.Toolbar(employee, actions: "edit,add,remove")` creates a toolbar with three buttons `edit`, `add`, `remove`
 4. `Edit.Toolbar(actions: "new", contentType: "BlogPost")` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form.
-4. `Edit.Toolbar(actions: "new", contentType: "BlogPost", prefill: new { Title = "new title" })` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form, and prefills the `Title` field.
+4. `@Edit.Toolbar(actions: "new", contentType: "BlogPost",  prefill: new { Title = "Hello", Color = "red" } )` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form, and prefills the `Title` and `Color` field.
 
 TODO TODO MORE SIMPLE EXAMPLES
 
@@ -73,7 +73,6 @@ _Note:_ at the moment, the buttons are grouped into bundles like
 3. template / view buttons
 4. app buttons
 
-This grouping is currently static and cannot be changed. Because of this, just using `actions: "develop"` won't show anything, because it's hidden till the `more` button was clicked a few times. So if you want any advanced buttons, for now you'll also need to supply the `more` as well, like `actions: "develop,more"`. This will be optimized some day.
 
 The actions can be a combination of known button-names. Here's the current [JavaScript catalog of buttons][actions-source]: 
 
