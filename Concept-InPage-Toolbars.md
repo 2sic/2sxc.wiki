@@ -3,26 +3,30 @@
 ## Purpose / Description
 2sxc provides super-fast in-page buttons and toolbars for the content-editor to manage and edit everything. The system is very advanced, so what at first may seem trivial can become very complex as you go deeper into customizing it. This is why we are providing an overview. 
 
-![toobar example](./assets/inpage-toolbar/demo-with-2-hover-toolbars.jpg)
-
-Todo: picture of a toolbar
+![toobar example](./assets/inpage-toolbars/demo-with-2-hover-toolbars.jpg)
 
 ## Short Example
 The toolbar system is 100% JavaScript but offers special helpers to improve the experience in other dev-environments. Here's a simple example using Razor: 
 
 ```Razor
-@* show the toolbar for the current item *@
 @Edit.Toolbar(Content)
 ```
 
-This is enough to create a toolbar at the right position. 
+This is enough to create a toolbar at the right position, with all the buttons for this item. The next example is similar, but instead of all default buttons it only shows the edit-button:
+
+```Razor
+@Edit.Toolbar(Content, actions: "edit")
+```
 
 ## Toolbar features
-1. Many toolbars on a page, each for a different element
-2. Various show and hover/float behaviors
-3. Each toolbar is fully customizable - both in regards to which buttons are shown as well as how they are grouped, how they look etc.
-4. Toolbars are multi-language
-5. Very easy to add in your template for various languages
+1. each toolbar is specific to a content-item 
+1. a page can have many toolbars, each for a different element / purpose
+1. usually toolbars are invisible until the mouse hovers over the item to be edited (configurable)
+1. various show and hover/float behaviors
+3. each toolbar is fully customizable - both in regards to which buttons are shown as well as how they are grouped, how they look etc.
+4. toolbars are multi-language
+5. easy to add in your template or to your JS Apps
+1. mobile capable with [shake support](http://2sxc.org/en/blog/post/introducing-shake-mobile-content-editing-just-turned-sexy)
 
 ## How to Use
 We'll try to provide you with full details of the toolbars for advanced use cases. But in most cases you will need the default toolbars minimal or no customizations. For these common cases you should continue on.
