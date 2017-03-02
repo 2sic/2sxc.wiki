@@ -12,7 +12,7 @@ The toolbar system is 100% JavaScript but offers special helpers to improve the 
 @Edit.Toolbar(Content)
 ```
 
-This is enough to create a toolbar at the right position, with all the buttons for this item. The next example is similar, but instead of all default buttons it only shows the edit-button:
+This creates a toolbar at the right position, with all the buttons for this item - but only if the user has necessary permissions. The next example is similar, but instead of all default buttons it only shows the edit-button:
 
 ```Razor
 @Edit.Toolbar(Content, actions: "edit")
@@ -21,7 +21,7 @@ This is enough to create a toolbar at the right position, with all the buttons f
 ## Toolbar features
 1. each toolbar is specific to a content-item 
 1. a page can have many toolbars, each for a different element / purpose
-1. usually toolbars are invisible until the mouse hovers over the item to be edited (configurable)
+1. usually toolbars are invisible until the mouse hovers over the area to be edited (configurable)
 1. various show and hover/float behaviors
 3. each toolbar is fully customizable - both in regards to which buttons are shown as well as how they are grouped, how they look etc.
 4. toolbars are multi-language

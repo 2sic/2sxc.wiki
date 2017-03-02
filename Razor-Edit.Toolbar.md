@@ -13,7 +13,7 @@ Here's a quick example of using the `Edit` object in a Razor template:
 
 ```html
 <h1>
-    Content.Title 
+    @Content.Title 
     @Edit.Toolbar(Content)
 </h1>
 <div>...</div>
@@ -36,22 +36,33 @@ As you can see, the `actions: "new"` tells the toolbar to only show this one but
 [//]: # "Some explanations on the functionality"
 This command is part of the [Edit](Razor-Edit) object and used in Razor templates. It provides a simple API to generate in-page buttons if the current user is an editor. 
 
-Technically it checks if edit should be enabled (based on security aspecs) and will then generate some HTML/JavaScript at that location. 
+It also checks if edit should be enabled (based on security specs) and will then generate some HTML/JavaScript at that location. 
 
-## Working with Toolbars
-The `Edit.Toolbar()` has 3 parameters
+## Common Tasks
+Here are a few snippets that you'll typically need, saving you from reading all the docs in common scenarios:
 
-1. `target` [DynamicEntity][DynamicEntity], optional  
-this is a content item which will be toolbared
-2. `actions` string, optional  
+1. `Edit.Toolbar(employee)` creates a default toolbar for the content-item `employee` with all default buttons like edit, change-view, more, etc.
+2. `Edit.Toolbar(employee, actions: "edit")` creates a toolbar for the item `employee` but only with the `edit`-button.
+3. `Edit.Toolbar(employee, actions: "edit,add,remove")` creates a toolbar with three buttons `edit`, `add`, `remove`
+4. `Edit.Toolbar(actions: "new", contentType: "BlogPost")` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form.
+4. `Edit.Toolbar(actions: "new", contentType: "BlogPost", prefill: new { Title = "new title" })` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form, and prefills the `Title` field.
+
+TODO TODO MORE SIMPLE EXAMPLES
+
+## Edit.Toolbar API
+The `Edit.Toolbar()` has these parameters 
+
+1. `target` a [DynamicEntity][DynamicEntity] content-item, _optional_  
+this is a content item which will be affected by the toolbar
+2. `actions` string, _optional, must be named_  
 this is a comma-separated string overriding the default buttons which the toolbar will create, containing [command names](Html-Js-Commands). 
-3. `contentType` string, optional  
+3. `contentType` string, _optional, must be named_  
 this is necessary if you want a _new_ button which would open the dialog to create a new item, and you don't have a target-item which already tells the system what type to use. This allows you to create a button for a new "Category" and another button for a new "BlogPost" etc.
-4. `prefill` object, optional  
+4. `prefill` object, _optional, must be named_  
 allows a _new_ dialog to receive values as a prefill, for example to already specify a date, title, category, etc.
-1. `toolbar` object, optional _new in v08.06_  
+1. `toolbar` object, _optional, must be named_ (v08.06+)  
 a full toolbar configuration object - see the [JS documentation for Toolbar](Html-Toolbars-and-Buttons). If you use this, you cannot also specify _actions_, _contentType_ or _prefill_ as those would want to configure the same information. 
-1. `settings` object, optional _new in v08.06_  
+1. `settings` object, _optional, must be named_ (v08.06+)  
 the settings used by a toolbar like alignment - see the [JS documentation for settings](Html-Js-Toolbar-Settings)
 
 ## The Toolbar Actions
