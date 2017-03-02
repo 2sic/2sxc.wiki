@@ -74,7 +74,7 @@ _Note:_ at the moment, the buttons are grouped into bundles like
 4. app buttons
 
 
-The actions can be a combination of known button-names. Here's the current [JavaScript catalog of buttons][actions-source]: 
+The actions can be a combination of known button-names. Here's the current [JavaScript catalog of commands][actions-source]: 
 
 1. `app-import` to open the install-app dialog
 1. `edit` to edit the current item, only makes sense when a `target` is specified
@@ -173,7 +173,7 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [inner-content]: http://2sxc.org/en/blog/post/designing-articles-with-inner-content-blocks-new-in-8-4-like-modules-inside-modules
 [DynamicEntity]: Dynamic-Entity
-[actions-source]: https://github.com/2sic/2sxc/blob/master/src/inpage/2sxc._actions.js
+[actions-source]: Html-Js-Commands
 [template-content-data]: http://2sxc.org/en/blog/post/12-differences-when-templating-data-instead-of-content
 [float-toolbar]: http://2sxc.org/en/Docs-Manuals/Feature/feature/2875
 [$2sxc]: JavaScript-$2sxc
