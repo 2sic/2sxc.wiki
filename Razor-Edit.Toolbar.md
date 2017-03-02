@@ -76,8 +76,7 @@ _Note:_ at the moment, the buttons are grouped into bundles like
 
 The actions can be a combination of known button-names. Here's the current [JavaScript catalog of commands][actions-source]: 
 
-1. `app-import` to open the install-app dialog
-1. `edit` to edit the current item, only makes sense when a `target` is specified
+2. `edit` to edit the current item, only makes sense when a `target` is specified
 1.  `new` open a dialog to create a new item, requires a `target` or usually a `contentType` to be specified
 1. `add` opens a dialog to create a new item just like new, but will add it below the current item in the current view-instance. This only makes sense when templating a list as [content and not as data][template-content-data]
 1. `metadata` - special, not supported in the C# API yet - will follow
@@ -88,13 +87,8 @@ The actions can be a combination of known button-names. Here's the current [Java
 1. `publish` will optionally show the publish-button, but only if the current item is not published.
 1. `replace` will open a dialog to replace the current item in the 
 [content list][template-content-data] with another item
-1. `layout` open the inline-box to change the layout / view of this 
-1. `develop` opens the template-source editor
-1. `contenttype` opens the config-dialog to manage/change the fields of this content-type
-1. `contentitems` opens the table of all items of the current content-type
-1. `app` opens the app config dialog
-1. `zone` opens the overall config, usually to manage all the apps in this portal (aka Zone)
-1. `more` shows the "..." button which rotates to view other toolbar modes. 
+
+For many more commands you should check the [JS Commands][actions-source]), which covers many more like `app-import`, `layout`, `develop`, `contenttype`, `contentitems`, `app`, `zone`, `more` etc.  
 
 ## More About the Prefill
 Basically this is a .net object which will be serialized to JSON and used to prefill a new item. Usually you'll just create a new, anonymous object like `new { Title = "xyz", Date = ... }`.
