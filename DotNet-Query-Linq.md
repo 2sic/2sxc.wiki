@@ -36,7 +36,7 @@ Here's another Any - to see if a relationship contains something. It's a bit mor
 // filter - keep only those that have this Category
 // note that the compare must run on the EntityId because of object wrapping/unwrapping
     postsToShow = postsToShow
-        .Where(p => (p.Categories as IEnumerable<dynamic>)
+        .Where(p => (p.Categories as List<dynamic>)
             .Any(c => c.EntityId == ListContent.Category[0].EntityId))
 
 ```
