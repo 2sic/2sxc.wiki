@@ -31,7 +31,8 @@ This creates a toolbar at the right position, with all the buttons for this item
 ## How to Use
 We'll try to provide you with full details of the toolbars for advanced use cases. But in most cases you will need the default toolbars minimal or no customizations. For these common cases you should continue on.
 
-* [adding Toolbars in C# Razor](Razor-Edit.Toolbar)
+* [Razor @Edit.Toolbar object](Razor-Edit.Toolbar) (preferred)
+* [Token Toolbars](http://2sxc.org/en/Learn/Token-Templates-and-Views) (using simpler placeholder templates)
 
 
 ## Core JavaScript Architecture Parts
