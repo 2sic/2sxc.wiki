@@ -76,17 +76,20 @@ _Note:_ at the moment, the buttons are grouped into bundles like
 
 The actions can be a combination of known button-names. Here's the current [JavaScript catalog of commands][actions-source]: 
 
-2. `edit` to edit the current item, only makes sense when a `target` is specified
-1.  `new` open a dialog to create a new item, requires a `target` or usually a `contentType` to be specified
-1. `add` opens a dialog to create a new item just like new, but will add it below the current item in the current view-instance. This only makes sense when templating a list as [content and not as data][template-content-data]
-1. `metadata` - special, not supported in the C# API yet - will follow
-1. `remove` will remove (not delete) this item from the content-list. This only makes sense when templating a list as [content and not as data][template-content-data]
-1. `moveup` will move the current item up one position in the [content list][template-content-data]
-1. `movedown` will move the current item down one position in the [content list][template-content-data]
-1. `sort` will open the sort dialog of the [content list][template-content-data]
+The following commands all require `target` to be set, or they only make sense in a List-setup - see also [content and not as data][template-content-data]. 
+1. `new` open a dialog to create a new item, requires a `target` _or_ a `contentType` parameter
+2. `edit` to edit the current item
 1. `publish` will optionally show the publish-button, but only if the current item is not published.
-1. `replace` will open a dialog to replace the current item in the 
-[content list][template-content-data] with another item
+1. `add` opens a dialog to create a new item just like new, but will add it below the current item in the [content list][template-content-data]
+1. `remove` will remove (not delete) this item from the [content list][template-content-data]
+1. `moveup` will move the item up one position in the [content list][template-content-data]
+1. `movedown` will move the item down one position in the [content list][template-content-data]
+1. `sort` will open the sort dialog of the [content list][template-content-data]
+1. `replace` will open a dialog to swap the current item in the 
+[content list][template-content-data]
+
+Special notes:
+1. `metadata` - special, not supported in the C# API yet - will follow
 
 For many more commands you should check the [JS Commands][actions-source]), which covers many more like `app-import`, `layout`, `develop`, `contenttype`, `contentitems`, `app`, `zone`, `more` etc.  
 
@@ -96,7 +99,7 @@ Basically this is a .net object which will be serialized to JSON and used to pre
 example
 ```cs
 @Edit.Toolbar(actions: "new", 
-  contentType: "${10:BlogPost}", 
+  contentType: "$BlogPost", 
   prefill: new { Title = "Hello", Color = "red" } )
 ```
 
