@@ -97,14 +97,15 @@ For many more commands you should check the [JS Commands][actions-source]), whic
 Basically this is a .net object which will be serialized to JSON and used to prefill a new item. Usually you'll just create a new, anonymous object like `new { Title = "xyz", Date = ... }`.
 
 example
-```cs
+```Razor
 @Edit.Toolbar(actions: "new", 
-  contentType: "$BlogPost", 
-  prefill: new { Title = "Hello", Color = "red" } )
+  contentType: "BlogPost", 
+  prefill: new { Title = "Hello", Color = "red", Link = "page:" + Dnn.Tab.TabID } )
 ```
 
+This example will prefill the title, the color and in the link field add a reference to the current page. 
+
 TODO: get more examples with prefilling
-* a page-id
 * a related entity (like a category)
 * a date
 
