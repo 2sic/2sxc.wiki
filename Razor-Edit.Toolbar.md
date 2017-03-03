@@ -89,7 +89,7 @@ The following commands all require `target` to be set, or they only make sense i
 1. `replace` will open a dialog to swap the current item in the 
 [content list][template-content-data]
 
-Special notes, the command `metadata` - is a bit special, not supported in the `actions` parameter - use the complex  `toolbar:` instead and read the instructions for the [JS Commands][actions-source]. 
+_Note: the command `metadata` - is a bit special, not supported in the `actions` parameter - use the complex  `toolbar:` instead and read the instructions for the [JS Commands][actions-source]._
 
 For many more commands you should check the [JS Commands][actions-source]), which covers many more like `app-import`, `layout`, `develop`, `contenttype`, `contentitems`, `app`, `zone`, `more` etc.  
 
