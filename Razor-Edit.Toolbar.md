@@ -77,6 +77,7 @@ _Note:_ at the moment, the buttons are grouped into bundles like
 The actions can be a combination of known button-names. Here's the current [JavaScript catalog of commands][actions-source]: 
 
 The following commands all require `target` to be set, or they only make sense in a List-setup - see also [content and not as data][template-content-data]. 
+
 1. `new` open a dialog to create a new item, requires a `target` _or_ a `contentType` parameter
 2. `edit` to edit the current item
 1. `publish` will optionally show the publish-button, but only if the current item is not published.
