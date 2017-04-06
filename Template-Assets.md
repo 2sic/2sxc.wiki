@@ -19,7 +19,7 @@ So far 2sxc will take care of your JS/CSS files by bundling and minifying them, 
 Here's a trivial example for optimizing a CSS with default settings:
 
 ```html
-<link rel="stylesheet" href="/style.css" data-enableoptimizations="true"/>
+<link rel="stylesheet" href="/style.css" data-enableoptimizations="true" />
 ```
 
 
@@ -27,11 +27,11 @@ Here's a more typical example, showing an optimization for a style & js which ar
 
 ```html
 <link rel="stylesheet" href="@App.Path/assets/style.css" 
-    data-enableoptimizations="150"/>
+    data-enableoptimizations="150" />
 <link rel="stylesheet" href="@App.Path/assets/lazy.css" 
-    data-enableoptimizations="bottom"/>
+    data-enableoptimizations="bottom" />
 <script type="text/javascript" src="@App.Path/assets/scripts.js" 
-    data-enableoptimizations="200:bottom">
+    data-enableoptimizations="200:bottom" />
 </script>
 ```
 This shows:
