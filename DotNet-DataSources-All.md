@@ -46,7 +46,6 @@ These are all the data sources which are either provided in the default installa
 
 
 
-
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
  collapse;table-layout:fixed;width:488pt">
  <colgroup><col width="130" style="mso-width-source:userset;mso-width-alt:4754;width:98pt">
@@ -368,8 +367,8 @@ These are all the data sources which are either provided in the default installa
   internally.<br>
     <font class="font522490">ToSic.Eav.DataSources.Caches.QuickCache</font></td>
  </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" width="130" style="height:45.0pt;width:98pt;
+ <tr height="100" style="height:75.0pt">
+  <td height="100" class="xl6522490" width="130" style="height:75.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
   text-underline-style:single;text-line-through:none;font-family:Calibri;
   background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/RelationshipFilter.cs">RelationshipFilter</a></td>
@@ -381,6 +380,8 @@ These are all the data sources which are either provided in the default installa
   none;font-family:Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none">This
   helps you find items which are related to another item - like "All Books
   by Author Daniel Mettler"<br>
+    New in 8.12: In-Stream "Fallback" which is returned if the filter
+  didn't return any hits. <br>
     <font class="font522490">ToSic.Eav.DataSources.RelationshipFilter</font></td>
  </tr>
  <tr height="60" style="height:45.0pt">
@@ -414,8 +415,8 @@ These are all the data sources which are either provided in the default installa
   data. The remaining streams will not be queried. <br>
     <font class="font522490">ToSic.Eav.DataSources.StreamFallback</font></td>
  </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" width="130" style="height:45.0pt;width:98pt;
+ <tr height="100" style="height:75.0pt">
+  <td height="100" class="xl6522490" width="130" style="height:75.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
   text-underline-style:single;text-line-through:none;font-family:Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
   <td class="xl6622490" width="84" style="width:63pt;font-size:11.0pt;color:black;
@@ -426,6 +427,8 @@ These are all the data sources which are either provided in the default installa
   none;font-family:Calibri">Returns all items where a specified property
   matches the filter. Very powerfull, with filters like contains, between,
   etc.<br>
+    New in 8.12: In-Stream "Fallback" which is returned if the filter
+  didn't return any hits. <br>
     <font class="font522490">ToSic.Eav.DataSources.ValueFilter</font></td>
  </tr>
  <tr height="40" style="height:30.0pt">
