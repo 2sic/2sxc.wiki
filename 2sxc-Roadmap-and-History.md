@@ -8,13 +8,10 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 todo
 
 ### Version 8
-#### Version 8.1 - 8.4
+#### Version 8.1 - 8.12
 todo
 
-#### Version 8.5
-1. Material design for main edit dialog
-2. Ability to [un-publish new items](http://2sxc.org/en/Docs-Manuals/Feature/feature/2487) (so not just hide changes, also hide previously published items)
-3. Many filter options (operators) on the [ValueFilter DataSource](http://2sxc.org/en/Docs-Manuals/Feature/feature/9259)
-4. [DnnProfile Data Source](http://2sxc.org/en/Docs-Manuals/Feature/feature/9292)
-5. App / Zone -change settings for [App DataSource](http://2sxc.org/en/Docs-Manuals/Feature/feature/9266)
-6. Ability to configure ADAM buttons on the [hyperlink field-type](http://2sxc.org/en/Docs-Manuals/Feature/feature/2874)
+### Version 9
+1. Change data access to Entity Framework Core
+2. Change IoC Layer to use .net Core mechanisms
+3. First Angular4 parts
