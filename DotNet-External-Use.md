@@ -13,7 +13,7 @@ Imagine this was your C# code in your WebForms Code-Behind:
 var appId = 42;
  
 // create a simple app object to then access data
-var appSimple = ToSic.SexyContent.Environment.Dnn7.App(appId);
+var appSimple = ToSic.SexyContent.Environment.Dnn7.Factory.App(appId);
  
 // example getting all data of content type Tag
 var tags = appSimple.Data["Tag"];

@@ -117,7 +117,8 @@ As you can see, the `HeadingsDecorators` or `DisclaimerPage` are best placed in 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* ...
+* If you need to get an App object for other apps, read [External App Use](DotNet-External-Use)
+* If you want to use the App object from non 2sxc-code, like other MVC pages, check out [External App Use](DotNet-External-Use)
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
