@@ -5,7 +5,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
 ## Working with C# Razor Templates
 1. [C# API in a normal Razor Template](Razor-Templates) 
 2. Core Objects: 
-    1. [App](Razor-App)
+    1. [App](Razor-App) (includes App.Data)
     1. [Data](Razor-Data)
     1. [Dnn](Razor-Dnn)
     1. [Edit](Razor-Edit)
