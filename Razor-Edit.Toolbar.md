@@ -109,8 +109,11 @@ TODO: get more examples with prefilling
 * a related entity (like a category)
 * a date
 
-### Limitations in Prefil as of 08.05
-* adding multiple related entities in the same field (like prefilling multiple categories) isn't supported yet
+### Multiple Entities Prefil 
+For this you must simply provide an array of strings, like this:
+```Razor
+@Edit.Toolbar(actions: "new", contentType: "BlogPost", prefill: new { Tags = new string[] {"08387a10-1aac-494a-9eb5-1383e31490eb","b498a694-047a-4e51-a285-50f9a64edda1"} })
+```
 
 ## Styling the Toolbar
 As of now there are only limited stying functions: 
