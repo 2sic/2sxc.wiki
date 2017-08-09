@@ -34,7 +34,7 @@ it also include instructions how to export/import data, working with the image r
 
 ## More API Documentation - huge TODO
 5. URL and REST API for retrieving / changing data (todo)
-5. ADAM - the Automatic Digital Asset Manager (todo)
+5. ADAM - the Automatic Digital Asset Manager (todo) and AsAdam(...)
 
 11. Enhancing 2sxc with custom extensions
   1. Custom input field-types

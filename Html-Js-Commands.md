@@ -117,7 +117,6 @@ To understand the internals, check out the [source code][actionsjs]. These are t
 
 
 
-
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
  collapse;table-layout:fixed;width:488pt">
  <colgroup><col width="130" style="mso-width-source:userset;mso-width-alt:4754;width:98pt">
@@ -337,135 +336,135 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   dialog to assign a different content-item in this slot.<br>
     *…</td>
  </tr>
+ <tr height="20" style="height:15.0pt">
+  <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
+  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
+  text-underline-style:none;text-line-through:none;font-family:Calibri">item-history</td>
+  <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri">Versioning</td>
+  <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri">Review previous versions of this
+  item and restore if necessary.</td>
+ </tr>
  <tr height="60" style="height:45.0pt">
   <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">layout</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri;
+  background:#D9D9D9;mso-pattern:#D9D9D9 none">layout</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Design</td>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Design</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Opens the in-page dialog to
-  change the layout of the current content.<br>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Opens the in-page dialog to change the layout of the current
+  content.<br>
     * [no parameters needed]</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none">template-develop</td>
-  <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
-  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Develop</td>
-  <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
-  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Opens the template-editor dialog in a new window.<br>
-    (note: in older versions was called "develop")</td>
- </tr>
- <tr height="40" style="height:30.0pt">
-  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
-  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">template-query</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri">template-develop</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Develop</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Opens the pipeline/query-designer
+  text-line-through:none;font-family:Calibri">Opens the template-editor dialog
   in a new window.<br>
+    (note: in older versions was called "develop")</td>
+ </tr>
+ <tr height="40" style="height:30.0pt">
+  <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
+  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
+  text-underline-style:none;text-line-through:none;font-family:Calibri;
+  background:#D9D9D9;mso-pattern:#D9D9D9 none">template-query</td>
+  <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Develop</td>
+  <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Opens the pipeline/query-designer in a new window.<br>
     It's invisible on content, and disabled if no pipeline is configured.</td>
  </tr>
  <tr height="20" style="height:15.0pt">
   <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none">template-settings</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri">template-settings</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Develop</td>
+  text-line-through:none;font-family:Calibri">Develop</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Change settings on the template currently used.</td>
+  text-line-through:none;font-family:Calibri">Change settings on the template
+  currently used.</td>
  </tr>
  <tr height="60" style="height:45.0pt">
   <td height="60" class="xl6722490" align="left" width="130" style="height:45.0pt;
   width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Content-Items">contentitems</a></td>
+  Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Content-Items">contentitems</a></td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Admin</td>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Admin</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Opens the dialog to manage
-  content-items for the current template. Will use the settings of the current
-  template to open. <br>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Opens the dialog to manage content-items for the current
+  template. Will use the settings of the current template to open. <br>
     * contentType (optional) - name of data-type to manage/open</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none">contenttype</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri">contenttype</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Develop</td>
+  text-line-through:none;font-family:Calibri">Develop</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Opens the dialog to view or change the current content-type,
-  meaning you can change what fields it has, their types etc.</td>
+  text-line-through:none;font-family:Calibri">Opens the dialog to view or
+  change the current content-type, meaning you can change what fields it has,
+  their types etc.</td>
  </tr>
  <tr height="20" style="height:15.0pt">
   <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">app</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri;
+  background:#D9D9D9;mso-pattern:#D9D9D9 none">app</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Admin</td>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Admin</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Opens the app-admin dialog.</td>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Opens the app-admin dialog.</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6522490" align="left" width="130" style="height:30.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none">app-settings</td>
-  <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
-  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Admin</td>
-  <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
-  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Opens the edit dialog for the app-settings. It's disabled if
-  the app doesn't have setting-values to configure.<span style="mso-spacerun:yes">&nbsp;</span></td>
- </tr>
- <tr height="60" style="height:45.0pt">
-  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
-  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
-  text-underline-style:none;text-line-through:none;font-family:Calibri">app-resources</td>
+  text-underline-style:none;text-line-through:none;font-family:Calibri">app-settings</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri">Admin</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Opens the edit for app-resources
-  (multi-language texts, labels etc.). It's disable if the app doesn't have
-  resource-values to configure.<span style="mso-spacerun:yes">&nbsp;</span></td>
+  text-line-through:none;font-family:Calibri">Opens the edit dialog for the
+  app-settings. It's disabled if the app doesn't have setting-values to
+  configure.<span style="mso-spacerun:yes">&nbsp;</span></td>
  </tr>
- <tr height="20" style="height:15.0pt">
-  <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
+ <tr height="60" style="height:45.0pt">
+  <td height="60" class="xl6522490" align="left" width="130" style="height:45.0pt;
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
   text-underline-style:none;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none">zone</td>
+  background:#D9D9D9;mso-pattern:#D9D9D9 none">app-resources</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
@@ -473,19 +472,34 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
-  #D9D9D9 none">Opens the manage all apps dialog.</td>
+  #D9D9D9 none">Opens the edit for app-resources (multi-language texts, labels
+  etc.). It's disable if the app doesn't have resource-values to
+  configure.<span style="mso-spacerun:yes">&nbsp;</span></td>
+ </tr>
+ <tr height="20" style="height:15.0pt">
+  <td height="20" class="xl6522490" align="left" width="130" style="height:15.0pt;
+  width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
+  text-underline-style:none;text-line-through:none;font-family:Calibri">zone</td>
+  <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri">Admin</td>
+  <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
+  color:black;font-weight:400;text-decoration:none;text-underline-style:none;
+  text-line-through:none;font-family:Calibri">Opens the manage all apps dialog.</td>
  </tr>
  <tr height="40" style="height:30.0pt">
   <td height="40" class="xl6722490" align="left" width="130" style="height:30.0pt;
   width:98pt;font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:
   underline;text-underline-style:single;text-line-through:none;font-family:
-  Calibri"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Custom-Code">custom</a></td>
+  Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/2sxc/wiki/Html-Js-Command-Custom-Code">custom</a></td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Special</td>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Special</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
-  text-line-through:none;font-family:Calibri">Execute custom javascript<br>
+  text-line-through:none;font-family:Calibri;background:#D9D9D9;mso-pattern:
+  #D9D9D9 none">Execute custom javascript<br>
     * customCode - some JS like "alert('hello');"</td>
  </tr>
  <tr height="40" style="height:30.0pt">
@@ -493,18 +507,16 @@ To understand the internals, check out the [source code][actionsjs]. These are t
   width:98pt;font-size:11.0pt;color:black;font-weight:400;text-decoration:none;
   text-underline-style:none;text-line-through:none;font-family:Calibri;
   border-top:none;border-right:none;border-bottom:.5pt solid black;border-left:
-  none;background:#D9D9D9;mso-pattern:#D9D9D9 none">more</td>
+  none">more</td>
   <td class="xl6522490" align="left" width="84" style="width:63pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:none;border-right:none;
-  border-bottom:.5pt solid black;border-left:none;background:#D9D9D9;
-  mso-pattern:#D9D9D9 none">Ui</td>
+  border-bottom:.5pt solid black;border-left:none">Ui</td>
   <td class="xl6522490" align="left" width="436" style="width:327pt;font-size:11.0pt;
   color:black;font-weight:400;text-decoration:none;text-underline-style:none;
   text-line-through:none;font-family:Calibri;border-top:none;border-right:none;
-  border-bottom:.5pt solid black;border-left:none;background:#D9D9D9;
-  mso-pattern:#D9D9D9 none">Only needed in toolbars, creates a "…"
-  button which flips through the menu-buttons.<span style="mso-spacerun:yes">&nbsp;</span></td>
+  border-bottom:.5pt solid black;border-left:none">Only needed in toolbars,
+  creates a "…" button which flips through the menu-buttons.<span style="mso-spacerun:yes">&nbsp;</span></td>
  </tr>
  <!--[if supportMisalignedColumns]-->
  <tr height="0" style="display:none">
@@ -514,6 +526,9 @@ To understand the internals, check out the [source code][actionsjs]. These are t
  </tr>
  <!--[endif]-->
 </tbody></table>
+
+
+
 
 
 
