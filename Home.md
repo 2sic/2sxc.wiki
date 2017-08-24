@@ -26,6 +26,8 @@ it also include instructions how to export/import data, working with the image r
 1. [REST API to get/edit/delete content-items and WebApi](WebApi) - ca. 50%
 1. [Data Sources - all](DotNet-DataSources-All) and [more APIs](DotNet-DataSource) - ca. 90%
 
+## Concepts (work in progress)
+1. [How DNN modules map to the data items](Concept-Dnn-Module)
 
 ## ToDo: Next topics to document
 * [LINQ examples](DotNet-Query-Linq) on working with relationships, filtering etc. (2rm)
