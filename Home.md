@@ -28,6 +28,8 @@ it also include instructions how to export/import data, working with the image r
 
 ## Concepts (work in progress)
 1. [How DNN modules map to the data items](Concept-Dnn-Module)
+1. [Hiding advanced features](Concept-Hide-Advanced-Features)
+1. [DNN / Evoq Page Publishing / Versioning Workflow in 2sxc 9.5](Concept-Dnn-Evoq-Page-Publishing)
 
 ## ToDo: Next topics to document
 * [LINQ examples](DotNet-Query-Linq) on working with relationships, filtering etc. (2rm)
