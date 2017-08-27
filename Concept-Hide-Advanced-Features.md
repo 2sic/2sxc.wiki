@@ -17,9 +17,7 @@ This is very simple - 2sxc asks DNN if there is a security group called **2sxc D
 ## Custom Toolbars
 You can create any kind of toolbar, and you can decide to show/hide which ever you want based on security roles in DNN. This requires standard C# / Razor skills and is not explained more in detail right now. 
 
-Note that you'll find some snippets which should help you...
-
-TODO
+Note that you'll find some snippets which should help you in the snippets, to both check what group a user is in, and to generate various custom toolbars. 
 
 
 

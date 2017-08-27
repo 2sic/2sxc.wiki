@@ -154,9 +154,8 @@ As mentioned, this is the default setup. In the case of data-oriented apps, whic
 
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc 6, previously it was handled a bit differently
+1. Introduces in 2sxc 9.5
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
