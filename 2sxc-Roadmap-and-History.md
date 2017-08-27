@@ -8,13 +8,19 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 * [x] Replace Quick-Dialogs with Angular4 implementation
 
 ### Version 9.3
-[x] Item-Level versioning, history and rollback
+* [x] Item-Level versioning, history and rollback
 
 ### Version 9.4
-[x] Drop all dependencies to Telerik - file browser using ADAM
+* [x] Drop all dependencies to Telerik - file browser using ADAM
 
 ### Version 9.5
-[ ] Support for DNN/Evoq Page Publishing
+* [ ] [Support for DNN/Evoq Page Publishing](Concept-Dnn-Evoq-Page-Publishing)
+
+
+### Future
+* [ ] Support for Schema-Free Content
+* [ ] Support for persisting data to the file-system instead of DB
+* [ ] ...or whatever is needed next :)
 
 
 ## 2sxc History
