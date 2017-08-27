@@ -3,9 +3,9 @@
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ### Version 9.0 - 9.4
-[x] Change data access to Entity Framework Core
-[x] Change IoC Layer to use .net Core mechanisms
-[x] Replace Quick-Dialogs with Angular4 implementation
+* [x] Change data access to Entity Framework Core
+* [x] Change IoC Layer to use .net Core mechanisms
+* [x] Replace Quick-Dialogs with Angular4 implementation
 
 ### Version 9.3
 [x] Item-Level versioning, history and rollback
