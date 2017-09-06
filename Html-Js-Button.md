@@ -150,7 +150,8 @@ Note that retrieving defaults requires the button to know which command it's for
 1. string `classes` comma separated list of class-names like `makeRed,glowHover`
 1. function `dynamicClasses(settings)` can be used to dynamically build classes depending on the situation
 1. bool/function ~~`showCondition`~~ (_API still experimental_) - used to dynamically choose if this button should be shown or not
-1. bool ~~`disabled`~~ (_API still experimental_) would disable the click on a button. 
+1. bool ~~`disabled`~~ (_API still experimental_) would disable the click on a button
+1. bool `partOfPage` (_new in 2sxc 9.5_) determines if resulting changes should effect the [Evoq/DNN Page Publishing](Concept-Dnn-Evoq-Page-Publishing)
 
 ## Some more Notes
 Because the button is often passed around as plain text/html, it can't rely on hidden variables to keep track of anything. This is why the `onclick` is so verbose, like `onclick="$2sxc(4030).manage.run({"action": "edit", "entityId": 42 })`. This is to ensure it always survives the text-round-trip. 
