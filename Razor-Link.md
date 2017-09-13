@@ -29,13 +29,20 @@ This example creates a link to the current page, adding _either_ `?id=27` _or_ `
 [//]: # "Some explanations on the functionality"
 The `Link`-object is always available in all Razor-templates. Internally it uses the DNN API to get the correct url. 
 
-## Using @Link.To
+## Using @Link.To()
 Example:
 
 ```Razor
 @Link.To(parameters: "id=17")
 @Link.To(parameters: "id=403&category=all")
 
+```
+
+## Using @Link.Base() for JavaScript SPA modules
+This is new in 2sxc v9.5.1. It ensures that the url can be used for SPAs, as some pages will otherwise provide a wrong link (like home) which then breaks the SPA.
+
+```html
+<base href="@Link.Base()">
 ```
 
 ## Notes and Clarifications
@@ -49,6 +56,9 @@ To promote long term API stability, we require all parameters to be named when u
 <!-- this will work -->
 @Link.To(parameters: "id=17")
 @Link.To(parameters: "id=403&category=all")
+
+<!-- new in 2sxc 9.5.1 -->
+@Link.To(pageId: 40, parameters: "id=403&category=all")
 
 <!-- this won't work -->
 @Link.To("id=17")
@@ -68,7 +78,7 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in 2sxc 8.4
-2. 
+2. Enhanced in 2sxc 9.5.1 with Base() and with parameter pageId on Link.To
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
