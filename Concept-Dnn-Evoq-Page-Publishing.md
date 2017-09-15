@@ -79,7 +79,7 @@ This sounds simple, but it's very complex because 2sxc can be used in many scena
 ### Activating Page Publishing Feature on 2sxc
 You don't have to do anything - 2sxc asks the environment (DNN/Evoq) it it expects any publishing steps, and will automatically adjust its behavoir. 
 
-*** todo img with setting ***
+<img src="assets/concepts/evoq-settings-for-workflow.jpg" width="100%">
 
 ### Making Changes Start a DNN-Page Versioning
 This too happens automatically, if the page has a publishing setup in DNN/Evoq.
@@ -137,11 +137,32 @@ When a page is published, DNN/Evoq will tell each module that it should now publ
 
 Note that other streams are not auto-published. This is to prevent side-effects. For example, a Blog-View could have additional streams to visualize authors, categories etc. but these will not be auto-published, as it is assumed that these are helper-data and not specifically on-page data for this page. 
 
-### Inner Content Handling
+## Inner Content Handling (Very Rich Content)
 Inner Content is not currently treated as belonging to the page, as it is inside content which is already drafted/published. So inner-content is always published when created. 
 
 Note that this is not fully tested/implemented, you may have unexpected consequences when working with inner content. 
 
+## Image And Asset Handling
+Images and assets are not versioned / published, as DNN provides no effective way to enable this. So as of now, the following will happen:
+
+1. if a content-type has a file-field using ADAM with a single file (not library), then draging in an additional file will behave like the publishing, because the new file has a new number, and this is not in use till the item is published
+1. if the user drags in an updated file with the same name, it will internally receive a number at the end, and also stay unpublished, as it's a different file on the server
+1. if a user manually replaces a file (not drag-drop in ADAM) or _deletes_ a file and then uploads the file with the same name, then this file is live, as it really changed the file on the server
+1. if you are using a library-field in ADAM (often used in galleries), then these files are automatically live as well, and deleted files are also removed immediately 
+
+In case you are using an ADAM library and would like to only show the files which existed before you created an unpublished draft, this can be done in your template. Just remember that certain changes (like file-changes on the server) could change the modified date, and that deleting files also really removes live files as well. Here's how you can change your Razor:
+
+```razor
+@* before, showing all files *@
+@foreach(var pic in AsAdam(Content, "Files").Files) {
+    <span>@pic.FileName, @pic.LastModificationTime</span><br>
+}
+
+@* only showing "older" files *@
+@foreach(var pic in ((IEnumerable<ToSic.SexyContent.Adam.AdamFile>)AsAdam(Content, "Files").Files).Where(f => f.LastModificationTime <= Content.Modified)) {
+    <span>@pic.FileName, @pic.LastModificationTime</span><br>
+}
+```
 
 ## Notes and Clarifications
 As mentioned, this is the default setup. In the case of data-oriented apps, which query data from somewhere, you may have other expectations. At the moment there is no additional mechanism to customize this any further, but we believe that you can easily cover all possible scenarios with this setup. 
