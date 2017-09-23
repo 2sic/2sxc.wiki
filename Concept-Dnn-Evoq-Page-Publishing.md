@@ -137,6 +137,10 @@ When a page is published, DNN/Evoq will tell each module that it should now publ
 
 Note that other streams are not auto-published. This is to prevent side-effects. For example, a Blog-View could have additional streams to visualize authors, categories etc. but these will not be auto-published, as it is assumed that these are helper-data and not specifically on-page data for this page. 
 
+### Publishing Additional Items
+If you want to auto-publish additional items, just add them to a stream **PartOfPage**, like this:
+[todo: image]
+
 ## Inner Content Handling (Very Rich Content)
 Inner Content is not currently treated as belonging to the page, as it is inside content which is already drafted/published. So inner-content is always published when created. 
 
