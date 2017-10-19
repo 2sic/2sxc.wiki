@@ -3,10 +3,42 @@
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ## Next Releases
-### Version 9.5
-* [ ] [Support for DNN/Evoq Page Publishing](Concept-Dnn-Evoq-Page-Publishing)
+### Version 9.7 - the JSON-Entities Upgrade
+* [x] Support to persist entities as JSON in repository (DB)
+* [x] Basic support for schema-free entities
+* [x] Support for code-provided content-types, which allows faster feature-evolution
+* [x] Support for JSON based i18n on code-provided content-types, to allow better translation
+* [ ] Ensure export/import of data of these new content-types (req. extensive refactoring)
 
+### Version 9.9 - the Visual Query Upgrade
+* [ ] SqlDataSource in Visual Query Designer
+* [ ] Show DataSources which have Fallback-In-Streams in Visual Query Designer
+* [ ] UI Updates on Visual Query Designer, to better fit current needs
+* [ ] More help documentation for various data sources in Visual Query Designer
+* [ ] (probably) built-in support for Angular 5
 
+### Version 9.8 - the JSON Enhancement Package
+* [ ] Enable slow (hybrid) migration of existing (installed) system-types to new json-types
+
+### Version 9.10 - another Visual Query Upgrade
+* [ ] Enhance relationship filter to enable filtering on other fields of related items
+* [ ] Enhance other data sources with features which so far were not available in the visual designer
+
+### Version 9.? - app-level JSON content-types
+* [ ] Provide ability for Apps to 
+
+### Version 9.? - In-Page List-Management
+* [ ] Provide functionality to add/remove items in sub-lists (like tags) of an item, directly on the page
+
+### Version 9.? - Anonymous Data Creation
+* [ ] Ability to use WebAPIs to create data from end-users, automatically saving that data as draft
+* [ ] Ability to use WebAPIs to edit data for certain user groups, automatically saving changes as draft
+
+### Version 9.? - TypeScript Upgrade
+* [ ] Refactor on-page JavaScript code to use TypeScript
+* [ ] Enhance toolbar generation to provide "default-toolbar-with-minor-changes"
+* [ ] Provide typings for all kinds of toolbar-generationg JS, making it easier to create custom toolbars
+ 
 ## Future
 * [ ] Support for Schema-Free Content
 * [ ] Support for persisting data to the file-system instead of DB
@@ -47,3 +79,10 @@ Mostly smaller bugfixes
 
 ### Version 9.4
 * [x] Drop all dependencies to Telerik - file browser using ADAM
+
+### Version 9.5
+* [x] [Support for DNN/Evoq Page Publishing](Concept-Dnn-Evoq-Page-Publishing)
+
+### Version 9.6
+* [x] [Extensive logging system to watch all internals](https://2sxc.org/en/blog/post/releasing-2sxc-9-6-with-extensive-logging)
+
