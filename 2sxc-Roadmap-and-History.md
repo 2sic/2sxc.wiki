@@ -4,11 +4,22 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 
 ## Next Releases
 ### Version 9.7 - the JSON-Entities Upgrade
-* [x] Support to persist entities as JSON in repository (DB)
-* [x] Basic support for schema-free entities
-* [x] Support for code-provided content-types, which allows faster feature-evolution
-* [x] Support for JSON based i18n on code-provided content-types, to allow better translation
-* [ ] Ensure export/import of data of these new content-types (req. extensive refactoring)
+* [x] New features in entity json serialization
+  * [x] Support for schema-free (very dynamic) entities
+* [x] new features in content-type json serialization
+    * [x] defined json format for content-types
+    * [x] full serialization and deserialization of json-based content types
+* [x] SQL IRepository storage enhancements
+    * [x] extended SQL table Entities to also store AppId and ContentType (name) to ensure that json-entities can be stored
+    * [x] Support to persist entities as JSON in repository (DB)
+* [x] file-storage implementation of IRepository loader, to created a standard-based app-content-types provider
+    * [x] Ability to provide file-based json content-types at a system level, which is probably the better solution for most scenarios (more flexible, easier to spot changes, etc.) 
+* [x] global content-types system
+    * [x] Support for code-provided content-types, which allows faster feature-evolution
+    * [x] ~~Support for JSON based i18n on code-provided content-types, to allow better translation~~ removed again, as not needed
+* [x] Ensure export/import of data of these new content-types (req. extensive refactoring)
+* [x] extensive automated testing of these new features
+
 
 ### Version 9.9 - the Visual Query Upgrade
 * [ ] SqlDataSource in Visual Query Designer
