@@ -3,7 +3,7 @@
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ## Next Releases
-### Version 9.7 - the JSON-Entities Upgrade
+### Version 9.7 - the JSON-Content-Types & Entities Upgrade
 * [x] New features in entity json serialization
   * [x] Support for schema-free (very dynamic) entities
 * [x] new features in content-type json serialization
@@ -21,14 +21,14 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 * [x] extensive automated testing of these new features
 
 
-### Version 9.9 - the Visual Query Upgrade
+### Version 9.8 - the Visual Query Upgrade
 * [ ] SqlDataSource in Visual Query Designer
 * [ ] Show DataSources which have Fallback-In-Streams in Visual Query Designer
 * [ ] UI Updates on Visual Query Designer, to better fit current needs
 * [ ] More help documentation for various data sources in Visual Query Designer
 * [ ] (probably) built-in support for Angular 5
 
-### Version 9.8 - the JSON Enhancement Package
+### Version 9.9 - the JSON Enhancement Package
 * [ ] Enable slow (hybrid) migration of existing (installed) system-types to new json-types
 
 ### Version 9.10 - another Visual Query Upgrade
