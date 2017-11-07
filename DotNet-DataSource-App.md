@@ -69,7 +69,7 @@ You should find some code examples in this demo App
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc ?
+1. Introduced in EAV 3.x, in 2sxc ?
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer

@@ -70,7 +70,7 @@ These are all the data sources which are either provided in the default installa
   <td height="60" class="xl6522490" width="130" style="height:45.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
   text-underline-style:single;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/App.cs">App</a></td>
+  background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="DotNet-DataSource-App">App</a></td>
   <td class="xl6622490" width="84" style="width:63pt;font-size:11.0pt;color:black;
   font-weight:400;text-decoration:none;text-underline-style:none;text-line-through:
   none;font-family:Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none">Organize</td>
@@ -84,7 +84,7 @@ These are all the data sources which are either provided in the default installa
  <tr height="60" style="height:45.0pt">
   <td height="60" class="xl6522490" width="130" style="height:45.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
-  text-underline-style:single;text-line-through:none;font-family:Calibri"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/AttributeFilter.cs">AttributeFilter</a></td>
+  text-underline-style:single;text-line-through:none;font-family:Calibri"><a href="DotNet-DataSource-AttributeFilter">AttributeFilter</a></td>
   <td class="xl6622490" width="84" style="width:63pt;font-size:11.0pt;color:black;
   font-weight:400;text-decoration:none;text-underline-style:none;text-line-through:
   none;font-family:Calibri">Modify Data</td>
