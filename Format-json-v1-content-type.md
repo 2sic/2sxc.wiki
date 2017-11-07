@@ -146,7 +146,7 @@ This should not affect you, as it's not meant to be managed by anybody else than
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
 * [Format: Json V1](Format-json-v1)
-* [Concepts: file provided content-types](Concept-file-provided-content-types)
+* [Concepts: file provided content-types](Concept-File-Provided-Content-Types)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"

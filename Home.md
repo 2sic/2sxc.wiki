@@ -31,7 +31,7 @@ it also include instructions how to export/import data, working with the image r
 1. [How DNN modules map to the data items](Concept-Dnn-Module)
 1. [Hiding advanced features](Concept-Hide-Advanced-Features)
 1. [DNN / Evoq Page Publishing / Versioning Workflow in 2sxc 9.5](Concept-Dnn-Evoq-Page-Publishing)
-1. [file system provided content-types in 2sxc 9.7](Concept-file-provided-content-types)
+1. [file system provided content-types in 2sxc 9.7](Concept-File-Provided-Content-Types)
 
 ## ToDo: Next topics to document
 * [LINQ examples](DotNet-Query-Linq) on working with relationships, filtering etc. (2rm)

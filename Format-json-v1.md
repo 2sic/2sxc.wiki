@@ -37,7 +37,7 @@ As of now (2sxc 9.7) such a package can only contain 1 root item (a content-type
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
 * [Format: Json V1 Content-types](Format-json-v1-content-type)
-* [Concepts: file provided content-types](Concept-file-provided-content-types)
+* [Concepts: file provided content-types](Concept-File-Provided-Content-Types)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
