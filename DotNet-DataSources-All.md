@@ -204,7 +204,7 @@ These are all the data sources which are either provided in the default installa
  <tr height="80" style="height:60.0pt">
   <td height="80" class="xl6522490" width="130" style="height:60.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
-  text-underline-style:single;text-line-through:none;font-family:Calibri"><a href="https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnSqlDataSource.cs">DnnSql
+  text-underline-style:single;text-line-through:none;font-family:Calibri"><a href="https://github.com/2sic/2sxc/wiki/DotNet-DataSource-DnnSqlDataSource">DnnSql
   DataSource</a></td>
   <td class="xl6622490" width="84" style="width:63pt;font-size:11.0pt;color:black;
   font-weight:400;text-decoration:none;text-underline-style:none;text-line-through:
