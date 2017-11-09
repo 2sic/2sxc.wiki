@@ -1,7 +1,7 @@
 # Data Source: SqlDataSource
 
 ## Purpose / Description
-The **SqlDataSource** [DataSource](ds) is part of the [Standard EAV Data Sources](eavds). It lets you use data from SQL databases as if they were entities.  
+The **SqlDataSource** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It lets you use data from SQL databases as if they were entities.  
 
 ## How to use with the Visual Query
 When using the [Visual Query Designer][vqd] you can just drag it into your query. The `Default` out will contain the items from the DB:
@@ -20,13 +20,13 @@ You can then configure your connection to the DB and Query as you need it:
 
 ## Understanding the Settings
 
-### Title
+### Title & Notes
 This is just for your notes, to remind you what this is for and to put notes about anything you wanted to remember. 
 
 <img src="assets/data-sources/sqldatasource-config-title-notes.png" width="100%">
 
 ### Connection
-There are two ways to connect to SQL databases: using a **Connection Name** (which points to a detailed connection string in the DB) or using a detailed **Connection String** as you need it. We recommend to use connection names where possible. If you provide both, the connection name will be used:
+There are two ways to connect to SQL databases: using a **Connection Name** (which points to a detailed connection string in the _web.config_) or using a detailed **Connection String** as you need it. We recommend to use connection names where possible. If you provide both, the connection name will be used:
 
 <img src="assets/data-sources/sqldatasource-config-connection.png" width="100%">
 
@@ -37,7 +37,7 @@ The **Query** section has quite a lot of options, most of which are not required
 
 Here's what you need to know
 * Content Type
-  * all entities must have a type-name - so you can just enter something here - in most cases the exact name isn't important, because you usually don't referr back to this, unless further processing will try to filter this or something
+  * all entities must have a type-name - so you can just enter something here - in most cases the exact name isn't important, because you usually don't refer back to this, unless further processing will try to filter this or something
 * EntityId and EntityTitle
   * when using entities in 2sxc / EAV, each entity must be able to supply a title and an ID which is an integer. This is important for internal data processing to work. 
   * For this to work with SQL, the source needs to know what data-fields to use for this. By default it will use a field called `EntityId` and `EntityTitle`, but you can also use any other field - in which case you must supply the names in the following fields. 
@@ -83,5 +83,5 @@ You should find some code examples in this demo App
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer
-[eavds]: DotNet-DataSource-All
+[eavds]: DotNet-DataSources-All
 [ds]: DotNet-DataSource

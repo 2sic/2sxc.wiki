@@ -1,7 +1,7 @@
 # Data Source: App
 
 ## Purpose / Description
-The **App** [DataSource](ds) is part of the [Standard EAV Data Sources](eavds). It provides all items of the current App or of another App if needed. 
+The **App** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It provides all items of the current App or of another App if needed. 
 
 ## How to use with the Visual Query
 When using the [Visual Query Designer][vqd] you can just drag it into your query. Now you can create out-connections with the names of the types you need - which looks like this:
@@ -73,5 +73,5 @@ You should find some code examples in this demo App
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer
-[eavds]: DotNet-DataSource-All
+[eavds]: DotNet-DataSources-All
 [ds]: DotNet-DataSource
