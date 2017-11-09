@@ -3,7 +3,7 @@
 ## Purpose / Description
 The **App** [DataSource](ds) is part of the [Standard EAV Data Sources](eavds). It provides all items of the current App or of another App if needed. 
 
-## How to use with the Visual Query Designer
+## How to use with the Visual Query
 When using the [Visual Query Designer][vqd] you can just drag it into your query. Now you can create out-connections with the names of the types you need - which looks like this:
 
 <img src="assets/data-sources/app-out-2-in-0.png" width="100%">

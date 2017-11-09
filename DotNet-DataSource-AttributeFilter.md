@@ -3,7 +3,7 @@
 ## Purpose / Description
 The **AttributeFilter** [DataSource](ds) is part of the [Standard EAV Data Sources](eavds). It removes values from items so that the result is smaller, and doesn't publish confidential data. It's primarily used when providing data as JSON, so that not all values are published. 
 
-## How to use with the Visual Query Designer
+## How to use with the Visual Query
 When using the [Visual Query Designer][vqd] you can just drag it into your query. Now you can configure what properties you want an not. The following shows a demo which delivers both the data as-is, and also filtered to only deliver `Name` and `Country`:
 
 <img src="assets/data-sources/attribute-filter-basic.png" width="100%">
