@@ -54,6 +54,16 @@ CreatedOnDate,PortalGroupID
 ```
 This will automatically use the `id` parameter from the URL to filter the result. 
 
+## Using Another Entity As SQL Parameter
+You can of course use the `In` stream to provide entities which configure the SQL. The following example has a content-type `SqlSetting` with only one item (to make the example easier to understand). The [App DataSource](DotNet-DataSource-App) delivers this in the `AppSetting` stream, which also goes into the Sql as `AppSetting` and is then used as a token in the SQL:
+
+<img src="assets/data-sources/sqldatasource-using-entity-as-config.png" width="100%">
+
+## Using A Value from a Module-Instance as SQL Parameter
+This works like in the App-example: Provide the data from the [ModuleDataSource](DotNet-DataSource-ModuleDataSource) as an `In` stream to the SqlDataSource, and use that to filter:
+
+<img src="assets/data-sources/sqldatasource-using-instance-as-config.png" width="100%">
+
 ## Programming With The SqlDataSource DataSource
 _Note: We recommend to use the Visual Query where possible, as it's easier to understand and is consistant for C# and JavaScript. It's also better because it separates data-retrieval from visualization._
 
