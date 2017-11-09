@@ -341,7 +341,7 @@ These are all the data sources which are either provided in the default installa
   <td height="100" class="xl6522490" width="130" style="height:75.0pt;width:98pt;
   font-size:11.0pt;color:#0563C1;font-weight:400;text-decoration:underline;
   text-underline-style:single;text-line-through:none;font-family:Calibri;
-  background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="https://github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PublishingFilter.cs">PublishingFilter</a></td>
+  background:#D9D9D9;mso-pattern:#D9D9D9 none"><a href="DotNet-DataSource-PublishingFilter">PublishingFilter</a></td>
   <td class="xl6622490" width="84" style="width:63pt;font-size:11.0pt;color:black;
   font-weight:400;text-decoration:none;text-underline-style:none;text-line-through:
   none;font-family:Calibri;background:#D9D9D9;mso-pattern:#D9D9D9 none">Filter</td>
