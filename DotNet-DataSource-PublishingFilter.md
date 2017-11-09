@@ -8,6 +8,9 @@ When using the [Visual Query Designer][vqd] you can just drag it into your query
 
 <img src="assets/data-sources/app-compare-no-in-with-publishing-filter.png" width="100%">
 
+## Configuring the PublishingFilter DataSource
+The PublishingFilter has no configuration. 
+
 ## How does it work?
 Since the published/unpublished is a very common query, internally the cache actually already provides different streams for this - and the PublishingFilter simply chooses the stream based on the current permissions. 
 
