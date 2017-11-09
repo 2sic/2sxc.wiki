@@ -42,6 +42,18 @@ Here's what you need to know
   * when using entities in 2sxc / EAV, each entity must be able to supply a title and an ID which is an integer. This is important for internal data processing to work. 
   * For this to work with SQL, the source needs to know what data-fields to use for this. By default it will use a field called `EntityId` and `EntityTitle`, but you can also use any other field - in which case you must supply the names in the following fields. 
 
+## Using URL Parameters in Queries
+The SQL DataSource can also use queries which use URL Parameters. It's safe and automatically prevent SQL Injection. For example, you can do the following:
+
+```sql
+SELECT TOP (1000) PortalId as EntityId, HomeDirectory as EntityTitle,PortalID,ExpiryDate,
+AdministratorRoleId,GUID,HomeDirectory,
+CreatedOnDate,PortalGroupID
+  FROM [Portals]
+  Where PortalId = [QueryString:Id]
+```
+This will automatically use the `id` parameter from the URL to filter the result. 
+
 ## Programming With The SqlDataSource DataSource
 _Note: We recommend to use the Visual Query where possible, as it's easier to understand and is consistant for C# and JavaScript. It's also better because it separates data-retrieval from visualization._
 
