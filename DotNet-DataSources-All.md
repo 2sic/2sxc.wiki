@@ -88,14 +88,15 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/CacheAllStreams.cs">CacheAllStreams</a></td>
+    <td><a href="DotNet-DataSource-CacheAllStreams">CacheAllStreams</a></td>
     <td>Caching</td>
-    <td>Every
-      stream on this "In" are also available on the "Out" but
-      cached a certain amount of time or till the upstream source is invalidated.
-      <br>
-      <code>ToSic.Eav.DataSources.Caches.CacheAllStreams</code>
-    </td>
+    <td>
+      <details>
+        <summary>
+          Cache all streams passing through (...)
+        </summary>
+        Every stream on this "In" are also available on the "Out" but cached a certain amount of time or till the upstream source is invalidated.
+      </details>
   </tr>
   <tr>
     <td><a href="DotNet-DataSource-ContentTypeFilter">ContentTypeFilter</a> EntityTypeFilter </td>
