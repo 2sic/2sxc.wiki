@@ -211,12 +211,11 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/OwnerFilter.cs">OwnerFilter</a></td>
+    <td><a href="DotNet-DataSource-OwnerFilter">OwnerFilter</a></td>
     <td>Filter</td>
     <td>Returns only items which are "owned" =
       created by a specific person. Great for tools where the users have their own
-      data / registrations which they can still modify.<br>
-      <code>ToSic.Eav.DataSources.OwnerFilter</code>
+      data / registrations which they can still modify.
     </td>
   </tr>
   <tr>
