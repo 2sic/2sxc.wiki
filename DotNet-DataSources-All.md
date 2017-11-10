@@ -98,6 +98,19 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
+    <td><a href="DotNet-DataSource-ContentTypeFilter">ContentTypeFilter</a> EntityTypeFilter </td>
+    <td>Filter</td>
+    <td>
+      <details>
+        <summary>
+          Only items of a specific content-type (...)
+        </summary>
+        Returns
+      only items which are of a certain content-type.<br>
+      Note: was previously called EntityTypeFilter.
+      </details>
+  </tr>
+  <tr>
     <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">CsvDataSource</a></td>
     <td>Get Data</td>
     <td>Lets you read a CSV file and provide the data as
@@ -173,19 +186,6 @@ These are all the data sources which are either provided in the default installa
       the string provided.<br>
       <code>ToSic.Eav.DataSources.EntityIdFilter</code>
     </td>
-  </tr>
-  <tr>
-    <td><a href="DotNet-DataSource-ContentTypeFilter">ContentTypeFilter</a> EntityTypeFilter </td>
-    <td>Filter</td>
-    <td>
-      <details>
-        <summary>
-          Only items of a specific content-type (...)
-        </summary>
-        Returns
-      only items which are of a certain content-type.<br>
-      Note: was previously called EntityTypeFilter.
-      </details>
   </tr>
   <tr>
     <td>ExternalData DataSource</td>
