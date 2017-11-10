@@ -52,7 +52,7 @@ These are all the data sources which are either provided in the default installa
   </tr>
   <tr>
     <td><a href="DotNet-DataSource-AttributeFilter">AttributeFilter</a></td>
-    <td>Modify Data</td>
+    <td>Modify</td>
     <td>
       <details>
         <summary>
@@ -260,7 +260,7 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td ><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/QuickCache.cs">QuickCache</a></td>
+    <td>QuickCache</td>
     <td >(internal)</td>
     <td >
       <details>
@@ -269,7 +269,8 @@ These are all the data sources which are either provided in the default installa
         </summary>
           The quick and simple cache used by default
       internally.<br>
-      <code>ToSic.Eav.DataSources.Caches.QuickCache</code>
+      <code>ToSic.Eav.DataSources.Caches.QuickCache</code> <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/QuickCache.cs">QuickCache code</a>
       </details>
   </tr>
   <tr >
