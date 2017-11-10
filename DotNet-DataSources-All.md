@@ -331,9 +331,9 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueSort.cs">ValueSort</a></td>
+    <td><a href="DotNet-DataSource-ValueSort">ValueSort</a></td>
     <td>Sort</td>
-    <td>Sorts the items in the stream asc/desc based on a property. 
+    <td>
       <details>
         <summary>
           Sorts all items (...)

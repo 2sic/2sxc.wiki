@@ -19,6 +19,11 @@ You can also sort multiple fields, so "first sort by xyz, then by xyz" and use d
 ...and of course you can also use url parameters to specify field-names or sort order:
 <img src="assets/data-sources/value-sort-parameterized.png" width="100%">
 
+## Sorting Direction
+For sorting direction you can use either words or numbers
+* asc/desc
+* 1/0
+
 ## Programming With The ValueSort DataSource
 _Note: We recommend to use the Visual Query where possible, as it's easier to understand and is consistant for C# and JavaScript. It's also better because it separates data-retrieval from visualization._
 
