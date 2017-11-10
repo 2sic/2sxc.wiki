@@ -45,9 +45,9 @@ These are all the data sources which are either provided in the default installa
 
 <table>
   <tr>
-    <td>Data Source</td>
-    <td>Purpose</td>
-    <td>Description & Details </td>
+    <td><strong>Data Source</strong></td>
+    <td><strong>Purpose</strong></td>
+    <td><strong>Description &amp; Details</strong></td>
   </tr>
   <tr>
     <td><a href="DotNet-DataSource-App">App</a></td>
@@ -59,8 +59,6 @@ These are all the data sources which are either provided in the default installa
         </summary>
           Provides each content-type on the out-stream..., so that you can use <code>ds["any-type-name"]</code> as if there was a table for each type. <br> FQN: <code>ToSic.Eav.DataSources.App</code>
       </details>
-    
-    </td>
   </tr>
 </table>
 
