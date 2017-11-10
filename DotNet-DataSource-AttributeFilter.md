@@ -57,6 +57,7 @@ _Note: We recommend to use the Visual Query where possible, as it's easier to un
 
 Since this data source is primarily used to slim down results in queries, the code-examples are not provided / maintained. It works, but you'll probably never need it so we don't document it. 
 
+FQN: `ToSic.Eav.DataSources.AttributeFilter`
 
 ## Read also
 

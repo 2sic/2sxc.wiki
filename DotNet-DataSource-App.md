@@ -31,6 +31,7 @@ _Note: We recommend to use the Visual Query where possible, as it's easier to un
 
 Important: to access data of the current App, please use the `App.Data` as it's a pre-build object with the same streams. For example, use `App.Data["BlogPost"]` to get all the BlogPost items. 
 
+FQN: `ToSic.Eav.DataSources.App`
 
 An example code 
 

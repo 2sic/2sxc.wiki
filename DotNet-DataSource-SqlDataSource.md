@@ -67,6 +67,8 @@ This works like in the App-example: Provide the data from the [ModuleDataSource]
 ## Programming With The SqlDataSource DataSource
 _Note: We recommend to use the Visual Query where possible, as it's easier to understand and is consistant for C# and JavaScript. It's also better because it separates data-retrieval from visualization._
 
+FQN: `ToSic.Eav.DataSources.SqlDataSource`
+
 An example code 
 
 ```razor

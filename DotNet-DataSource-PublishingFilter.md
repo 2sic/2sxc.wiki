@@ -20,6 +20,7 @@ _Note: We recommend to use the Visual Query where possible, as it's easier to un
 
 Because of limited resources we haven't documented this yet. You'll figure it out based on other examples :).  
 
+FQN: `ToSic.Eav.DataSources.PublishingFilter`
 
 ## Read also
 

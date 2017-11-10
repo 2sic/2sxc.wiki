@@ -10,6 +10,9 @@ This is what it looks like:
 ## How to use 
 Internally the DnnSqlDataSource is exactly the same as the [SqlDataSource](DotNet-DataSource-SqlDataSource) just with fewer options, because you cannot choose most of the settings. Please consult the [SqlDataSource documentation](DotNet-DataSource-SqlDataSource) to see how you can use it. 
 
+## Coding
+
+FQN: `ToSic.SexyContent.Environment.Dnn7.DataSources.DnnSqlDataSource`
 
 ## Read also
 * [Source code of the DnnSqlDataSource](https://github.com/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnSqlDataSource.cs)

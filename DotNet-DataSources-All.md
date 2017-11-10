@@ -33,16 +33,12 @@ These are all the data sources which are either provided in the default installa
 
 
 
-
 <table>
-<tbody>
   <tr>
     <td><strong>Data Source</strong></td>
     <td><strong>Purpose</strong></td>
     <td><strong>Description &amp; Details</strong></td>
   </tr>
-
-
   <tr>
     <td><a href="DotNet-DataSource-App">App</a></td>
     <td>Organize</td>
@@ -51,220 +47,290 @@ These are all the data sources which are either provided in the default installa
         <summary>
           Provides each content-type on the out-stream (...)
         </summary>
-          Provides each content-type on the out-stream, so that you can use <code>ds["any-type-name"]</code> as if there was a table for each type. <br> FQN: <code>ToSic.Eav.DataSources.App</code>
+        Provides each content-type on the out-stream, so that you can use <code>ds["any-type-name"]</code> as if there was a table for each type.
       </details>
   </tr>
-
-
- <tr>
-  <td><a href="DotNet-DataSource-AttributeFilter">AttributeFilter</a></td>
-  <td>Modify Data</td>
-  <td>Removes properties on the entities, typically
-  before you stream it to JSON, so that only the fields you want are
-  transmitted .<br>
-    <code>ToSic.Eav.DataSources.AttributeFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/BaseCache.cs">BaseCache</a></td>
-  <td width="84">internal   use</td>
-  <td>The
-  base class for all system caches (QuickCache, FarmCache, etc.)<br>
-    <code>ToSic.Eav.DataSources.Caches.BaseCache</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/BaseDataSource.cs">BaseDataSource</a></td>
-  <td>internal use</td>
-  <td>This is just the very bottom base class.<br>
-    <code>ToSic.Eav.DataSources.BaseDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/CacheAllStreams.cs">CacheAllStreams</a></td>
-  <td>Caching</td>
-  <td>Every
-  stream on this "In" are also available on the "Out" but
-  cached a certain amount of time or till the upstream source is invalidated.
-  <br>
-    <code>ToSic.Eav.DataSources.Caches.CacheAllStreams</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">CsvDataSource</a></td>
-  <td>Get Data</td>
-  <td>Lets you read a CSV file and provide the data as
-  Entities for further use.<br>
-    <code>ToSic.Eav.DataSources.CsvDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DataTableDataSource.cs">DataTable DataSource</a></td>
-  <td>Get Data</td>
-  <td>Lets
-  you convert a .net DataTable object into a DataSource. This is great for when
-  you find it easier to generate a DataTable, and this will auto-provide it as
-  a stream.<br>
-    <code>ToSic.Eav.DataSources.DataTableDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DeferredPipelineQuery.cs">Deferred Pipeline Query</a></td>
-  <td>internal use</td>
-  <td>This is used internally, because it will
-  auto-generate an entire query-pipeline from configuration and query it, but
-  only if accessed.<br>
-    <code>ToSic.Eav.DataSources.DeferredPipelineQuery</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn FormAndList</a></td>
-  <td>Get Data</td>
-  <td>Will
-  let you access Form-And-List aka UDT (Universal Data Table) data.<br>
-    <code>ToSic.SexyContent.Environment.Dnn7.<br>
-    DataSources.DnnFormAndList</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/wiki/DotNet-DataSource-DnnSqlDataSource">DnnSql
-  DataSource</a></td>
-  <td>Get Data</td>
-  <td>SqlDataSource with predefines the DB to be the
-  DNN-DB and nothing else, based on the SqlDataSource<br>
-    <code>ToSic.SexyContent.Environment.Dnn7.<br>
-    DataSources.DnnSqlDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnUserProfileDataSource.cs">DnnUserProfile DataSource</a></td>
-  <td>Get Data</td>
-  <td>Get DNN users and profiles to create user directories, details-pages etc.<br>
-    <code>ToSic.SexyContent.Environment.Dnn7.<br>
-    DataSources.DnnUserProfileDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityIdFilter.cs">EntityIdFilter</a></td>
-  <td>Filter</td>
-  <td>Return only 0, 1 or more items which fit the IDs in
-  the string provided.<br>
-    <code>ToSic.Eav.DataSources.EntityIdFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityTypeFilter.cs">EntityTypeFilter</a></td>
-  <td>Filter</td>
-  <td>Returns
-  only items which are of a certain content-type.<br>
-    <code>ToSic.Eav.DataSources.EntityTypeFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ExternalDataDataSource.cs">ExternalData
-  DataSource</a></td>
-  <td>internal use</td>
-  <td>This is a base-class for all kinds of external data
-  sources (like Csv…) because it provides more information related to enabling
-  cachning etc.<br>
-    <code>ToSic.Eav.DataSources.ExternalDataDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ModuleDataSource.cs">Module
-  DataSource</a></td>
-  <td>Get
-  Data</td>
-  <td>Will
-  get the content-items assigned to a DNN-Module. This is used internally on
-  each view, but can also be used when using module-data to configure a query.
-  <br>
-    <code>ToSic.SexyContent.DataSources.ModuleDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/OwnerFilter.cs">OwnerFilter</a></td>
-  <td>Filter</td>
-  <td>Returns only items which are "owned" =
-  created by a specific person. Great for tools where the users have their own
-  data / registrations which they can still modify.<br>
-    <code>ToSic.Eav.DataSources.OwnerFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Paging.cs">Paging</a></td>
-  <td>Special</td>
-  <td>Returns
-  only a specific amount of items after skiping another amount; also provides a
-  stream telling you how many items / pages are in the stream, to let you
-  assemble a pager UI element<br>
-    <code>ToSic.Eav.DataSources.Paging</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PassThrough.cs">PassThrough</a></td>
-  <td>internal use</td>
-  <td>This data source doesn't actually do anything - it
-  just lets the data on the in to the out. For internal and testing stuff.
-  <br>
-    <code>ToSic.Eav.DataSources.PassThrough</code></td>
- </tr>
- <tr >
-  <td ><a href="DotNet-DataSource-PublishingFilter">PublishingFilter</a></td>
-  <td>Filter</td>
-  <td>This is
-  part of the "Unpublished-Data" concept. Since each item could be
-  either published or draft, this helps you show the correct ones for the
-  current user based on his edit-rights. It's automatically in the default
-  pipeline, unless you explicitly don't want it. <br>
-    <code>ToSic.Eav.DataSources.PublishingFilter</code></td>
- </tr>
- <tr>
-  <td ><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/QuickCache.cs">QuickCache</a></td>
-  <td >internal use</td>
-  <td >The quick and simple cache used by default
-  internally.<br>
-    <code>ToSic.Eav.DataSources.Caches.QuickCache</code></td>
- </tr>
- <tr >
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/RelationshipFilter.cs">RelationshipFilter</a></td>
-  <td >Filter</td>
-  <td>This
-  helps you find items which are related to another item - like "All Books
-  by Author Daniel Mettler"<br>
-    New in 8.12: In-Stream "Fallback" which is returned if the filter
-  didn't return any hits. <br>
-    <code>ToSic.Eav.DataSources.RelationshipFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/wiki/DotNet-DataSource-SqlDataSource">SqlDataSource</a></td>
-  <td>Get Data</td>
-  <td>This lets you get data from any SQL data base. It
-  also has powerful script-injection protection, so messy parameters won't hurt
-  it.<br>
-    <code>ToSic.Eav.DataSources.SqlDataSource</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/StreamFallback.cs">StreamFallback</a></td>
-  <td>Choose
-  Data</td>
-  <td>Use
-  this to choose from multiple in-streams which data to show. It will use all
-  the in-streams sorted A-Z, and return the first stream which can deliver
-  data. The remaining streams will not be queried. <br>
-    <code>ToSic.Eav.DataSources.StreamFallback</code></td>
- </tr>
- <tr >
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
-  <td>Filter</td>
-  <td>Returns all items where a specified property
-  matches the filter. Very powerfull, with filters like contains, between,
-  etc.<br>
-    New in 8.12: In-Stream "Fallback" which is returned if the filter
-  didn't return any hits. <br>
-    <code>ToSic.Eav.DataSources.ValueFilter</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueSort.cs">ValueSort</a></td>
-  <td>Sort</td>
-  <td>Sorts
-  the items in the stream asc/desc based on a property. <br>
-    <code>ToSic.Eav.DataSources.ValueSort</code></td>
- </tr>
- <tr>
-  <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ViewDataSource.cs">ViewDataSource</a></td>
-  <td>internal use</td>
-  <td>This is technically just the target of a
-  pipeline, which is then routed to the Razor/Token View. Basically just does a
-  full pass-through. <br>
-    <code>ToSic.SexyContent.DataSources.ViewDataSource</code></td>
- </tr>
-
-</tbody></table>
+  <tr>
+    <td><a href="DotNet-DataSource-AttributeFilter">AttributeFilter</a></td>
+    <td>Modify Data</td>
+    <td>
+      <details>
+        <summary>
+          Removes properties on the entities (...)
+        </summary>
+          Removes properties on the entities, typically         before you stream it to JSON, so that only the fields you want are
+        transmitted.
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/BaseCache.cs">BaseCache</a></td>
+    <td width="84">(internal)</td>
+    <td>
+      <details>
+        <summary>
+          Base class (...)
+        </summary>
+          The
+      base class for all system caches (QuickCache, FarmCache, etc.)
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/BaseDataSource.cs">BaseDataSource</a></td>
+    <td>(internal)</td>
+    <td>
+      <details>
+        <summary>
+          Base class (...)
+        </summary>
+          This is just a base class.
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/CacheAllStreams.cs">CacheAllStreams</a></td>
+    <td>Caching</td>
+    <td>Every
+      stream on this "In" are also available on the "Out" but
+      cached a certain amount of time or till the upstream source is invalidated.
+      <br>
+      <code>ToSic.Eav.DataSources.Caches.CacheAllStreams</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">CsvDataSource</a></td>
+    <td>Get Data</td>
+    <td>Lets you read a CSV file and provide the data as
+      Entities for further use.<br>
+      <code>ToSic.Eav.DataSources.CsvDataSource</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DataTableDataSource.cs">DataTable DataSource</a></td>
+    <td>Get Data</td>
+    <td>
+      <details>
+        <summary>
+          Base class for coding only (...)
+        </summary>
+          Lets
+      you convert a .net DataTable object into a DataSource. This is great for when
+      you find it easier to generate a DataTable, and this will auto-provide it as
+      a stream.<br>
+      <code>ToSic.Eav.DataSources.DataTableDataSource</code>
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DeferredPipelineQuery.cs">Deferred Pipeline Query</a></td>
+    <td>(internal)</td>
+    <td>
+      <details>
+        <summary>
+          Internal object to optimize performance (...)
+        </summary>
+          This is used internally, because it will
+      auto-generate an entire query-pipeline from configuration and query it, but
+      only if accessed.<br>
+      <code>ToSic.Eav.DataSources.DeferredPipelineQuery</code>
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn FormAndList</a></td>
+    <td>Get Data</td>
+    <td>Will
+      let you access Form-And-List aka UDT (Universal Data Table) data.<br>
+      <code>ToSic.SexyContent.Environment.Dnn7.<br>
+      DataSources.DnnFormAndList</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="DotNet-DataSource-DnnSqlDataSource">DnnSql DataSource</a>
+    </td>
+    <td>Get Data</td>
+    <td>
+      <details>
+        <summary>
+          DNN Sql DataSource (...)
+        </summary>
+          SqlDataSource which only uses the DNN DB and nothing else, based on the SqlDataSource
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnUserProfileDataSource.cs">DnnUserProfile DataSource</a></td>
+    <td>Get Data</td>
+    <td>Get DNN users and profiles to create user directories, details-pages etc.<br>
+      <code>ToSic.SexyContent.Environment.Dnn7.<br>
+      DataSources.DnnUserProfileDataSource</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityIdFilter.cs">EntityIdFilter</a></td>
+    <td>Filter</td>
+    <td>Return only 0, 1 or more items which fit the IDs in
+      the string provided.<br>
+      <code>ToSic.Eav.DataSources.EntityIdFilter</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityTypeFilter.cs">EntityTypeFilter</a></td>
+    <td>Filter</td>
+    <td>Returns
+      only items which are of a certain content-type.<br>
+      <code>ToSic.Eav.DataSources.EntityTypeFilter</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ExternalDataDataSource.cs">ExternalData DataSource</a>
+    </td>
+    <td>(internal)</td>
+    <td>
+      <details>
+        <summary>
+          Base Class for external data DataSources (...)
+        </summary>
+          This is a base-class for all kinds of external data
+      sources (like Csv…) because it provides more information related to enabling
+      cachning etc.<br>
+      <code>ToSic.Eav.DataSources.ExternalDataDataSource</code>
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ModuleDataSource.cs">Module DataSource</a>
+    </td>
+    <td>Get
+      Data
+    </td>
+    <td>Will
+      get the content-items assigned to a DNN-Module. This is used internally on
+      each view, but can also be used when using module-data to configure a query.
+      <br>
+      <code>ToSic.SexyContent.DataSources.ModuleDataSource</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/OwnerFilter.cs">OwnerFilter</a></td>
+    <td>Filter</td>
+    <td>Returns only items which are "owned" =
+      created by a specific person. Great for tools where the users have their own
+      data / registrations which they can still modify.<br>
+      <code>ToSic.Eav.DataSources.OwnerFilter</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Paging.cs">Paging</a></td>
+    <td>Special</td>
+    <td>Returns
+      only a specific amount of items after skiping another amount; also provides a
+      stream telling you how many items / pages are in the stream, to let you
+      assemble a pager UI element<br>
+      <code>ToSic.Eav.DataSources.Paging</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PassThrough.cs">PassThrough</a></td>
+    <td>(internal)</td>
+    <td>
+      <details>
+        <summary>
+          Do-Nothing DataSource (...)
+        </summary>
+          This data source doesn't actually do anything - it
+      just lets the data on the in to the out. For (internal) and testing stuff.
+      <br>
+      <code>ToSic.Eav.DataSources.PassThrough</code>
+      </details>
+  </tr>
+  <tr >
+    <td ><a href="DotNet-DataSource-PublishingFilter">PublishingFilter</a></td>
+    <td>Filter</td>
+    <td>
+      <details>
+        <summary>
+          Filters items the current user shouldn't see (...)
+        </summary>
+          This is
+      part of the "Unpublished-Data" concept. Since each item could be
+      either published or draft, this helps you show the correct ones for the
+      current user based on his edit-rights. It's automatically in the default
+      pipeline, unless you explicitly don't want it. 
+      </details>
+  </tr>
+  <tr>
+    <td ><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/QuickCache.cs">QuickCache</a></td>
+    <td >(internal)</td>
+    <td >
+      <details>
+        <summary>
+          Internal cache class (...)
+        </summary>
+          The quick and simple cache used by default
+      internally.<br>
+      <code>ToSic.Eav.DataSources.Caches.QuickCache</code>
+      </details>
+  </tr>
+  <tr >
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/RelationshipFilter.cs">RelationshipFilter</a></td>
+    <td >Filter</td>
+    <td>This
+      helps you find items which are related to another item - like "All Books
+      by Author Daniel Mettler"<br>
+      New in 8.12: In-Stream "Fallback" which is returned if the filter
+      didn't return any hits. <br>
+      <code>ToSic.Eav.DataSources.RelationshipFilter</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="DotNet-DataSource-SqlDataSource">SqlDataSource</a></td>
+    <td>Get Data</td>
+    <td>
+      <details>
+        <summary>
+          Get SQL data as entities (...)
+        </summary>
+          This lets you get data from any SQL data base. It
+      also has powerful script-injection protection, so messy parameters won't hurt
+      it.
+      </details>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/StreamFallback.cs">StreamFallback</a></td>
+    <td>Choose
+      Data
+    </td>
+    <td>Use
+      this to choose from multiple in-streams which data to show. It will use all
+      the in-streams sorted A-Z, and return the first stream which can deliver
+      data. The remaining streams will not be queried. <br>
+      <code>ToSic.Eav.DataSources.StreamFallback</code>
+    </td>
+  </tr>
+  <tr >
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
+    <td>Filter</td>
+    <td>Returns all items where a specified property
+      matches the filter. Very powerfull, with filters like contains, between,
+      etc.<br>
+      New in 8.12: In-Stream "Fallback" which is returned if the filter
+      didn't return any hits. <br>
+      <code>ToSic.Eav.DataSources.ValueFilter</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueSort.cs">ValueSort</a></td>
+    <td>Sort</td>
+    <td>Sorts
+      the items in the stream asc/desc based on a property. <br>
+      <code>ToSic.Eav.DataSources.ValueSort</code>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ViewDataSource.cs">ViewDataSource</a></td>
+    <td>(internal)</td>
+    <td>This is technically just the target of a
+      pipeline, which is then routed to the Razor/Token View. Basically just does a
+      full pass-through. <br>
+      <code>ToSic.SexyContent.DataSources.ViewDataSource</code>
+    </td>
+  </tr>
+</table>
 
 
 
