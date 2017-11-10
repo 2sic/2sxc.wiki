@@ -50,10 +50,16 @@ These are all the data sources which are either provided in the default installa
     <td>Description & Details </td>
   </tr>
   <tr>
-    <td>[App](DotNet-DataSource-App)</td>
+    <td><a href="DotNet-DataSource-App">App</a></td>
     <td>Organize</td>
     <td>
-    Provides each content-type on the out-stream..., so that you can use `ds["any-type-name"]` as if there was a table for each type. <br> FQN: `ToSic.Eav.DataSources.App`
+      <details>
+        <summary>
+          Provides each content-type on the out-stream...
+        </summary>
+          Provides each content-type on the out-stream..., so that you can use <code>ds["any-type-name"]</code> as if there was a table for each type. <br> FQN: <code>ToSic.Eav.DataSources.App</code>
+      </details>
+    
     </td>
   </tr>
 </table>
