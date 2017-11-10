@@ -330,16 +330,16 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr >
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
+    <td><a href="DotNet-DataSource-ValueFilter">ValueFilter</a></td>
     <td>Filter</td>
-    <td>Returns all items where a specified property
-      matches the filter. Very powerfull, with filters like contains, between,
-      etc.<br>
-      New in 8.12: In-Stream "Fallback" which is returned if the filter
-      didn't return any hits. <br>
-      <code>ToSic.Eav.DataSources.ValueFilter</code>
-    </td>
-  </tr>
+    <td>
+      <details>
+        <summary>
+          Filters by value (...)
+        </summary>
+        Returns all items where a specified property       matches the filter. Very powerfull, with filters like contains, between, etc.<br>
+      New in 8.12: In-Stream "Fallback" which is returned if the filter didn't return any hits. 
+      </details>  </tr>
   <tr>
     <td><a href="DotNet-DataSource-ValueSort">ValueSort</a></td>
     <td>Sort</td>
