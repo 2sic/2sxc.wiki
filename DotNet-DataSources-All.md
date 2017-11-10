@@ -213,10 +213,15 @@ These are all the data sources which are either provided in the default installa
   <tr>
     <td><a href="DotNet-DataSource-OwnerFilter">OwnerFilter</a></td>
     <td>Filter</td>
-    <td>Returns only items which are "owned" =
+    <td>
+      <details>
+        <summary>
+          Only items which are "owned" by a user (...)
+        </summary>
+          Returns only items which are "owned" =
       created by a specific person. Great for tools where the users have their own
       data / registrations which they can still modify.
-    </td>
+      </details>
   </tr>
   <tr>
     <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Paging.cs">Paging</a></td>
