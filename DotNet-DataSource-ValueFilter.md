@@ -71,6 +71,7 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in EAV 3.x, 2sxc ?
+1. Enhanced in 2sxc 8.12 with fallback
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer
