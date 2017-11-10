@@ -4,7 +4,7 @@
 The **SqlDataSource** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It lets you use data from SQL databases as if they were entities.  
 
 ## How to use with the Visual Query
-When using the [Visual Query Designer][vqd] you can just drag it into your query. The `Default` out will contain the items from the DB:
+When using the [Visual Query][vqd] you can just drag it into your query. The `Default` out will contain the items from the DB:
 
 <img src="assets/data-sources/sqldatasource-basic.png" width="100%">
 

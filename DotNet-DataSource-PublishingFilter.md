@@ -4,7 +4,7 @@
 The **PublishingFilter** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will hide unpublished items for non-editors and provide these drafts if an editor is viewing the results.  
 
 ## How to use with the Visual Query
-When using the [Visual Query Designer][vqd] you can just drag it into your query. Here's a picture showing app data with or without publishing filter:  
+When using the [Visual Query][vqd] you can just drag it into your query. Here's a picture showing app data with or without publishing filter:  
 
 <img src="assets/data-sources/app-compare-no-in-with-publishing-filter.png" width="100%">
 

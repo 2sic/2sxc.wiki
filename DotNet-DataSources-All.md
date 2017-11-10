@@ -4,7 +4,7 @@
 2sxc provides a large set of [DataSource](DotNet-DataSource) objects which either get data from somewhere (SQL, CSV, ...) or modify data on the `In` and passing it to `Out`. This page will give you an overview and link you to further sources if you need to know more. 
 
 ## How to use
-Many data-sources are simply used in the [Visual Query Designer][vqd], and if all you want is visual-query, then this reference will give you an overview regarding what things are possible. 
+Many data-sources are simply used in the [Visual Query][vqd], and if all you want is visual-query, then this reference will give you an overview regarding what things are possible. 
 
 If on the other hand you want to program with these [DataSource](DotNet-DataSource) objects, then this is really important :) 
 
@@ -175,12 +175,17 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityTypeFilter.cs">EntityTypeFilter</a></td>
+    <td><a href="DotNet-DataSource-ContentTypeFilter">ContentTypeFilter</a> EntityTypeFilter </td>
     <td>Filter</td>
-    <td>Returns
+    <td>
+      <details>
+        <summary>
+          Only items of a specific content-type (...)
+        </summary>
+        Returns
       only items which are of a certain content-type.<br>
-      <code>ToSic.Eav.DataSources.EntityTypeFilter</code>
-    </td>
+      Note: was previously called EntityTypeFilter.
+      </details>
   </tr>
   <tr>
     <td>ExternalData DataSource</td>
