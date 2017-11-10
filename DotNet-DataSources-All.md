@@ -233,14 +233,15 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Paging.cs">Paging</a></td>
-    <td>Special</td>
-    <td>Returns
-      only a specific amount of items after skiping another amount; also provides a
-      stream telling you how many items / pages are in the stream, to let you
-      assemble a pager UI element<br>
-      <code>ToSic.Eav.DataSources.Paging</code>
-    </td>
+    <td><a href="DotNet-DataSource-Paging">Paging</a></td>
+    <td>Logic</td>
+    <td>
+      <details>
+        <summary>
+          Page through items (...)
+        </summary>
+          Returns only a specific amount of items after skiping another amount; also provides a stream telling you how many items / pages are in the stream, to let you      assemble a pager UI element
+      </details>
   </tr>
   <tr>
     <td>PassThrough</td>
@@ -357,11 +358,16 @@ These are all the data sources which are either provided in the default installa
   <tr>
     <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ViewDataSource.cs">ViewDataSource</a></td>
     <td>(internal)</td>
-    <td>This is technically just the target of a
+    <td>
+      <details>
+        <summary>
+          Internal class for view-handling (...)
+        </summary>
+        This is technically just the target of a
       pipeline, which is then routed to the Razor/Token View. Basically just does a
       full pass-through. <br>
       <code>ToSic.SexyContent.DataSources.ViewDataSource</code>
-    </td>
+      </details>
   </tr>
 </table>
 

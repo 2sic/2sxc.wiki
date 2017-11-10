@@ -21,7 +21,13 @@ In case none of the items match the reqiurement, then either no items are return
 You can find more fallback examples like chaining them in the [ValueFilter DataSource](DotNet-DataSource-ValueFilter)
 
 ## Limitations of the RelationshipFilter
-Note that as of now (2sxc 9.8) the RelationshipFilter can only seek child-items and will only apply the filter-criteria to the ID or the title. Internally it can do way more, but the UI isn't ready yet. This should be added by around 2sxc 9.9 or 9.10.
+Note that as of now (2sxc 9.8) the RelationshipFilter:
+
+1. can only seek child-items 
+1. will only apply the filter-criteria to the Id, Guid or the title of the related item (other fields are not yet possible)
+1. assume "contains" relationships (not equals or has-exactly-the-order)
+
+Internally it can do way more, but the UI isn't ready yet. This should be added by around 2sxc 9.9 or 9.10.
 
 ## Programming With The RelationshipFilter DataSource
 _Note: We recommend to use the Visual Query where possible, as it's easier to understand and is consistant for C# and JavaScript. It's also better because it separates data-retrieval from visualization._
