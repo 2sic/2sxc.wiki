@@ -32,11 +32,11 @@ _Note: We recommend to use the Visual Query where possible, as it's easier to un
 
 Because of limited resources we don't have code-examples. It works, but you'll have to figure it ouf if you need it. 
 
-FQN: `ToSic.Eav.DataSources.CacheAllStreams`
+FQN: `ToSic.Eav.DataSources.Caches.CacheAllStreams`
 
 ## Read also
 
-* [Source code of the CacheAllStreams](//github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CacheAllStreams.cs)
+* [Source code of the CacheAllStreams](//github.com/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/CacheAllStreams.cs)
 * [List of all EAV Data Sources][eavds]
 
 ## Demo App and further links
