@@ -43,7 +43,18 @@ These are all the data sources which are either provided in the default installa
 
 
 
-
+| Data Source | Purpose | Description |
+| --- | --- | --- |
+| [App](DotNet-DataSource-App) | Organize  | Provides each content-type on the out-stream, so that you can use `ds["any-type-name"]` as if there was a table for each type. <br> FQN: `ToSic.Eav.DataSources.App `
+| [AttributeFilter](DotNet-DataSource-AttributeFilter) | Modify Data | <details>
+  <summary>
+    Removes properties on the entities...
+  </summary>
+  Removes properties on the entities, typically
+  before you stream it to JSON, so that only the fields you want are
+  transmitted .<br>
+    FQN: `ToSic.Eav.DataSources.AttributeFilter`
+</details> |
 
 
 <table border="0" cellpadding="0" cellspacing="0" width="650" style="border-collapse:
