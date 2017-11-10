@@ -308,16 +308,17 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/StreamFallback.cs">StreamFallback</a></td>
+    <td><a href="DotNet-DataSource-StreamFallback">StreamFallback</a></td>
     <td>Choose
       Data
     </td>
-    <td>Use
-      this to choose from multiple in-streams which data to show. It will use all
-      the in-streams sorted A-Z, and return the first stream which can deliver
-      data. The remaining streams will not be queried. <br>
-      <code>ToSic.Eav.DataSources.StreamFallback</code>
-    </td>
+    <td>
+      <details>
+        <summary>
+          Returns the first in-stream with results (...)
+        </summary>
+        Use this to choose from multiple in-streams which data to show. It will use all the in-streams sorted A-Z, and return the first stream which can deliver data. The remaining streams will not be queried. 
+      </details>
   </tr>
   <tr >
     <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ValueFilter.cs">ValueFilter</a></td>
