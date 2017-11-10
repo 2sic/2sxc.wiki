@@ -115,13 +115,18 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">CsvDataSource</a></td>
+    <td>CsvDataSource</td>
     <td>Get Data</td>
-    <td>Lets you read a CSV file and provide the data as
+    <td>
+      <details>
+        <summary>
+          Get data from a CSV-file (...)
+        </summary>
+          Lets you read a CSV file and provide the data as
       Entities for further use.<br>
+      not well documented yet, see <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/CsvDataSource.cs">code here</a><br>
       <code>ToSic.Eav.DataSources.CsvDataSource</code>
-    </td>
-  </tr>
+      </details>  </tr>
   <tr>
     <td>DataTable DataSource</td>
     <td>Get Data</td>
@@ -156,12 +161,17 @@ These are all the data sources which are either provided in the default installa
   <tr>
     <td>Dnn FormAndList</td>
     <td>Get Data</td>
-    <td>Will
+    <td>
+      <details>
+        <summary>
+          Use old FnL data in 2sxc (...)
+        </summary>
+          Will
       let you access Form-And-List aka UDT (Universal Data Table) data.<br>
       <code>ToSic.SexyContent.Environment.Dnn7.<br>
       DataSources.DnnFormAndList</code> <br>
       <a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn FormAndList code</a>
-    </td>
+      </details> 
   </tr>
   <tr>
     <td><a href="DotNet-DataSource-DnnSqlDataSource">DnnSql DataSource</a>
@@ -176,12 +186,18 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnUserProfileDataSource.cs">DnnUserProfile DataSource</a></td>
+    <td>DnnUserProfile DataSource</td>
     <td>Get Data</td>
-    <td>Get DNN users and profiles to create user directories, details-pages etc.<br>
+    <td>
+      <details>
+        <summary>
+          Get DNN Users and profiles (...)
+        </summary>
+          Get DNN users and profiles to create user directories, details-pages etc.<br>
       <code>ToSic.SexyContent.Environment.Dnn7.<br>
+      not well documented, check out the source <a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnUserProfileDataSource.cs">code here</a><br>
       DataSources.DnnUserProfileDataSource</code>
-    </td>
+      </details>
   </tr>
   <tr>
     <td>ExternalData DataSource</td>
