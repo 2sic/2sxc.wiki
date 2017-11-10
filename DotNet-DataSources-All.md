@@ -212,7 +212,7 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="DotNet-DataSource-ModuleDataSource">Instance DataSource</a> (Module)
+    <td><a href="DotNet-DataSource-ModuleDataSource">Module-Instance DataSource</a>
     </td>
     <td>Get Data</td>
     <td>

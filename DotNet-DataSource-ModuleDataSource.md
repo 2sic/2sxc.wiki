@@ -1,7 +1,7 @@
-# Data Source: ModuleDataSource
+# Data Source: Module-Instance DataSource
 
 ## Purpose / Description
-The **ModuleDataSource** [DataSource][ds] is part of the [Standard 2sxc/DNN Data Sources][eavds]. It is the default data source used for all scenarios which don't explicitly have a query, and it can also be used as part of a query.  
+The **Module-Instance DataSource** [DataSource][ds] is part of the [Standard 2sxc/DNN Data Sources][eavds]. It is the default data source as it directly delivers module-instance data and is used for all scenarios which don't explicitly have a query, and it can also be used as part of a query.  
 
 ## How to use with the Visual Query
 When using the [Visual Query][vqd] it is already in the default / initial query: 
@@ -12,7 +12,7 @@ The above example shows:
 
 1. all data start in the cache _ICache_
 1. it is then by default passed through the [PublishingFilter](DotNet-DataSource-PublishingFilter)
-1. then it enters this ModuleDataSource, which gets the current ModuleInstance and passes on the data which has been assigned to it
+1. then it enters this Instance/Module, which gets the current ModuleInstance and passes on the data which has been assigned to it
 
 ## Using Module/Instance Data For Configuration
 Things get really exciting when you use values which the user edited in the module as a setting in your query. Here's an example: 
