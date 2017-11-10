@@ -63,7 +63,7 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/BaseCache.cs">BaseCache</a></td>
+    <td>BaseCache</td>
     <td width="84">(internal)</td>
     <td>
       <details>
@@ -71,18 +71,20 @@ These are all the data sources which are either provided in the default installa
           Base class (...)
         </summary>
           The
-      base class for all system caches (QuickCache, FarmCache, etc.)
+      base class for all system caches (QuickCache, FarmCache, etc.) <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/Caches/BaseCache.cs">BaseCache code</a>
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/BaseDataSource.cs">BaseDataSource</a></td>
+    <td>BaseDataSource</td>
     <td>(internal)</td>
     <td>
       <details>
         <summary>
           Base class (...)
         </summary>
-          This is just a base class.
+          This is just a base class. <br>
+          <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/BaseDataSource.cs">BaseDataSource code</a>
       </details>
   </tr>
   <tr>
@@ -104,7 +106,7 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DataTableDataSource.cs">DataTable DataSource</a></td>
+    <td>DataTable DataSource</td>
     <td>Get Data</td>
     <td>
       <details>
@@ -115,11 +117,12 @@ These are all the data sources which are either provided in the default installa
       you convert a .net DataTable object into a DataSource. This is great for when
       you find it easier to generate a DataTable, and this will auto-provide it as
       a stream.<br>
-      <code>ToSic.Eav.DataSources.DataTableDataSource</code>
+      <code>ToSic.Eav.DataSources.DataTableDataSource</code> <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DataTableDataSource.cs">DataTable DataSource code</a>
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DeferredPipelineQuery.cs">Deferred Pipeline Query</a></td>
+    <td>Deferred Pipeline Query</td>
     <td>(internal)</td>
     <td>
       <details>
@@ -129,16 +132,18 @@ These are all the data sources which are either provided in the default installa
           This is used internally, because it will
       auto-generate an entire query-pipeline from configuration and query it, but
       only if accessed.<br>
-      <code>ToSic.Eav.DataSources.DeferredPipelineQuery</code>
+      <code>ToSic.Eav.DataSources.DeferredPipelineQuery</code> <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/DeferredPipelineQuery.cs">Deferred Pipeline Query code</a>
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn FormAndList</a></td>
+    <td>Dnn FormAndList</td>
     <td>Get Data</td>
     <td>Will
       let you access Form-And-List aka UDT (Universal Data Table) data.<br>
       <code>ToSic.SexyContent.Environment.Dnn7.<br>
-      DataSources.DnnFormAndList</code>
+      DataSources.DnnFormAndList</code> <br>
+      <a href="/2sic/2sxc/blob/master/Environment/Dnn7/DataSources/DnnFormAndList.cs">Dnn FormAndList code</a>
     </td>
   </tr>
   <tr>
@@ -178,8 +183,7 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ExternalDataDataSource.cs">ExternalData DataSource</a>
-    </td>
+    <td>ExternalData DataSource</td>
     <td>(internal)</td>
     <td>
       <details>
@@ -189,7 +193,8 @@ These are all the data sources which are either provided in the default installa
           This is a base-class for all kinds of external data
       sources (like Csv…) because it provides more information related to enabling
       cachning etc.<br>
-      <code>ToSic.Eav.DataSources.ExternalDataDataSource</code>
+      <code>ToSic.Eav.DataSources.ExternalDataDataSource</code> <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/ExternalDataDataSource.cs">ExternalData DataSource code</a>
       </details>
   </tr>
   <tr>
@@ -225,7 +230,7 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PassThrough.cs">PassThrough</a></td>
+    <td>PassThrough</td>
     <td>(internal)</td>
     <td>
       <details>
@@ -235,7 +240,8 @@ These are all the data sources which are either provided in the default installa
           This data source doesn't actually do anything - it
       just lets the data on the in to the out. For (internal) and testing stuff.
       <br>
-      <code>ToSic.Eav.DataSources.PassThrough</code>
+      <code>ToSic.Eav.DataSources.PassThrough</code> <br>
+      <a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/PassThrough.cs">PassThrough code</a>
       </details>
   </tr>
   <tr >
