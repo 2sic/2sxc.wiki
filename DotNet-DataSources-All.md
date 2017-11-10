@@ -184,12 +184,17 @@ These are all the data sources which are either provided in the default installa
     </td>
   </tr>
   <tr>
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/EntityIdFilter.cs">EntityIdFilter</a></td>
+    <td><a href="DotNet-DataSource-ItemIdFilter">ItemIdFilter</a> EntityIdFilter</td>
     <td>Filter</td>
-    <td>Return only 0, 1 or more items which fit the IDs in
+    <td>
+      <details>
+        <summary>
+          One or more items with an Id (...)
+        </summary>
+          Return only 0, 1 or more items which fit the IDs in
       the string provided.<br>
-      <code>ToSic.Eav.DataSources.EntityIdFilter</code>
-    </td>
+      Previously named EntityIdFilter
+      </details>
   </tr>
   <tr>
     <td>ExternalData DataSource</td>
