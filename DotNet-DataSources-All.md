@@ -287,16 +287,16 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr >
-    <td><a href="/2sic/eav-server/blob/master/ToSic.Eav.DataSources/RelationshipFilter.cs">RelationshipFilter</a></td>
+    <td><a href="DotNet-DataSource-RelationshipFilter">RelationshipFilter</a></td>
     <td >Filter</td>
-    <td>This
-      helps you find items which are related to another item - like "All Books
-      by Author Daniel Mettler"<br>
-      New in 8.12: In-Stream "Fallback" which is returned if the filter
-      didn't return any hits. <br>
-      <code>ToSic.Eav.DataSources.RelationshipFilter</code>
-    </td>
-  </tr>
+    <td>
+      <details>
+        <summary>
+          Filter items which have a relationship (...)
+        </summary>
+          This helps you find items which are related to another item - like "All Books by Author Daniel Mettler"<br>
+      New in 8.12: In-Stream "Fallback" which is returned if the filter didn't return any hits.
+      </details>  </tr>
   <tr>
     <td><a href="DotNet-DataSource-SqlDataSource">SqlDataSource</a></td>
     <td>Get Data</td>
