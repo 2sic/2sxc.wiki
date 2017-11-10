@@ -307,11 +307,20 @@ These are all the data sources which are either provided in the default installa
       it.
       </details>
   </tr>
+    <tr>
+    <td><a href="DotNet-DataSource-Shuffle">Shuffle</a></td>
+    <td>Logic</td>
+    <td>
+      <details>
+        <summary>
+          Shuffle/randomize item order (...)
+        </summary>
+        This source mixes up the order of the items, typically for things like "show 3 random quotes"
+      </details>
+  </tr>
   <tr>
     <td><a href="DotNet-DataSource-StreamFallback">StreamFallback</a></td>
-    <td>Choose
-      Data
-    </td>
+    <td>Logic</td>
     <td>
       <details>
         <summary>
