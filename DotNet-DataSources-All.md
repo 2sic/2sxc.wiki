@@ -212,17 +212,16 @@ These are all the data sources which are either provided in the default installa
       </details>
   </tr>
   <tr>
-    <td><a href="/2sic/2sxc/blob/master/SexyContent/DataSources/ModuleDataSource.cs">Module DataSource</a>
+    <td><a href="DotNet-DataSource-ModuleDataSource">Instance DataSource</a> (Module)
     </td>
-    <td>Get
-      Data
-    </td>
-    <td>Will
-      get the content-items assigned to a DNN-Module. This is used internally on
-      each view, but can also be used when using module-data to configure a query.
-      <br>
-      <code>ToSic.SexyContent.DataSources.ModuleDataSource</code>
-    </td>
+    <td>Get Data</td>
+    <td>
+      <details>
+        <summary>
+          Get current modules data (...)
+        </summary>
+          Will get the content-items assigned to a DNN-Module. This is used internally on each view, but can also be used when using module-data to configure a query.
+      </details>
   </tr>
   <tr>
     <td><a href="DotNet-DataSource-OwnerFilter">OwnerFilter</a></td>
