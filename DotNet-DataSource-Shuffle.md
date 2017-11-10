@@ -6,7 +6,7 @@ The **Shuffle** [DataSource][ds] is part of the [Standard EAV Data Sources][eavd
 ## How to use with the Visual Query
 When using the [Visual Query][vqd] you can just drag it into your query. This is what it usually looks like:
 
-<img src="assets/data-sources/shuffle-basic.png" width="100%">
+<img src="assets/data-sources/shuffle-3.png" width="100%">
 
 The above example shows:
 
@@ -37,7 +37,7 @@ You should find some code examples in this demo App
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in EAV 3.x, 2sxc ?
+1. Introduced in EAV 4.x, 2sxc ?
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [vqd]: http://2sxc.org/en/Learn/Visual-Query-Designer
