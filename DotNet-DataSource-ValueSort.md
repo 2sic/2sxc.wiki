@@ -47,10 +47,8 @@ FQN: `ToSic.Eav.DataSources.ValueSort`
 * [List of all EAV Data Sources][eavds]
 
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
-You should find some code examples in this demo App
-* todo
+You should find some examples in this demo App
+* [Demo App with examples for most DataSources](https://github.com/2sic/app-demo-visual-query/releases/latest)
 
 
 ## History
