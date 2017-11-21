@@ -3,37 +3,29 @@
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ## Next Releases
-### Version 9.7 - the JSON-Content-Types & Entities Upgrade
-* [x] New features in entity json serialization
-  * [x] Support for schema-free (very dynamic) entities
-* [x] new features in content-type json serialization
-    * [x] defined json format for content-types
-    * [x] full serialization and deserialization of json-based content types
-* [x] SQL IRepository storage enhancements
-    * [x] extended SQL table Entities to also store AppId and ContentType (name) to ensure that json-entities can be stored
-    * [x] Support to persist entities as JSON in repository (DB)
-* [x] file-storage implementation of IRepository loader, to created a standard-based app-content-types provider
-    * [x] Ability to provide file-based json content-types at a system level, which is probably the better solution for most scenarios (more flexible, easier to spot changes, etc.) 
-* [x] global content-types system
-    * [x] Support for code-provided content-types, which allows faster feature-evolution
-    * [x] ~~Support for JSON based i18n on code-provided content-types, to allow better translation~~ removed again, as not needed
-* [x] Ensure export/import of data of these new content-types (req. extensive refactoring)
-* [x] extensive automated testing of these new features
+### Version 9.11 - Combobox and Query-Picker
+* [ ] Combobox input type allowing a dropdown with values, but also allowing manual typing (to select pre-defined values, but also use Tokens)
+* [ ] Entity-Picker delivering items from a query, instead of a type
 
 
-### Version 9.8 - the Visual Query Upgrade
-* [ ] SqlDataSource in Visual Query Designer
-* [ ] Show DataSources which have Fallback-In-Streams in Visual Query Designer
-* [ ] UI Updates on Visual Query Designer, to better fit current needs
-* [ ] More help documentation for various data sources in Visual Query Designer
-* [ ] (probably) built-in support for Angular 5
+### Version 9.? - More DataSources
+* [ ] StreamMerge DataSource
+* [ ] RelationshipItems DataSource
 
-### Version 9.9 - the JSON Enhancement Package
+### Version 9.?
+* [ ] Json-based global query definitions
+* [ ] Method to add parameters to a called query (like when using an entity-pickers which uses a query)
+
+### Version 9.? - the JSON Enhancement Package
+
+
+### Version 9.? - Angular5 Upgrade
+* [ ] migrate quick-dialog to Angular 5
+* [ ] built-in support for Angular 5
+
+
+### Version 9.? - app-level JSON content-types
 * [ ] Enable slow (hybrid) migration of existing (installed) system-types to new json-types
-
-### Version 9.10 - another Visual Query Upgrade
-* [ ] Enhance relationship filter to enable filtering on other fields of related items
-* [ ] Enhance other data sources with features which so far were not available in the visual designer
 
 ### Version 9.? - app-level JSON content-types
 * [ ] Provide ability for Apps to 
@@ -97,3 +89,31 @@ Mostly smaller bugfixes
 ### Version 9.6
 * [x] [Extensive logging system to watch all internals](https://2sxc.org/en/blog/post/releasing-2sxc-9-6-with-extensive-logging)
 
+### Version 9.7 - the JSON-Content-Types & Entities Upgrade
+* [x] New features in entity json serialization
+  * [x] Support for schema-free (very dynamic) entities
+* [x] new features in content-type json serialization
+    * [x] defined json format for content-types
+    * [x] full serialization and deserialization of json-based content types
+* [x] SQL IRepository storage enhancements
+    * [x] extended SQL table Entities to also store AppId and ContentType (name) to ensure that json-entities can be stored
+    * [x] Support to persist entities as JSON in repository (DB)
+* [x] file-storage implementation of IRepository loader, to created a standard-based app-content-types provider
+    * [x] Ability to provide file-based json content-types at a system level, which is probably the better solution for most scenarios (more flexible, easier to spot changes, etc.) 
+* [x] global content-types system
+    * [x] Support for code-provided content-types, which allows faster feature-evolution
+    * [x] ~~Support for JSON based i18n on code-provided content-types, to allow better translation~~ removed again, as not needed
+* [x] Ensure export/import of data of these new content-types (req. extensive refactoring)
+* [x] extensive automated testing of these new features
+
+
+### Version 9.8 - the Visual Query Upgrade
+* [x] SqlDataSource in Visual Query Designer
+* [x] Show DataSources which have Fallback-In-Streams in Visual Query Designer
+* [x] UI Updates on Visual Query Designer, to better fit current needs
+* [x] More help documentation for various data sources in Visual Query Designer
+* [x] Shuffle DataSource now configurable in visual query
+
+### Version 9.9 - another Visual Query Upgrade
+* [x] Enhance relationship filter to enable filtering on other fields of related items
+* [x] Enhance other data sources with features which so far were not available in the visual designer
