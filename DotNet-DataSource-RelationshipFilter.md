@@ -20,6 +20,17 @@ In case none of the items match the reqiurement, then either no items are return
 
 You can find more fallback examples like chaining them in the [ValueFilter DataSource](DotNet-DataSource-ValueFilter)
 
+## Filtering On Fields other than Title and ID (9.9+)
+In 2sxc 9.9 we added the ability to specify which field you want to compare (before it was always Id or Title). Here's an example:
+
+<img src="assets/data-sources/relationship-filter-other-field.png" width="100%">
+
+
+## Filtering by Relationship-Count (9.9+)
+In 2sxc 9.9 we added the ability to filter by amount of relationships - so you could say "give me all blog-posts with exactly 2 tags":
+
+<img src="assets/data-sources/relationship-filter-count.png" width="100%">
+
 ## Limitations of the RelationshipFilter
 Note that as of now (2sxc 9.8) the RelationshipFilter:
 
