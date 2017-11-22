@@ -1,7 +1,7 @@
 # UI Field Type: string-dropdown
 
 ## Purpose / Description
-Use this field type for configuring simple dropdown UI elements, storing a [string](data-type-string) property. It's an extension of the [string field type](ui-field-string).
+Use this field type for configuring simple dropdown UI elements, storing [string/text data](data-type-string). It's an extension of the [string field type](ui-field-string).
 
 ## Features 
 
