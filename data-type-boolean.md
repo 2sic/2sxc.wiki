@@ -1,7 +1,7 @@
 # Data Type: Boolean
 
 ## Purpose / Description
-Boolean data is for yes/no true/false 1/0 values.  
+Boolean data is a basic [data type](data-types) and is for yes/no true/false 1/0 values.  
 
 ## Storage in the SQL Database in the EAV-Model
 This is converted to a string when stored as a string in the DB, and converted back to a boolean when the data is loaded. 

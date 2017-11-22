@@ -1,7 +1,7 @@
 # Data Type: DateTime
 
 ## Purpose / Description
-DateTime data is for dates and/or time values.  
+DateTime data is a basic [data type](data-types) and is used for dates and/or time values.  
 
 ## Storage in the SQL Database in the EAV-Model
 This is converted to a string when stored as a string in the DB, and converted back to a .net DateTime when the data is loaded. 

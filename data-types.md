@@ -3,7 +3,7 @@
 ## Purpose / Description
 The EAV (Entity-Attribute-Value) system and 2sxc is all about data. Here some minimal documentation about internals.
 
-## Difference Between Data-Type and Input Type
+## Difference Between Data-Type and Input-Type
 The **data-type** describes how data is stored (persisted) in various formats (SQL, JSON, XML) and how it's used in code (C#, JavaScript, Tokens, Angular, ...). 
 
 The **input-type** describes how the user can enter such data - for example using a text-field or a date-picker. Learn more about the [input types here](ui-fields).
