@@ -1,0 +1,20 @@
+# UI Field Type: string
+
+## Purpose / Description
+The **string** field is the base type for input-fields storing [string](todo-data-string) data. It offers many sub-types.
+
+## Features 
+The basic **string** field doesn't have any features, since all the features are in the sub-types. 
+
+## Sub-Types of String Fields
+1. default - simple one or multi-line inputs
+2. [drop-down](ui-field-string-dropdown) for simple dropdowns
+3. wysiwyg
+4. font-icon-picker
+1. url-path
+5. custom
+
+## History
+
+1. Introduced in EAV 1.0 / 2sxc 1.0
+2. Changed in EAV 3.0 / 2sxc 6.0 (it used to have many configuration fields for all kinds of uses, which were then moved to sub-types)
