@@ -1,7 +1,7 @@
 # UI Field Type: string
 
 ## Purpose / Description
-The **string** field is the base type for input-fields storing [string](todo-data-string) data. It offers many sub-types.
+The **string** field is the base type for input-fields storing [string](data-type-string) data. It offers many sub-types.
 
 ## Features 
 The basic **string** field doesn't have any features, since all the features are in the sub-types. 

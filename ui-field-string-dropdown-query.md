@@ -1,7 +1,7 @@
-# UI Field Type: string-dropdown-query (2sxc 9.10)
+# UI Field Type: string-dropdown-query (2sxc 9.10) [WIP](doc-tags#wip)
 
 ## Purpose / Description
-Use this field type for configuring a dropdown UI elements, storing a [string](todo-data-string) property. It's an extension of the [string field type](ui-field-string).
+Use this field type for configuring a dropdown UI elements, storing a [string](data-type-string) property. It's an extension of the [string field type](ui-field-string).
 
 The special thing about this is that the items shown for selecting are retrieved from Query and not pre-defined as part of the the field definition. This allows you to look up any kind of data and offer it for selection. 
 
