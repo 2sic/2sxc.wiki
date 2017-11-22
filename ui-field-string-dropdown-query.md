@@ -12,7 +12,7 @@ The special thing about this is that the items shown for selecting are retrieved
 1. provide visible labels which are different from the stored value
 1. you can configure which field is stored (like an ID etc.)
 1. you can configure which field is shown visible in the drop-down
-1. _todo_ data is lazy loaded, so the query is only hit when the dropdown is opened
+1. _todo/maybe_ data is lazy loaded, so the query is only hit when the dropdown is opened
 2. optionally allow users to type in something different, in scenarios where this is important
 
 ## Special Behaviour

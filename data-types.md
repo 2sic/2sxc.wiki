@@ -11,9 +11,9 @@ The **input-type** describes how the user can enter such data - for example usin
 ## Basic Data Types
 EAV 4.x and 2sxc 9.x currently have the following data types
 
-1. Boolean
+1. [Boolean](data-type-boolean)
 1. Custom - for internal (core development) use only, please don't use for anything else
-1. DateTime - for dates and times
+1. [DateTime](date-type-datetime) - for dates and times
 1. Empty - for non-saved data like group-headings
 1. Entity - for relationships between items - like a book to the author or a blog-post to tags
 1. Hyperlink - a special string with helper objects which resolve "file:72" to the real link
@@ -23,7 +23,7 @@ EAV 4.x and 2sxc 9.x currently have the following data types
 
 ## Read also
 
-* [input types][ui-fields] documentation about input types
+* [input types](ui-fields) documentation about input types
 
 ## History
 1. Almost all types were introduced in EAV 1.0 2sxc 1.0
