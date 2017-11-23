@@ -13,9 +13,7 @@ The above example shows two filters finding items and delivering them on the sam
 ## Example Using ItemFilterDuplicates
 A common scenario will also combine this using the [ItemFilterDuplicates](DotNet-DataSource-ItemFilterDuplicates), in case various in-streams deliver the same item:
 
-<img src="assets/data-sources/item-filter-duplicates-basic.png" width="100%">
-
-
+<img src="assets/data-sources/stream-merge-with-item-filter-duplicates.png" width="100%">
 
 
 ## No Settings

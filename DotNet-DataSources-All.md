@@ -227,6 +227,20 @@ These are all the data sources which are either provided in the default installa
       Previously named EntityIdFilter
       </details>
   </tr>
+
+
+  <tr>
+    <td><a href="DotNet-DataSource-ItemFilterDuplicates">ItemFilterDuplicates</a></td>
+    <td>Logic</td>
+    <td>
+      <details>
+        <summary>
+          Find and remove OR retrieve duplicate items (...)
+        </summary>
+        Use this to remove duplicates or just find them (or both) 
+      </details>
+  </tr>
+
   <tr>
     <td><a href="DotNet-DataSource-ModuleDataSource">Module-Instance DataSource</a>
     </td>
