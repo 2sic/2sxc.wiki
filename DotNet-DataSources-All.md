@@ -353,6 +353,20 @@ These are all the data sources which are either provided in the default installa
         Use this to choose from multiple in-streams which data to show. It will use all the in-streams sorted A-Z, and return the first stream which can deliver data. The remaining streams will not be queried. 
       </details>
   </tr>
+
+  <tr>
+    <td><a href="DotNet-DataSource-StreamMerge">StreamMerge</a></td>
+    <td>Logic</td>
+    <td>
+      <details>
+        <summary>
+          Merge all in-stream into 1 (...)
+        </summary>
+        Use this to merge multiple in-streams into one output stream. 
+      </details>
+  </tr>
+
+
   <tr >
     <td><a href="DotNet-DataSource-ValueFilter">ValueFilter</a></td>
     <td>Filter</td>
