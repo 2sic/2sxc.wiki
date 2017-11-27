@@ -19,7 +19,7 @@ This shows the configuration dialog:
 
 <img src="assets/fields/string/string-dropdown-configuration.png" width="100%">
 
-## Using the Dropdown with the optional free-text-entry
+## Using the Dropdown with the optional free-text-entry (2sxc 9.10)
 This is what the UI looks like, if _Enable Free Text_ is enabled
 
 <img src="assets/fields/string/string-dropdown-with-free-text-initial.png" width="100%">
