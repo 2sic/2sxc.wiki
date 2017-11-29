@@ -3,21 +3,19 @@
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ## Next Releases
-### Version 9.11 - Combobox and Query-Picker
-* [ ] Combobox input type allowing a dropdown with values, but also allowing manual typing (to select pre-defined values, but also use Tokens)
+
+
+
+### Version 9.? - Query-Picker & more DataSources
 * [ ] Entity-Picker delivering items from a query, instead of a type
+* [ ] string-dropdown-query to pick string-items from a query instead of pre-filled
 
-
-### Version 9.? - More DataSources
-* [ ] StreamMerge DataSource
-* [ ] RelationshipItems DataSource
 
 ### Version 9.?
 * [ ] Json-based global query definitions
 * [ ] Method to add parameters to a called query (like when using an entity-pickers which uses a query)
-
-### Version 9.? - the JSON Enhancement Package
-
+* [ ] RelationshipItems DataSource
+* [ ] 
 
 ### Version 9.? - Angular5 Upgrade
 * [ ] migrate quick-dialog to Angular 5
@@ -43,7 +41,6 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 * [ ] Provide typings for all kinds of toolbar-generationg JS, making it easier to create custom toolbars
  
 ## Future
-* [ ] Support for Schema-Free Content
 * [ ] Support for persisting data to the file-system instead of DB
 * [ ] ...or whatever is needed next :)
 
@@ -113,7 +110,15 @@ Mostly smaller bugfixes
 * [x] UI Updates on Visual Query Designer, to better fit current needs
 * [x] More help documentation for various data sources in Visual Query Designer
 * [x] Shuffle DataSource now configurable in visual query
+* [x] Support for Schema-Free Content (dynamic, without existing content-type)
 
 ### Version 9.9 - another Visual Query Upgrade
 * [x] Enhance relationship filter to enable filtering on other fields of related items
 * [x] Enhance other data sources with features which so far were not available in the visual designer
+
+### Version 9.10 - Combobox and more DataSources (WIP)
+* [x] Combobox input type allowing a [dropdown with values](ui-field-string-dropdown), but also allowing manual typing (to select pre-defined values, but also use Tokens)
+* [x] [StreamMerge DataSource](dotnet-datasource-streammerge)
+* [x] [ItemFilterDuplicates DataSource](dotnet-datasource-itemfilterduplicates)
+* [x] feature to export Json ContentTypes
+* [x] multiple file-repos which deliver Content-Types, allows for any module to provide additional contenttypes

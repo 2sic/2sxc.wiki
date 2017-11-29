@@ -18,7 +18,7 @@ it also include instructions how to export/import data, working with the image r
 1. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 1. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
 1. [Inner Content / Very-Rich-Text](Concept-Inner-Content)
-1. [Field types (only 10% documented)](ui-fields)
+1. [Data types](data-types) and [Field types (only 15% documented)](ui-fields)
 
 ## API Documentation
 1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview) - ca. 75%
