@@ -10,6 +10,22 @@ The basic **entity** field simply allows you to select items of a specific type,
 1. entity-default - standard selector with type, add/remove, one/multi, delete, etc.
 2. [entity-query](ui-field-entity-query) for picking entities which were pre-processed in a query
 
+## Shared Settings
+All Entity-Field Types have the following settings:
+
+<img src="assets/fields/entity/entity.png" width="100%">
+
+* Basic
+  * **Entity Type**
+* Advanced UI Settings
+  * **Multiple Items**
+  * **Enable Edit**
+  * **Enable Create New**
+  * **Enable Add Existing**
+  * **Enable Remove**
+  * **Enable Delete**
+
+
 ## History
 
 1. Introduced in EAV 1.0 / 2sxc 1.0

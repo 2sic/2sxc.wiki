@@ -6,7 +6,7 @@ The UI has many field types, most of which are not especially documented. Here's
 ## Main Types
 Click on the type to discover more about this type, and to learn about the sub-types
 
-1. All - not really a field-type, but contains core information about a field like name, help-text and more
+1. [All](ui-field-all) - not really a field-type, but contains core information about a field like name, help-text and more
 1. Boolean - a basic yes/on input field
 1. Custom - a custom data-type, currently for internal use only (specs may change)
 1. DateTime - a basic date/time input field
