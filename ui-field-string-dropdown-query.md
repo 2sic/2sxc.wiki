@@ -12,8 +12,23 @@ The special thing about this is that the items shown for selecting are retrieved
 1. provide visible labels which are different from the stored value
 1. you can configure which field is stored (like an ID etc.)
 1. you can configure which field is shown visible in the drop-down
-1. _todo/maybe_ data is lazy loaded, so the query is only hit when the dropdown is opened
+1. data is semi-lazy loaded, so the query is only hit again, if the dropdown is opened after parameters change
 2. optionally allow users to type in something different, in scenarios where this is important
+
+## Configuring a String-Dropdown-Query
+This shows the configuration dialog:
+
+<img src="assets/fields/string/string-dropdown-query.png" width="100%">
+
+1. **Query** the name of the query to use
+1. Advanced
+  1. **Parameters** a string like _country=Switzerland_ or _country=[Country]_ to parameterize the query
+  1. **Stream Name** the stream name, in case you don't want the _Default_ stream
+  1. **Value Field** the value which is stored - basically the field you want in your string at the end
+  1. **Label Field** the label which is shown - basically for nice display in the UI
+1. Multi-Select
+  1. **Multiple Items** enable this if you want to allow multi-select
+  1. **Separator** the character which will separate the selected items, like "company1,company2,company3"
 
 ## Special Behaviour
 1. When the drop-down UI element finds data stored, which doesn't match any of the values it has available, it will leave that data intact unless the users selects something manually

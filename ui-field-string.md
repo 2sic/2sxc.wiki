@@ -9,7 +9,7 @@ The basic **string** field doesn't have any features, since all the features are
 ## Sub-Types of String Fields
 1. [string-default](ui-field-string-default) - simple one or multi-line inputs
 1. [drop-down](ui-field-string-dropdown) for simple dropdowns
-1. [drop-down-query](ui-field-string-dropdown-query) for dropdowns which retrieve the data from a server _[WIP](doc-tags#wip)_
+1. [drop-down-query](ui-field-string-dropdown-query) for dropdowns which retrieve the data from a server
 1. wysiwyg
 1. [font-icon-picker](ui-field-string-font-icon-picker)
 1. [url-path](ui-field-string-url-path)
