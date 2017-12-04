@@ -1,4 +1,4 @@
-# UI Field Type: string-dropdown-query (2sxc 9.11) [WIP](doc-tags#wip)
+# UI Field Type: string-dropdown-query (2sxc 9.11+)
 
 ## Purpose / Description
 Use this field type for configuring a dropdown UI elements, storing [string/text data](data-type-string). It's an extension of the [string field type](ui-field-string).
@@ -34,4 +34,4 @@ This shows the configuration dialog:
 1. When the drop-down UI element finds data stored, which doesn't match any of the values it has available, it will leave that data intact unless the users selects something manually
 
 ## History
-1. Introduced in EAV 4.x 2sxc 9.10
+1. Introduced in EAV 4.5 2sxc 9.11
