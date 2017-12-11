@@ -135,6 +135,40 @@ This example is an extract of the Config Content-Type to manage the SqlDataSourc
   }
 }
 ```
+## Details about the Format
+The format is currently in version 1, and looks like this:
+
+* _ this is the header - containing the version, in case we introduce breaking changes in the future - see also [format v1](format-json-v1)
+* ContentType - this is the content-type
+  * Id - internal identifier, also known as the "static name" - often a GUID
+  * Name - a nicer name, especially when the Id is a GUID
+  * Scope - a term which groups types together; mainly for hiding types the user should normally not see 
+  * Description - a short description for internal use
+  * Attributes [array]
+    * [item]
+      * Name - the field-name
+      * Type - the primary type, like string, number, etc.
+      * Description - a short description
+      * IsTitle - is this the title field (there must always be one title field)
+      * Metadata [array] of content-items with more information about this field
+* Metadata [array] of content-items with more information about the content-type
+
+## Specials about the JSON Content-Types
+### ID is not always a GUID
+
+The ID is usually a GUID, but for special system types it is not. This is mostly historic, as all new content-types will have GUIDs, but old types still exist in the system which have a nice name, but that's not ideal for various use cases. 
+
+### Scope is Like a Virtual Group
+
+The Scope is a name - usually System or something like that. It's primarily used to group types together, so that the editor doesn't have to see the ca. 50 types in the background which make the solution work. 
+
+### Attributes Have Metadata
+
+Each attribute - let's say a field "Color" has more information which is needed for scenarios like the edit-UI. These items are standard Entity-items and also have the very same format as JSON entities - you can read about that in this blog.
+
+### Content Types Have Metadata
+
+Content-types can have a lot of metadata - also mostly for the UI. An example is the help-text which is shown. This too is stored as normal JSON entities. 
 
 
 ## Limitations
@@ -142,16 +176,29 @@ As of now (2sxc 9.7) the system will pick up the content-types stored there and 
 
 This should not affect you, as it's not meant to be managed by anybody else than us as of now. 
 
+## Special Stuff about the JSON Format
+Here are some things that may seem unusual at first:
+
+### All Attributes are Grouped by Type
+
+Because JSON is itself a very loose data-format, and certain types like dates are not auto-detectable, we decided to have the type-specification as a first-class citizen in the format. This allows for automatic, reliable type-checking when materializing objects. 
+
+### All values have language information
+
+As we're usually working with real-life content-items, multi-language is always a concern. Because of this, every value is multi-language by default. If the language code is *, that means that this value is the default/fallback value for all languages. 
+
+### Metadata is a Recursive List of Entities
+
+2sxc and the EAV is all about real-life content-management. As such, many pieces of information have more information attached, called Metadata. Metadata-items could themselves have their own Metadata, which is then of course attached as well. 
+
+
+
 ## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
 * [Format: Json V1](Format-json-v1)
 * [Concepts: file provided content-types](Concept-File-Provided-Content-Types)
+* [Blog post about json content-type definitions](https://2sxc.org/en/blog/post/deep-dive-json-content-type-definitions)
 
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
 
 1. Added in 2sxc 9.7
-
-[//]: # "This is a comment - for those who have never seen this"
-[//]: # "The following lines are a list of links used in this page, referenced from above"
