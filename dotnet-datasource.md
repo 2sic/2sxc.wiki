@@ -10,7 +10,7 @@ There are many data-sources, and most of them will...
 * ...either get data from somewhere external like SQL, CSV, REST or the EAV-cache and provide this for further use - then it's a pure `IDataSource`
 * ...or receive data from _another_ DataSource, then process/filter this and provide the result for further use, in which case it's both an `IDataSource` as well as an `IDataTarget` 
 
-So DataSources can be joined together into a [Query](dotnet-query) to do amazing things, like
+So DataSources can be joined together to do amazing things, like
 
 1. a `CsvDataSource` can read a CSV-file and provide the data as a stream on Entities on `csvDs["Default"]`...
 2. ...and pipe the result it to a `CacheDataSource` which caches the data for x-minutes
@@ -29,9 +29,6 @@ Aside from consuming data in your your template, most data-sources will simply o
 * ... then the `ContentTypeFilter.Out["Default"]` has the resulting items, which can again be used as an In on another DataSource, or simply used in your template
 
 Most DataSources will only have one In-stream and one Out-stream, but this is very variable depending on your need. 
-
-## Creating your own Custom DataSource
-Here's a [short instruction to get started](dotnet-datasources-custom), more will follow.
 
 ## Understanding Configuration of Each DataSource Object
 When you're using the visual query designer, the configuration created is saved as an Entity (aka Content-Item) which must be injected into the DataSource configuration automatically. But when you use the object is your code, your code must be able to provide other values. But how does this work?
