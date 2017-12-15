@@ -25,6 +25,17 @@ Note: as you probably won't have write permissions on the main language repo, yo
 The full-scale setup is meant for people, who want to work with all the pieces. As of now (December 2017) you should clone all these projects into the following folders:
 
 ### Start by Installing your DNN 
+Installing DNN Please install a DNN - ideally a 7.4.2 version or similar so you wont use APIs which don't exist in that version in the path above. Steps are approx. like this:
+
+* Download the minimal DNN version that 2sxc supports and extract it to C:\Projects\2SexyContent\Web (the exact folder is important, because the grunt/gulp tasks refer to this path)
+* Configure the website in IIS (use binding 2sxc.dev)
+* Use a default ASP.NET 4 / 4.5 application pool with Network Service account
+* Add entry to local hosts file: 127.0.0.1 2sxc.dev
+* Setup an empty database in SQL Management Studio
+* Start the website and configure DNN to use the previously created database
+also install form-and-list - this is an old dynamic-content style module and you need it because 2sxc has a datasource. Not needed at runtime, but necessary if you want to compile: https://dnnfnl.codeplex.com/
+* Then install 2sxc as a normal installable module (to get all the tables etc. setup)
+
 1. install a local 
 1. put it in `C:\Projects\2SexyContent\Web`
 1. it doesn't matter where the database is located for now
