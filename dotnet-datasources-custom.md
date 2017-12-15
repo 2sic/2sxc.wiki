@@ -93,7 +93,7 @@ todo
 ## Demo App and further links
 You should find some code examples in this visual studio project
 * [Basic DataSources for EAV and 2sxc](https://github.com/2sic/2sxc-eav-tutorial-custom-datasource)
-* [Blog about this feature]
+* [Blog about this feature](https://2sxc.org/en/blog/post/tutorial-custom-datasources-for-eav-2sxc-9-13-part-1)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
