@@ -54,6 +54,9 @@ _Note: don't open the 2sxc-solution yet in visual studio - you need to later ope
 
 for all of these you may need to run `npm install` and/or `bower install`
 
+## GIT Branches
+We use the [git-flow convention](https://jeffkreeftmeijer.com/git-flow/), and you should familiarize yourself with this, to properly work with the branches. As of now, the development-branch is called `dev` but we'll rename it to `develop` within the next few days.  
+
 ## The EAV / 2sxc Server Solution
 Basically if you open the solution in the `eav-server` folder, it will open all the EAV server (C#) code and 2sxc code in Visual Studio. This is very important, because if you build anything extensive and rename anything, it guarantees that everything is correctly updated. 
 
@@ -73,8 +76,8 @@ The 2sxc dnn should run in `c:\projects\2SexyContent\Web`
 ## WIP (Work In Progress)
 At the moment not important yet, but some new features we're working on are in these Repos:
 
-* https://github.com/2sic/2sxc-inpage
-* https://github.com/2sic/eav-dialog-angular
+* `git clone https://github.com/2sic/2sxc-inpage`
+* `git clone https://github.com/2sic/eav-item-dialog-angular`
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
