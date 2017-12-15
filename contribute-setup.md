@@ -40,7 +40,7 @@ Installing DNN Please install a DNN - ideally a 7.4.2 version or similar so you 
 1. Now you must replace the installed 2sxc with the source-code version, linked to Github.
     1. /DesktopModules/ToSIC_SexyContent folder again (required because we clone the git repository there)
     1. Use Visual Studio or SourceTree to clone the 2sxc repository at https://github.com/2sic/2sxc to the empty folder ToSIC_SexyContent
-    1. Open cmd, navigate to the ToSIC_SexyContent folder and run npm install and bower install? (does Visual Studio automatically run bower and npm install when opening the solution?)
+    1. also run `bower install` and `npm install` in the folder (using command-line or visual studio)
 
 _Note: don't open the 2sxc-solution yet in visual studio - you need to later open the full package which includes the EAV with 2sxc, otherwise project references get "fixed" in a wrong way_
 
@@ -51,6 +51,8 @@ _Note: don't open the 2sxc-solution yet in visual studio - you need to later ope
 1. run `git clone https://github.com/2sic/2sxc-ui` - the 2sxc / DNN UIs
 1. run `git clone https://github.com/2sic/2sxc-eav-languages` - the languages
 1. run `git clone https://github.com/2sic/2sxc-icons` - our custom icon-fonts
+
+for all of these you may need to run `npm install` and/or `bower install`
 
 ## The EAV / 2sxc Server Solution
 Basically if you open the solution in the `eav-server` folder, it will open all the EAV server (C#) code and 2sxc code in Visual Studio. This is very important, because if you build anything extensive and rename anything, it guarantees that everything is correctly updated. 
