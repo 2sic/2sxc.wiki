@@ -70,6 +70,12 @@ The current setup places the EAV project and the 2sxc-project in exactly defined
 The 2sxc dnn should run in `c:\projects\2SexyContent\Web`
 
 
+## WIP (Work In Progress)
+At the moment not important yet, but some new features we're working on are in these Repos:
+
+* https://github.com/2sic/2sxc-inpage
+* https://github.com/2sic/eav-dialog-angular
+
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
 [CustomizeData]:Razor-SexyContentWebPage.CustomizeData
