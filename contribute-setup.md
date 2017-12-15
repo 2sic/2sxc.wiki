@@ -2,7 +2,7 @@
 
 2sxc / EAV consists of many parts (JS, C#, etc.) and various github repositories. This brief manual should help you setup the parts you want to work on, or everything. 
 
-_Important: If you only want to work with 2sxc / EAV, then you do NOT need this. This is meant for people who want to contribute to the source code of 2sxc and EAV._
+_Important: If you only want to work with 2sxc / EAV, then **you do NOT need this**. This is meant for people who want to contribute to the source code of 2sxc and EAV._
 
 ## Basics
 The full solution pulls together many projects, some responsible for server-code, some for UI, some for in-page JS and some just containing translations. We separated these to make it easier to contribute to a specific part without worrying about the rest. 
