@@ -27,11 +27,11 @@ The full-scale setup is meant for people, who want to work with all the pieces. 
 ### Start by Installing your DNN 
 Installing DNN Please install a DNN - ideally a 7.4.2 version or similar so you wont use APIs which don't exist in that version in the path above. Steps are approx. like this:
 
-* Recommended: using NVQuickSite you can easily install DNN 7.4.2 in the `C:\Projects\2SexyContent\Web` folder. 
+* Recommended: using NVQuickSite you can easily install DNN 7.4.2 in the `C:\Projects\2SexyContent\Web` folder. The name isn't important, but we recommend `2sxc.me`
 * Manual:  Download the minimal DNN version that 2sxc supports and extract it to `C:\Projects\2SexyContent\Web` (the exact folder is important, because the grunt/gulp tasks refer to this path)
     * Configure the website in IIS (use binding 2sxc.dev)
         * Use a default ASP.NET 4 / 4.5 application pool with Network Service account
-    * Add entry to local hosts file: 127.0.0.1 2sxc.dev
+    * Add entry to local hosts file: 127.0.0.1 `2sxc.me` (could also be different, but this is our recommendation)
     * Setup an empty database in SQL Management Studio
     * Start the website and configure DNN to use the previously created database
 
