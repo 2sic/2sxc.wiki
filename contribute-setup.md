@@ -27,19 +27,24 @@ The full-scale setup is meant for people, who want to work with all the pieces. 
 ### Start by Installing your DNN 
 Installing DNN Please install a DNN - ideally a 7.4.2 version or similar so you wont use APIs which don't exist in that version in the path above. Steps are approx. like this:
 
-* Download the minimal DNN version that 2sxc supports and extract it to C:\Projects\2SexyContent\Web (the exact folder is important, because the grunt/gulp tasks refer to this path)
+* Download the minimal DNN version that 2sxc supports and extract it to `C:\Projects\2SexyContent\Web` (the exact folder is important, because the grunt/gulp tasks refer to this path)
 * Configure the website in IIS (use binding 2sxc.dev)
-* Use a default ASP.NET 4 / 4.5 application pool with Network Service account
+    * Use a default ASP.NET 4 / 4.5 application pool with Network Service account
 * Add entry to local hosts file: 127.0.0.1 2sxc.dev
 * Setup an empty database in SQL Management Studio
 * Start the website and configure DNN to use the previously created database
 also install form-and-list - this is an old dynamic-content style module and you need it because 2sxc has a datasource. Not needed at runtime, but necessary if you want to compile: https://dnnfnl.codeplex.com/
-* Then install 2sxc as a normal installable module (to get all the tables etc. setup)
 
-1. install a local 
-1. put it in `C:\Projects\2SexyContent\Web`
-1. it doesn't matter where the database is located for now
+## Installing 2sxc as Code in the DNN
+1. Then install 2sxc as a normal installable module (to get all the tables etc. setup)
+1. Now you must replace the installed 2sxc with the source-code version, linked to Github.
+    1. /DesktopModules/ToSIC_SexyContent folder again (required because we clone the git repository there)
+    1. Use Visual Studio or SourceTree to clone the 2sxc repository at https://github.com/2sic/2sxc to the empty folder ToSIC_SexyContent
+    1. Open cmd, navigate to the ToSIC_SexyContent folder and run npm install and bower install? (does Visual Studio automatically run bower and npm install when opening the solution?)
 
+_Note: don't open the 2sxc-solution yet in visual studio - you need to later open the full package which includes the EAV with 2sxc, otherwise project references get "fixed" in a wrong way_
+
+### Installing the additional git repositories
 1. in a command line, go to `c:\Projects\`
 1. run `git clone https://github.com/2sic/eav-server` - the EAV server system
 1. run `git clone https://github.com/2sic/eav-ui` - the EAV UI (javascript dialogs, etc.)
@@ -47,50 +52,20 @@ also install form-and-list - this is an old dynamic-content style module and you
 1. run `git clone https://github.com/2sic/2sxc-eav-languages` - the languages
 1. run `git clone https://github.com/2sic/2sxc-icons` - our custom icon-fonts
 
+## The EAV / 2sxc Server Solution
+Basically if you open the solution in the `eav-server` folder, it will open all the EAV server (C#) code and 2sxc code in Visual Studio. This is very important, because if you build anything extensive and rename anything, it guarantees that everything is correctly updated. 
+
+## The EAV-UI
+This is a lot of JS, which when you build it (gulp `develop`) will collect / build it all, and auto-copy to the 2sxc-folders. 
+
+## 
 
 
+## The Importance of the right Folders
+The current setup places the EAV project and the 2sxc-project in exactly defined folders. This helps that when we build the EAV or make changes to it, that it will auto-copy everything in the build-process to the 2sxc bin and dist. So this isn't required, but if you want to do some serious stuff it will save you time to copy/deploy the dependencies over and over.
 
-Introtext - then code:
+The 2sxc dnn should run in `c:\projects\2SexyContent\Web`
 
-```c#
-    // Some Code
-
-```
-Short explanation for the code
-
-```javascript
-    // maybe more code
-
-```
-More explanations 
-
-## How it works
-[//]: # "Some explanations on the functionality"
-...
-
-## Notes and Clarifications
-[//]: # "just add your special cases etc. here"
-...
-
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
-
-## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
-You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
-
-## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
-1. Introduced in 2sxc ??.??
-2. 
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
