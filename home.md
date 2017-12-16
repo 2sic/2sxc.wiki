@@ -24,15 +24,17 @@ it also include instructions how to export/import data, working with the image r
 1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview) - ca. 75%
 1. [JavaScript and HTML API Documentation](JavaScript-Overview) - ca. 75%
 1. [REST API to get/edit/delete content-items and WebApi](WebApi) - ca. 50%
-1. [Data Sources - all](DotNet-DataSources-All) and [more APIs](DotNet-DataSource) - ca. 90%
+1. [Data Sources - all](DotNet-DataSources-All), [more APIs](DotNet-DataSource) and [API for custom sources](dotnet-datasource-api)
 1. [Json data format V1 for 2sxc v9.4+](Format-json-v1)
 1. [setting up 2sxc / eav for development](contribute-setup)
 
-## Concepts (work in progress)
+## Concepts ([WIP](doc-tags#wip))
 1. [How DNN modules map to the data items](Concept-Dnn-Module)
 1. [Hiding advanced features](Concept-Hide-Advanced-Features)
 1. [DNN / Evoq Page Publishing / Versioning Workflow in 2sxc 9.5](Concept-Dnn-Evoq-Page-Publishing)
 1. [file system provided content-types in 2sxc 9.7](Concept-File-Provided-Content-Types)
+1. [token system](concept-tokens)
+1. [Architecture overview (draft)](architecture)
 
 ## ToDo: Next topics to document
 * [LINQ examples](DotNet-Query-Linq) on working with relationships, filtering etc. (2rm)

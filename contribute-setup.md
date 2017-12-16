@@ -4,6 +4,16 @@
 
 _Important: If you only want to work with 2sxc / EAV, then **you do NOT need this**. This is meant for people who want to contribute to the source code of 2sxc and EAV._
 
+## Pre-Requisites
+
+1. Visual Studio 2015
+2. MSBuild Community Tasks 1.4 or newer (required for automatic module packaging if you want to create dnn-module packages of 2sxc to distribute to another dnn) https://github.com/loresoft/msbuildtasks or chec https://www.microsoft.com/en-in/download/details.aspx?id=19372
+3. We also use grunt, gulp and bower so if you want to do some JS you'll also need to install NPM, Gulp and Bower (grunt will auto-install as a dependency)
+
+**Recommended**
+
+1. SQL Server 2014, but it also works on older versions like 2008
+
 ## Basics
 The full solution pulls together many projects, some responsible for server-code, some for UI, some for in-page JS and some just containing translations. We separated these to make it easier to contribute to a specific part without worrying about the rest. 
 

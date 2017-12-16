@@ -31,9 +31,13 @@ Aside from consuming data in your your template, most data-sources will simply o
 Most DataSources will only have one In-stream and one Out-stream, but this is very variable depending on your need. 
 
 ## Creating your own Custom DataSource
-Here's a [short instruction to get started](dotnet-datasources-custom), more will follow.
+* [short instruction to get started](dotnet-datasources-custom)
+* [here's docs about the relevant API](dotnet-datasource-api)
 
 ## Understanding Configuration of Each DataSource Object
+The configuration uses a sophisticated token system to provide all necessary information. It is explained [here](dotnet-datasource-api-configuration).
+
+
 When you're using the visual query designer, the configuration created is saved as an Entity (aka Content-Item) which must be injected into the DataSource configuration automatically. But when you use the object is your code, your code must be able to provide other values. But how does this work?
 
 This explanation is just background in case you run into some issues: 
