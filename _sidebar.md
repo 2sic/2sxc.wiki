@@ -18,9 +18,10 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [C# API](DotNet-Razor-CSharp-Overview)
 * [JavaScript and HTML API](JavaScript-Overview)
 
+[//]: # "Data Sources"
 <details>
     <summary>
-        <strong>DataSources x</strong>
+        <strong>DataSources</strong>
     </summary>
 
 * [DataSource Overview](dotnet-datasource)
@@ -28,5 +29,14 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Create custom DataSources](dotnet-datasources-custom)
 * [API to create your own](dotnet-datasource-api)
 * [Concept of configuration](dotnet-datasource-api-configuration)
+* [Tokens for configuration](concept-tokens)
 
 </details>
+
+_todo: add more collapsing sections to structure content for_
+
+* fields and input-field types
+* c# features / code
+* core objects
+* json formats
+* razor helpers like link/edit
