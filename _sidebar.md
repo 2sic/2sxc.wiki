@@ -19,7 +19,9 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [JavaScript and HTML API](JavaScript-Overview)
 
 <details>
-    <summary>**DataSources**</summary>
+    <summary>
+    **DataSources**
+    </summary>
 
 * [DataSource Overview](dotnet-datasource)
 * [List of all sources](dotnet-datasources-all)
