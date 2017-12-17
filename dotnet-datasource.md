@@ -33,27 +33,11 @@ Most DataSources will only have one In-stream and one Out-stream, but this is ve
 ## Creating your own Custom DataSource
 * [short instruction to get started](dotnet-datasources-custom)
 * [here's docs about the relevant API](dotnet-datasource-api)
+* [understanding configuration injection](dotnet-datasource-api-configuration)
 
 ## Understanding Configuration of Each DataSource Object
 The configuration uses a sophisticated token system to provide all necessary information. It is explained [here](dotnet-datasource-api-configuration).
 
-
-When you're using the visual query designer, the configuration created is saved as an Entity (aka Content-Item) which must be injected into the DataSource configuration automatically. But when you use the object is your code, your code must be able to provide other values. But how does this work?
-
-This explanation is just background in case you run into some issues: 
-
-1. Each DataSource object has a property called `Configuration` which is a dictionary containing all configuration properties the data source will care about. For example, the `EntityIdFilter` has a Configuration with only one property which is called `EntityIds`. 
-2. The each property is first initialized with a Token-Template. For example, the CsvDataSource has a  
-`Configuration.Add(DelimiterKey, "[Settings:Delimiter||\t]");`  
-which says that the delimiter should come from the Settings-Entity field `Delimiter` and if not provided, fall back to `\t` (which is a tab character)
-3. For the programmer who wants to set a number or whatever, this would be fairly unreliable to access from outside, so the DataSource should also have a real property which internally also modifies the dictionary. For example, the CsvDataSource has a string-property `Delimiter` which internally will get/set the in the Configuration dictionary.  
-3. When the DataSource is first _sucked_ from, which happens when something tries to access the Out-Property, it will automatically run a token-engine to resolve the values, then run whatever action the data-source wants.
-
-So how does each scenario work out?
-
-1. If the programmer overwrote the `Delimiter` property, then internally the `Configuration["Delimiter"]` is now not a token any more, but instead just a character like `,`. So the token-engine won't change anything. 
-1. If the programmer didn't do anything but the [visual query][vqd] engine gave a settings-entity to the system, then the token is resolved and whatever the user entered is used. 
-1. if the neither the programmer nor the user provided settings, then the token-engine will resolve to the fallback and use the `\t` as was defined.
 
 ## Common Use Cases of DataSource in C# Code 
 
