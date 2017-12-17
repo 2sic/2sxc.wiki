@@ -3,7 +3,7 @@
 ## Purpose / Description
 DataSources always provide data on an `Out` stream. The `Provide` method makes it very easy to do. 
 
-## How to use
+## How to use Provide
 In general, you need to 
 1. have a private method - usually called `GetList()` that would return a _list_ of items, if it is called
 1. use that `GetList()` to build a stream, which has a name - typically _Default_
@@ -24,7 +24,7 @@ private IEnumerable<Eav.Interfaces.IEntity> GetList()
     // ...
 } 
 ```
-This example ensures that the `.Out["Default"]` as well as the `.List` (which is a shorthand for) are mounted, ready to deliver.
+This example ensures that the `.Out["Default"]` as well as the `.List` (which is a shorthand for `.Out[Constants.DefaultStreamName].List`) are mounted, ready to deliver.
 
 ## Overloads
 

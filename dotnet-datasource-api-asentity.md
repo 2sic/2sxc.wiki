@@ -3,7 +3,7 @@
 ## Purpose / Description
 Many data sources generate new content items - either because they deliver some kind of information, or because they convert data from another source into standardized entities. This is where AsEntity helps. 
 
-## How to use
+## How to use AsEntity
 Here's a simple example of the tutorial [DateTime DataSource](https://github.com/2sic/2sxc-eav-tutorial-custom-datasource/): 
 
 ```c#
@@ -24,9 +24,7 @@ var recommended = AsEntity(today, "Title", "DateTimeInfo");
 
 ```
 
-TODO
-TODO
-TODO
+This example shows how an entity-object is build using the basic syntax `AsEntity(today)` or with more configuration. 
 
 ## Concept Behind AsEntity
 Internally, AsEntity will generate an `IEntity` object which is a simpler version of the normal Entity, because it's actually an `IEntityLight`, meaning it's missing some advanced features like multi-language and repository identity (which would be important in edit-scenarios). 
