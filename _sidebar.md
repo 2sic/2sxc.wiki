@@ -16,10 +16,14 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 ## API References
 * [Razor Templates](Razor-Templates)
 * [C# API](DotNet-Razor-CSharp-Overview)
-* <details>
-    <summary>DataSources</summary>
-    * something
-    * more
-    * here
-  </details>
+
 * [JavaScript and HTML API](JavaScript-Overview)
+
+<details>
+    <summary>DataSources</summary>
+
+* something
+* more
+* here
+
+</details>
