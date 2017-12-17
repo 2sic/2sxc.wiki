@@ -39,7 +39,7 @@ When you're using the visual query designer, the configuration created is saved 
 This says that the delimiter should come from the Settings-Entity field `Delimiter` and if not provided, fall back to `\t` (which is a tab character)  
 _read about [ConfigMask here](dotnet-datasource-api-configmask)_  
 3. For the programmer who wants to set a number or whatever, this would be fairly unreliable to access from outside, so the DataSource should also have a real property which internally also modifies the dictionary. For example, the CsvDataSource has a string-property `Delimiter` which internally will get/set the in the Configuration dictionary.  
-3. When the DataSource is first _sucked_ from, which happens when something tries to access the Out-Property, it will automatically run a token-engine to resolve the values, then run whatever action the data-source wants. _read about Ensure... TODO_
+3. When the DataSource is first _sucked_ from, which happens when something tries to access the Out-Property, it will automatically run a token-engine to resolve the values, then run whatever action the data-source wants. _read about [ensuring configuration is parsed](dotnet-datasource-api-ensureconfigurationisloaded) here_
 
 So how does each scenario work out?
 
@@ -52,6 +52,7 @@ So how does each scenario work out?
 * about [Data Streams](DotNet-DataStream)
 * [Tokens concept](concept-tokens)
 * [DataSource API](dotnet-datasource-api)
+* [Ensuring configuration is parsed](dotnet-datasource-api-ensureconfigurationisloaded)
 
 
 ## History

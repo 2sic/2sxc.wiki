@@ -49,6 +49,7 @@ public SomeConstructor()
 ## Read also
 
 * [DataSource API](dotnet-datasource-api) - DataSource API overview
+* [Ensuring configuration is parsed](dotnet-datasource-api-ensureconfigurationisloaded)
 
 ## Demo App and further links
 

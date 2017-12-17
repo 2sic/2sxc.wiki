@@ -36,7 +36,7 @@ This will do the following
 ## Read also
 
 * [Configuration using Tokens](dotnet-datasources-configuration)
-* [Ensure Data Is Loaded] TODO
+* [Ensuring configuration is parsed](dotnet-datasource-api-ensureconfigurationisloaded)
 
 ## Demo App and further links
 

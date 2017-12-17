@@ -27,9 +27,15 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [DataSource Overview](dotnet-datasource)
 * [List of all sources](dotnet-datasources-all)
 * [Create custom DataSources](dotnet-datasources-custom)
-* [API to create your own](dotnet-datasource-api)
-* [Concept of configuration](dotnet-datasources-configuration)
-* [Tokens for configuration](concept-tokens)
+* DataSource Configuration
+    * [Concept](dotnet-datasources-configuration)
+    * [Tokens](concept-tokens)
+* API for creating Data Sources
+    * [API overview](dotnet-datasource-api)
+    * [AsEntity](dotnet-datasource-api-asentity)
+    * [Ensur...IsLoaded](dotnet-datasource-api-ensureconfigurationisloaded)
+    * [ConfigMask](dotnet-datasource-api-configmask)
+    * [Provide](dotnet-datasource-api-provide)
 
 </details>
 
