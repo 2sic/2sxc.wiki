@@ -10,6 +10,7 @@ This is the C# .net API Documentations, usually meant for Razor-Templates, custo
     1. [Dnn](Razor-Dnn)
     1. [Edit](Razor-Edit)
     1. [Link](Razor-Link)
+1. [LINQ Data Handling examples](DotNet-Query-Linq) on working with relationships, filtering etc. (2rm)
 
 ## Important APIs when Working with Content-Items/Data
 2. [Dynamic Entities](DotNet-DynamicEntity) (DynamicEntity / AsDynamic)
