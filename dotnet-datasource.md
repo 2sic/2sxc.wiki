@@ -33,10 +33,10 @@ Most DataSources will only have one In-stream and one Out-stream, but this is ve
 ## Creating your own Custom DataSource
 * [short instruction to get started](dotnet-datasources-custom)
 * [here's docs about the relevant API](dotnet-datasource-api)
-* [understanding configuration injection](dotnet-datasource-api-configuration)
+* [understanding configuration injection](dotnet-datasources-configuration)
 
 ## Understanding Configuration of Each DataSource Object
-The configuration uses a sophisticated token system to provide all necessary information. It is explained [here](dotnet-datasource-api-configuration).
+The configuration uses a sophisticated token system to provide all necessary information. It is explained [here](dotnet-datasources-configuration).
 
 
 ## Common Use Cases of DataSource in C# Code 

@@ -42,7 +42,7 @@ Some situations will have token sources beyond the default. For example, when co
 * `Settings` - used like `[Settings:PageSize]`
 * There is another special override-token system (not documented) which is used for testing
 
-For more on this, read the [DataSource Configuration](dotnet-datasource-api-configuration) section. 
+For more on this, read the [DataSource Configuration](dotnet-datasources-configuration) section. 
 
 ## History
 

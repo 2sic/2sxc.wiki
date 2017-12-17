@@ -17,14 +17,20 @@ DataSources have a few important concepts you must first understand:
 1. DataSources also have cache-identity mechanism, to inform any up-stream cache what parameters actually caused this result, so that the data could be cached if needed
 
 ## Providing Data
-To offer data on the `Out` you will usually use the `Provide` method. Here's the [documentation for the DataSource Provide](dotnet-datasource-api-provide).
+To offer data on the `Out` you will usually use the `Provide` method. If you're generating new items, you'll usually use the `AsEntity` method. Docs for these: 
+
+* [DataSource.Provide](dotnet-datasource-api-provide)
+* [DataSource.AsEntity](dotnet-datasource-api-asentity)
 
 ## Receiving Data from In for further processing
 if your DataSource performs filtering or similar actions on existing data, then this data comes in on the `In` streams. In such scenarios, you would simply iterate over the `In[streamname].List` and provide the result in your out-stream again. You can find many examples in the EAV DataSources code. 
 
 ## Getting Configuration
-A DataSource gets the configuration from a configuration provider. To better understand this, you should read [about configuration](dotnet-datasource-api-configuration), [about tokens](concept-tokens) and the command [ConfigMask(...)](dotnet-datasource-api-configmask).
+A DataSource gets the configuration from a configuration provider. To better understand this, you should read:
 
+* [about configuration](dotnet-datasources-configuration)
+* [about tokens](concept-tokens) 
+* [ConfigMask(...)](dotnet-datasource-api-configmask).
 
 
 ## History

@@ -21,7 +21,7 @@ public DnnFormAndList()
 This example adds 3 configuration masks - let's find out what exactly happens.
 
 ## Tokens for Configuration Configuration
-The EAV-System has a sophisticated system to get configuration based on tokens. You can read about  [configuration injection using tokens here](dotnet-datasource-api-configuration). 
+The EAV-System has a sophisticated system to get configuration based on tokens. You can read about  [configuration injection using tokens here](dotnet-datasources-configuration). 
 
 ## Registering and Resolving these Tokens with ConfigMask
 Internally a lot happens, but you just need to know the ConfigMask command. The syntax is:
@@ -35,7 +35,7 @@ This will do the following
 
 ## Read also
 
-* [Configuration using Tokens](dotnet-datasource-api-configuration)
+* [Configuration using Tokens](dotnet-datasources-configuration)
 * [Ensure Data Is Loaded] TODO
 
 ## Demo App and further links

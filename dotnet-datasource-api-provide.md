@@ -51,12 +51,8 @@ public SomeConstructor()
 * [DataSource API](dotnet-datasource-api) - DataSource API overview
 
 ## Demo App and further links
-[//]: # "Apps which provide sample code using this"
 
-You should find some code examples in this demo App
-* [FAQ with Categories](http://2sxc.org/en/apps/app/faq-with-categories-and-6-views)
-
-More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Manuals/Feature/feature/2683)
+* todo
 
 ## History
 
