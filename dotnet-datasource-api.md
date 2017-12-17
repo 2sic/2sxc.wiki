@@ -32,6 +32,10 @@ A DataSource gets the configuration from a configuration provider. To better und
 * [about tokens](concept-tokens) 
 * [ConfigMask(...)](dotnet-datasource-api-configmask).
 
+## Configuring the UI
+There is a special attribute called `VisualQuery` to tell the UI how to show your DataSource and provide help etc. 
+
+* [VisualQuery attribute](dotnet-datasource-api-visualquery)
 
 ## History
 
