@@ -33,7 +33,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * API for creating Data Sources
     * [API overview](dotnet-datasource-api)
     * [AsEntity](dotnet-datasource-api-asentity)
-    * [Ensur...IsLoaded](dotnet-datasource-api-ensureconfigurationisloaded)
+    * [EnsureConfiguration...](dotnet-datasource-api-ensureconfigurationisloaded)
     * [ConfigMask](dotnet-datasource-api-configmask)
     * [Provide](dotnet-datasource-api-provide)
 
