@@ -36,7 +36,8 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
     * [EnsureConfiguration...](dotnet-datasource-api-ensureconfigurationisloaded)
     * [ConfigMask](dotnet-datasource-api-configmask)
     * [Provide](dotnet-datasource-api-provide)
-
+    * [VisualQuery attribute](dotnet-datasource-api-visualquery)
+    
 </details>
 
 ## TODO

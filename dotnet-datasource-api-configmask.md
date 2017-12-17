@@ -3,7 +3,7 @@
 ## Purpose / Description
 DataSources often need settings which come from the App or from a settings dialog. The ConfigMask builds a configuration token which will be used to get this setting, and also ensures that cachings mechanims vary the cache based on the result of the configuration. 
 
-## How to use
+## How to use ConfigMask
 Here's a simple example of the constructor of the [DnnFormAndList DataSource](https://github.com/2sic/dnn-datasource-form-and-list), which expects 3 settings: 
 
 ```c#
@@ -20,7 +20,7 @@ public DnnFormAndList()
 ```
 This example adds 3 configuration masks - let's find out what exactly happens.
 
-## Tokens for Configuration Configuration
+## Tokens for Configuration Injection
 The EAV-System has a sophisticated system to get configuration based on tokens. You can read about  [configuration injection using tokens here](dotnet-datasources-configuration). 
 
 ## Registering and Resolving these Tokens with ConfigMask
