@@ -4,18 +4,15 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 
 ## Next Releases
 
-
-
-### Version 9.? - Query-Picker & more DataSources
-* [ ] Entity-Picker delivering items from a query, instead of a type
-* [ ] string-dropdown-query to pick string-items from a query instead of pre-filled
-
+### Version 9.?
+* [ ] ability for templates to support multiple CSS frameworks at once
 
 ### Version 9.?
-* [ ] Json-based global query definitions
-* [ ] Method to add parameters to a called query (like when using an entity-pickers which uses a query)
 * [ ] RelationshipItems DataSource
-* [ ] 
+* [ ] Files DataSource
+* [ ] ADAM DataSource
+* [ ] Pages DataSource
+* [ ] Navigation DataSource
 
 ### Version 9.? - Angular5 Upgrade
 * [ ] migrate quick-dialog to Angular 5
@@ -24,9 +21,8 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 
 ### Version 9.? - app-level JSON content-types
 * [ ] Enable slow (hybrid) migration of existing (installed) system-types to new json-types
-
-### Version 9.? - app-level JSON content-types
-* [ ] Provide ability for Apps to 
+* [ ] Provide ability for Apps to also include app-level json types
+* [ ] Import json content-type
 
 ### Version 9.? - In-Page List-Management
 * [ ] Provide functionality to add/remove items in sub-lists (like tags) of an item, directly on the page
@@ -122,3 +118,23 @@ Mostly smaller bugfixes
 * [x] [ItemFilterDuplicates DataSource](dotnet-datasource-itemfilterduplicates)
 * [x] feature to export Json ContentTypes
 * [x] multiple file-repos which deliver Content-Types, allows for any module to provide additional contenttypes
+
+### Version 9.11 - Query-Picker & more DataSources
+* [x] Entity-Picker delivering items from a query, instead of a type
+* [x] string-dropdown-query to pick string-items from a query instead of pre-filled
+* [x] query export / import
+* [x] multi-select items in a string-query-picker
+
+### Version 9.12
+* [x] Json-based global query definitions
+* [x] Method to add parameters to a called query (like when using an entity-pickers which uses a query)
+* [x] pre-build queries for things like zones, apps, content-types, fields, query-info etc.
+* [x] data sources for Zones, Apps, Queries, Attributes, etc.
+* [x] limit streams returned by a query
+
+### Version 9.13
+* [x] Enhanced API to create custom DataSources + ca. 10 blog posts for that
+* [x] Standalone FnL / UDT DataSource (removed it from core distribution)
+
+### Version 9.14 LTS
+* [x] New LTS Concept - see [blog post about LTS 9.14](https://2sxc.org/en/blog/post/special-edition-2sxc-9-14-lts-long-term-support)
