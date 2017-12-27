@@ -150,8 +150,8 @@ The format is currently in version 1, and looks like this:
       * Type - the primary type, like string, number, etc.
       * Description - a short description
       * IsTitle - is this the title field (there must always be one title field)
-      * Metadata [array] of content-items with more information about this field
-* Metadata [array] of content-items with more information about the content-type
+      * Metadata [array] of [content-items](format-json-v1-entity) with more information about this field
+* Metadata [array] of [content-items](format-json-v1-entity) with more information about the content-type
 
 ## Specials about the JSON Content-Types
 ### ID is not always a GUID
@@ -164,11 +164,11 @@ The Scope is a name - usually System or something like that. It's primarily used
 
 ### Attributes Have Metadata
 
-Each attribute - let's say a field "Color" has more information which is needed for scenarios like the edit-UI. These items are standard Entity-items and also have the very same format as JSON entities - you can read about that in this blog.
+Each attribute - let's say a field "Color" has more information which is needed for scenarios like the edit-UI. These items are standard [content-items](format-json-v1-entity) and also have the very same format as JSON entities - you can read about that in this blog.
 
 ### Content Types Have Metadata
 
-Content-types can have a lot of metadata - also mostly for the UI. An example is the help-text which is shown. This too is stored as normal JSON entities. 
+Content-types can have a lot of metadata - also mostly for the UI. An example is the help-text which is shown. This too is stored as normal JSON [content-items](format-json-v1-entity). 
 
 
 ## Limitations
@@ -178,6 +178,9 @@ This should not affect you, as it's not meant to be managed by anybody else than
 
 ## Special Stuff about the JSON Format
 Here are some things that may seem unusual at first:
+
+### Content Type Attributes must preserve Sort Order
+This is important, as it's relevant to the UI.
 
 ### All Attributes are Grouped by Type
 
