@@ -15,7 +15,7 @@ which just contains the version. Future non-breaking enhancements will leave the
 
 In addition to that, the basic package can contain either
 1. a `ContentType` node ([see specs](Format-json-v1-content-type))
-1. or an `Entity` node (not yet documented)
+1. or an `Entity` node ([see specs](format-json-v1-entity))
 
 This could then look like this: 
 
