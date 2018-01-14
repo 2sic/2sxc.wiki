@@ -20,7 +20,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
         <strong>Basic Concepts / Features</strong>
     </summary>
 
-* [DNN Module and 2sxc Instance](concept-dnn-module)
+* [Editing content](overview-edit)
 * [Hide advanced features](concept-hide-advnaced-features)
 * [In-Page toolbars](concept-inpage-toolbars)
 * [Quick Edit (quickE)](concept-quick-edit)
@@ -36,7 +36,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
         <strong>Advanced Concepts / Features</strong>
     </summary>
 
-* [Inner Content](template-assets)
+* [Inner Content](concept-inner-content)
 * [Page Publishing](concept-dnn-evoq-page-publishing)
 
 </details>
@@ -49,6 +49,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
         <strong>Developer Concepts / Features</strong>
     </summary>
 
+* [DNN Module and 2sxc Instance](concept-dnn-module)
 * [File provided content types](concept-file-provided-content-types)
 
 </details>
@@ -124,10 +125,10 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 
 
-[//]: # "Data Types"
+[//]: # "Field Data Types"
 <details>
     <summary>
-        <strong>Data Types</strong>
+        <strong>Field Data Types</strong>
     </summary>
 
 * [Data Types Overview](data-types)
@@ -143,10 +144,10 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 
 
-[//]: # "Input Fields"
+[//]: # "Field Input Types"
 <details>
     <summary>
-        <strong>Input Fields</strong>
+        <strong>Field Input Types</strong>
     </summary>
 
 * [Input Fields Overview](ui-fields)
@@ -178,6 +179,30 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 
 
+[//]: # "Html & JS API"
+<details>
+    <summary>
+        <strong>HTML & JS API</strong>
+    </summary>
+
+* Html and JS stuff
+
+* JS API
+  * [JavaScript API Overview](javascript-overview)
+  * [$2sxc Controller](javascript-$2sxc)
+  * [sxc instance](javascript-sxc-controller)
+  * [sxc webapi](javascript-sxc-webapi)
+  * [manage controller (edit-api)](javascript-manage-controller)
+  * [toolbars, buttons, actions](javascript-toolbars-and-buttons)
+    * [button object](html-js-button)
+    * [commands](html-js-commands)
+    * [toolbar-settings](html-js-toorbar-settings)
+  * [$quicke quick-edit controller](html-js-$quicke)
+
+</details>
+
+
+
 [//]: # "Templating"
 <details>
     <summary>
@@ -193,5 +218,3 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 _todo: add more collapsing sections to structure content for_
 
 * json formats
-* razor helpers like link/edit
-* html / js stuff
