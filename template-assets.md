@@ -7,9 +7,9 @@ This page is about using DNN Client-Resource-Management aka DNN Client-Depedency
 Whenever a template needs additional files, specifically
 
 1. JavaScripts
-1. CSS Styles
-1. Image Resources
-1. Fonts
+2. CSS Styles
+3. Image Resources
+4. Fonts
 
 These should be included in an optimized form to enhance performance dramatically. This is all about reducing the amount of server requests (very important for end-user performance) and delivering them in the order / places in the HTML-file, optimal for their purpose. 
 
@@ -34,12 +34,11 @@ Here's a more typical example, showing an optimization for a style & js which ar
     data-enableoptimizations="200:bottom" />
 </script>
 ```
-
 This shows:
 
 1. a CSS with lower [priority](#understanding-priorities) (150 instead of the default 100)
-1. a css with which will be [placed](#understanding-placement) at the page bottom (so it will load later)
-1. a script-tag and specifies [priority](#understanding-priorities) and [placement](#understanding-placement) inside the HTML document
+2. a css with which will be [placed](#understanding-placement) at the page bottom (so it will load later)
+3. a script-tag and specifies [priority](#understanding-priorities) and [placement](#understanding-placement) inside the HTML document
 
 ## How it works
 Basically all `<script>` tags and all `<link rel="stylesheet">` tags can have a `data-enableoptimizations` attribute, which the system will parse according to the environments capabilities. In DNN 7/8/9 this means it can
@@ -48,9 +47,9 @@ Basically all `<script>` tags and all `<link rel="stylesheet">` tags can have a 
 * can assign placement in the html-document (head, body, bottom)
 
 ## Understanding Priorities
-There is a fairly complicated article in the [dnn wiki about client resource management][dnn-api-docs] which explains most of it. In general you can say that all DNN scripts load with priorities below 100, the default for all standard scripts is 100, and from there you can order things as you need them.
+There is a fairly complicated article in the [dnn wiki about client resource management][dnn-api-docs] which explains most of it. In general you can say that all DNN scripts load with priorities below 100, the default for all standard scripts is 100, and from there you can order things as you need them. 
 
-We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or larger, and then place our own script (like an app-blog.min.js) at numbers like 200.
+We usually prioritize libraries like `2sxc` or `angular.min.js` with 100 or larger, and then place our own script (like an app-blog.min.js) at numbers like 200. 
 
 ## Understanding Placement
 Placement information can only be supplied in 2sxc 8.9 or higher. The three positions are:
@@ -77,8 +76,8 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in Version 04.00 with true/false
-1. Enhanced in Version 06.00 with priority numbers
-1. Enhanced in 08.09 with position head/body/bottom
+2. Enhanced in Version 06.00 with priority numbers
+3. Enhanced in 08.09 with position head/body/bottom
 
 
 [//]: # "The following lines are a list of links used in this page, referenced from above"
