@@ -54,6 +54,21 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 </details>
 
+
+
+[//]: # "Contributing"
+<details>
+    <summary>
+        <strong>For Contributors</strong>
+    </summary>
+
+* [2sxc / EAV Architecture](architecture)
+* [Setting up a dev solution](contribute-setup)
+* [How to contribute](contribute)
+
+</details>
+
+
 ## API References
 
 * [JavaScript and HTML API](JavaScript-Overview)
@@ -185,8 +200,6 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
         <strong>HTML & JS API</strong>
     </summary>
 
-* Html and JS stuff
-
 * JS API
   * [JavaScript API Overview](javascript-overview)
   * [$2sxc Controller](javascript-$2sxc)
@@ -196,8 +209,9 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
   * [toolbars, buttons, actions](javascript-toolbars-and-buttons)
     * [button object](html-js-button)
     * [commands](html-js-commands)
-    * [toolbar-settings](html-js-toorbar-settings)
+    * [toolbar-settings](html-js-toolbar-settings)
   * [$quicke quick-edit controller](html-js-$quicke)
+* [WebAPI and REST endpoints](webapi)
 
 </details>
 
