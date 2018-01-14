@@ -1,15 +1,20 @@
+# 2sxc - The CMS / CMF of DNN (DotNetNuke)
+2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than [Wordpress](http://2sxc.org/en/blog/post/an-essay-on-auto-converting-titles-to-paths-like-wordpress/source/dnnsoftware) thanks to the [TinyMCE WYSIWYG](http://2sxc.org/en/blog/post/2sxc-8-1-with-new-wysiwyg-file-library-fields-adam-1-2-code-editor-and-more) and [ADAM asset management](http://2sxc.org/en/blog/post/introducing-adam-the-automatic-digital-assets-manager).
+
+It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like [Drupal](https://www.drupal.org/). And a very cool EAV data-management system. And an online REST JSON database. And a lot more.
+
 ## 2sxc Documentation Overview
 2sxc is very flexible and can be used for almost any kind of content-management needs or app development needs. Because of this, different documentations help you work with different things. Here's the overview:
 
 1. [Getting started tutorials](http://2sxc.org/en/Learn) are found in the _Learn_ section of [2sxc.org](http://2sxc.org/en/)  
-includes installation, basic instructions, creating your first content-type and similar tutorials & 
+includes installation, basic instructions, creating your first content-type and similar tutorials &  
 it also include instructions how to export/import data, working with the image resizer and more.
-2. A [list of features](http://2sxc.org/en/docs), concepts and examples can be found in the _Docs_ section of 2sxc.org, including things not specifically code related
-3. [Many solutions and recommendations](http://2sxc.org/en/blog) are found in the _Blog_ on 2sxc.org
-3. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
-3. The general [Roadmap](2sxc-Roadmap-and-History) 
-4. [App folder structure](App-folder-structure) and special files 
-5. [Style Guide (beta)](Style-Guide-2017) best-practices draft
+1. A [list of features](http://2sxc.org/en/docs), concepts and examples can be found in the _Docs_ section of 2sxc.org, including things not specifically code related
+1. [Many solutions and recommendations](http://2sxc.org/en/blog) are found in the _Blog_ on 2sxc.org
+1. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
+1. The general [Roadmap](2sxc-Roadmap-and-History) 
+1. [App folder structure](App-folder-structure) and special files 
+1. [Style Guide (beta)](Style-Guide-2017) best-practices draft
 
 ## General View/Template Features
 
@@ -21,6 +26,7 @@ it also include instructions how to export/import data, working with the image r
 1. [Data types](data-types) and [Field types (ca. 25% documented)](ui-fields)
 
 ## API Documentation
+
 1. [C# / Razor API Documentation](DotNet-Razor-CSharp-Overview) - ca. 80%
 1. [JavaScript and HTML API Documentation](JavaScript-Overview) - ca. 75%
 1. [REST API to get/edit/delete content-items and WebApi](WebApi) - ca. 50%

@@ -1,14 +1,6 @@
 <img src="assets/logos/2sxc9/2sxc9.13.png" style="width: 100%">
 
-## 2sxc for DNN
-
-2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than [Wordpress](http://2sxc.org/en/blog/post/an-essay-on-auto-converting-titles-to-paths-like-wordpress/source/dnnsoftware) thanks to the [TinyMCE WYSIWYG](http://2sxc.org/en/blog/post/2sxc-8-1-with-new-wysiwyg-file-library-fields-adam-1-2-code-editor-and-more) and [ADAM asset management](http://2sxc.org/en/blog/post/introducing-adam-the-automatic-digital-assets-manager).
-
-It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like [Drupal](https://www.drupal.org/). And a very cool EAV data-management system. And an online REST JSON database. And a lot more.
-
-## Quick Links
-
-* [Home](Home)
+* [2sxc Wiki Home](Home)
 * [Learn on 2sxc.org](http://2sxc.org/en/Learn)
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
@@ -202,21 +194,30 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
         <strong>HTML & JS API</strong>
     </summary>
 
-* JS API
-  * [JavaScript API Overview](javascript-overview)
-  * [$2sxc Controller](javascript-$2sxc)
-  * [sxc instance](javascript-sxc-controller)
-  * [sxc webapi](javascript-sxc-webapi)
-  * [manage controller (edit-api)](javascript-manage-controller)
-  * [toolbars, buttons, actions](javascript-toolbars-and-buttons)
-    * [button object](html-js-button)
-    * [commands](html-js-commands)
-    * [toolbar-settings](html-js-toolbar-settings)
-  * [$quicke quick-edit controller](html-js-$quicke)
-* [WebAPI and REST endpoints](webapi)
+* [JavaScript API Overview](javascript-overview)
+* [$2sxc Controller](javascript-$2sxc)
+* [sxc instance](javascript-sxc-controller)
+* [sxc webapi](javascript-sxc-webapi)
+* [manage controller (edit-api)](javascript-manage-controller)
+* [toolbars, buttons, actions](javascript-toolbars-and-buttons)
+  * [button object](html-js-button)
+  * [commands](html-js-commands)
+  * [toolbar-settings](html-js-toolbar-settings)
+* [$quicke quick-edit controller](html-js-$quicke)
 
 </details>
 
+
+
+[//]: # "REST / Web API"
+<details>
+    <summary>
+        <strong>REST API / WebApi</strong>
+    </summary>
+
+* [WebAPI and REST endpoints](webapi)
+
+</details>
 
 
 [//]: # "Templating"
@@ -228,3 +229,4 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Asset Optimization (css, js, etc.)](template-assets)
 
 </details>
+
