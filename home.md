@@ -17,7 +17,7 @@ it also include instructions how to export/import data, working with the image r
 1. [Style Guide (beta)](Style-Guide-2017) best-practices draft
 
 
-## TOD Features to document in wiki...
+## TODO Features to document in wiki...
 
 1. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 1. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
