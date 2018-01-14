@@ -1,9 +1,9 @@
 <img src="assets/logos/2sxc9/2sxc9.13.png" style="width: 100%">
 
 ## 2sxc for DNN
-2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than [Wordpress](http://2sxc.org/en/blog/post/an-essay-on-auto-converting-titles-to-paths-like-wordpress/source/dnnsoftware) thanks to the [TinyMCE WYSIWYG](http://2sxc.org/en/blog/post/2sxc-8-1-with-new-wysiwyg-file-library-fields-adam-1-2-code-editor-and-more) and [ADAM asset management](http://2sxc.org/en/blog/post/introducing-adam-the-automatic-digital-assets-manager). 
+2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than [Wordpress](http://2sxc.org/en/blog/post/an-essay-on-auto-converting-titles-to-paths-like-wordpress/source/dnnsoftware) thanks to the [TinyMCE WYSIWYG](http://2sxc.org/en/blog/post/2sxc-8-1-with-new-wysiwyg-file-library-fields-adam-1-2-code-editor-and-more) and [ADAM asset management](http://2sxc.org/en/blog/post/introducing-adam-the-automatic-digital-assets-manager).
 
-It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like [Drupal](https://www.drupal.org/). And a very cool EAV data-management system. And an online REST JSON database. And a lot more. 
+It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like [Drupal](https://www.drupal.org/). And a very cool EAV data-management system. And an online REST JSON database. And a lot more.
 
 ## Quick Links
 
@@ -16,8 +16,6 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 ## API References
 
-* [Razor Templates](Razor-Templates)
-* [C# API](DotNet-Razor-CSharp-Overview)
 * [JavaScript and HTML API](JavaScript-Overview)
 
 
@@ -28,7 +26,9 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
     </summary>
 
 * [C# API Overview](DotNet-Razor-CSharp-Overview)
-* [x](dotnet-razor-csharp-x)
+* [LINQ tipps](dotnet-query-linq)
+* [Using objects from non-2sxc code](dotnet-external-use)
+* [WebApi](dotnet-webapi)
 
 </details>
 
@@ -58,7 +58,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
   * [InstancePurpose](razor-sexycontentwebpage.instancepurpose)
   * [CustomizeData](razor-sexycontentwebpage.customizedata)
   * [CustomizeSearch](razor-sexycontentwebpage.customizesearch)
-  
+
 </details>
 
 [//]: # "Data Sources"
@@ -141,7 +141,6 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 _todo: add more collapsing sections to structure content for_
 
-* c# features / code
-* core objects
 * json formats
 * razor helpers like link/edit
+* html / js stuff
