@@ -11,8 +11,47 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Learn on 2sxc.org](http://2sxc.org/en/Learn)
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
-* [Roadmap](2sxc-Roadmap-and-History)
+* [Roadmap](2sxc-roadmap-and-history)
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
+
+[//]: # "Basic Concepts / Features"
+<details>
+    <summary>
+        <strong>Basic Concepts / Features</strong>
+    </summary>
+
+* [DNN Module and 2sxc Instance](concept-dnn-module)
+* [Hide advanced features](concept-hide-advnaced-features)
+* [In-Page toolbars](concept-inpage-toolbars)
+* [Quick Edit (quickE)](concept-quick-edit)
+* [Tokens](concept-tokens)
+
+</details>
+
+
+
+[//]: # "Advanced Features"
+<details>
+    <summary>
+        <strong>Advanced Concepts / Features</strong>
+    </summary>
+
+* [Inner Content](template-assets)
+* [Page Publishing](concept-dnn-evoq-page-publishing)
+
+</details>
+
+
+
+[//]: # "Developer Features"
+<details>
+    <summary>
+        <strong>Developer Concepts / Features</strong>
+    </summary>
+
+* [File provided content types](concept-file-provided-content-types)
+
+</details>
 
 ## API References
 
@@ -134,6 +173,18 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * Advanced / Special types
   * GPS Picker [todoc](doc-tags#todoc)
 * Custom input types [todoc](doc-tags#todoc)
+
+</details>
+
+
+
+[//]: # "Templating"
+<details>
+    <summary>
+        <strong>Templating</strong>
+    </summary>
+
+* [Asset Optimization (css, js, etc.)](template-assets)
 
 </details>
 
