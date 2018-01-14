@@ -16,10 +16,13 @@
     </summary>
 
 * [Editing content](overview-edit)
+* [Auto-Optimization of JS/CSS Assets](Template-Assets)
 * [Hide advanced features](concept-hide-advnaced-features)
 * [In-Page toolbars](concept-inpage-toolbars)
 * [Quick Edit (quickE)](concept-quick-edit)
 * [Tokens](concept-tokens)
+* TinyMCE WYSIWYG [todoc](doc-tags#todoc)
+* ADAM Automatic Digital Assets Management [todoc](doc-tags#todoc)
 
 </details>
 
