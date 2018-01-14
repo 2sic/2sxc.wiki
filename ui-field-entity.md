@@ -7,8 +7,9 @@ The **entity** field is the base type for input-fields storing [entity-relations
 The basic **entity** field simply allows you to select items of a specific type, with various add/remove/create/delete features.  
 
 ## Sub-Types of Entity Fields
+
 1. entity-default - standard selector with type, add/remove, one/multi, delete, etc.
-2. [entity-query](ui-field-entity-query) for picking entities which were pre-processed in a query
+1. [entity-query](ui-field-entity-query) for picking entities which were pre-processed in a query
 
 ## Shared Settings
 All Entity-Field Types have the following settings:

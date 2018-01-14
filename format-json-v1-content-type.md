@@ -1,20 +1,23 @@
-
-# Format: JSON Content-Types (9.7) 
+# Format: JSON Content-Types (9.7)
 
 ## Purpose / Description
+
 JSON based content-types are type-definitions which are stored as JSON. As of now we're using it to provide system-level types to the application (see [Concepts - file provided content-types](Concept-file provided-content-types)) and for various automated testing. 
 
 ## Format V1
+
 ### Description
+
 1. As of now, it's using a envolope to package everything and includes a minimal header to ensure we know it's [V1](Format-json-v1). 
-2. It then contains a `ContentType` node containing 
+1. It then contains a `ContentType` node containing 
    1. various identification and description
    1. content-type metadata (array of entities) 
    1. attributes (array)
-3. the attributes themselves again contain a minimal information + metadata items (entities)
-4. note that the attribute order is relevant
+1. the attributes themselves again contain a minimal information + metadata items (entities)
+1. note that the attribute order is relevant
 
 ### Example
+
 This example is an extract of the Config Content-Type to manage the SqlDataSource (will be releasen in 2sxc 9.8 with more help-text etc.):
 
 ```json
@@ -135,7 +138,9 @@ This example is an extract of the Config Content-Type to manage the SqlDataSourc
   }
 }
 ```
+
 ## Details about the Format
+
 The format is currently in version 1, and looks like this:
 
 * _ this is the header - containing the version, in case we introduce breaking changes in the future - see also [format v1](format-json-v1)
@@ -154,6 +159,7 @@ The format is currently in version 1, and looks like this:
 * Metadata [array] of [content-items](format-json-v1-entity) with more information about the content-type
 
 ## Specials about the JSON Content-Types
+
 ### ID is not always a GUID
 
 The ID is usually a GUID, but for special system types it is not. This is mostly historic, as all new content-types will have GUIDs, but old types still exist in the system which have a nice name, but that's not ideal for various use cases. 
@@ -168,18 +174,20 @@ Each attribute - let's say a field "Color" has more information which is needed 
 
 ### Content Types Have Metadata
 
-Content-types can have a lot of metadata - also mostly for the UI. An example is the help-text which is shown. This too is stored as normal JSON [content-items](format-json-v1-entity). 
-
+Content-types can have a lot of metadata - also mostly for the UI. An example is the help-text which is shown. This too is stored as normal JSON [content-items](format-json-v1-entity).
 
 ## Limitations
-As of now (2sxc 9.7) the system will pick up the content-types stored there and everything works. BUT there is no built-in mechanism to edit these. We (2sic) can easily create content-types in a normal 2sxc and export them to json for this purpose, but as of now there is no GUI to do so. 
+
+As of now (2sxc 9.7) the system will pick up the content-types stored there and everything works. BUT there is no built-in mechanism to edit these. We (2sic) can easily create content-types in a normal 2sxc and export them to json for this purpose, but as of now there is no GUI to do so.
 
 This should not affect you, as it's not meant to be managed by anybody else than us as of now. 
 
 ## Special Stuff about the JSON Format
+
 Here are some things that may seem unusual at first:
 
 ### Content Type Attributes must preserve Sort Order
+
 This is important, as it's relevant to the UI.
 
 ### All Attributes are Grouped by Type
@@ -193,8 +201,6 @@ As we're usually working with real-life content-items, multi-language is always 
 ### Metadata is a Recursive List of Entities
 
 2sxc and the EAV is all about real-life content-management. As such, many pieces of information have more information attached, called Metadata. Metadata-items could themselves have their own Metadata, which is then of course attached as well. 
-
-
 
 ## Read also
 

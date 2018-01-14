@@ -6,6 +6,7 @@
 It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like [Drupal](https://www.drupal.org/). And a very cool EAV data-management system. And an online REST JSON database. And a lot more. 
 
 ## Quick Links
+
 * [Home](Home)
 * [Learn on 2sxc.org](http://2sxc.org/en/Learn)
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
@@ -14,6 +15,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
 
 ## API References
+
 * [Razor Templates](Razor-Templates)
 * [C# API](DotNet-Razor-CSharp-Overview)
 * [JavaScript and HTML API](JavaScript-Overview)
@@ -28,19 +30,62 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [List of all sources](dotnet-datasources-all)
 * [Create custom DataSources](dotnet-datasources-custom)
 * DataSource Configuration
-    * [Concept](dotnet-datasources-configuration)
-    * [Tokens](concept-tokens)
+  * [Concept](dotnet-datasources-configuration)
+  * [Tokens](concept-tokens)
 * API for creating Data Sources
-    * [API overview](dotnet-datasource-api)
-    * [AsEntity](dotnet-datasource-api-asentity)
-    * [EnsureConfiguration...](dotnet-datasource-api-ensureconfigurationisloaded)
-    * [ConfigMask](dotnet-datasource-api-configmask)
-    * [Provide](dotnet-datasource-api-provide)
-    * [VisualQuery attribute](dotnet-datasource-api-visualquery)
-    
+  * [API overview](dotnet-datasource-api)
+  * [AsEntity](dotnet-datasource-api-asentity)
+  * [EnsureConfiguration...](dotnet-datasource-api-ensureconfigurationisloaded)
+  * [ConfigMask](dotnet-datasource-api-configmask)
+  * [Provide](dotnet-datasource-api-provide)
+  * [VisualQuery attribute](dotnet-datasource-api-visualquery)
+
+</details>
+
+
+[//]: # "Input Fields"
+<details>
+    <summary>
+        <strong>Input Fields</strong>
+    </summary>
+
+* [Data Types Overview](data-types)
+  * [Boolean](data-type-boolean)
+  * [DateTime](data-type-datetime)
+  * [Empty (groups/titles)](data-type-empty)
+  * [Entity (relationships)](data-type-entity)
+  * [Hyperlink (links/files)](data-type-hyperlink)
+  * [Number](data-type-number)
+  * [String (text)](data-type-string)
+* [Input Fields Overview](ui-fields)
+  * [All (config for all types)](ui-field-all)
+  * Boolean
+    * boolean-default (to doc)
+  * DateTime
+    * datetime-default (to doc)
+  * Empty
+    * empty-default (group/title) (to doc)
+  * [Entity (overview)](ui-field-entity)
+    * entity (default) (to doc)
+    * [entity-query](ui-field-entity-query)
+  * Hyperlink / Files
+    * hyperlink-default (to doc)
+    * hyperlink-library (to doc)
+  * [String (overview)](ui-field-string)
+    * [string-default](ui-field-string-default)
+    * [string-dropdown](ui-field-string-dropdown)
+    * [string-dropdown-query](ui-field-string-dropdown-query)
+    * [string-font-icon-picker](ui-field-string-font-icon-picker)
+    * [string-url-path](ui-field-string-url-path)
+    * string-wysiwyg (to doc)
+* Advanced / Special types
+    * GPS Picker (to doc)
+* Custom input types (to doc)
+
 </details>
 
 ## TODO
+
 _todo: add more collapsing sections to structure content for_
 
 * fields and input-field types
