@@ -69,14 +69,14 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [Input Fields Overview](ui-fields)
 * [All (config for all types)](ui-field-all)
 * Boolean
-  * boolean-default (to doc)
+  * boolean-default [todoc](doc-tags#todoc)
 * DateTime
   * datetime-default (to doc)
 * Empty
   * empty-default (group/title) (to doc)
 * [Entity (overview)](ui-field-entity)
   * entity (default) (to doc)
-* [entity-query](ui-field-entity-query)
+  * [entity-query](ui-field-entity-query)
 * Hyperlink / Files
   * hyperlink-default (to doc)
   * hyperlink-library (to doc)
