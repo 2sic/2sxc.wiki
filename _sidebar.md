@@ -20,6 +20,47 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * [C# API](DotNet-Razor-CSharp-Overview)
 * [JavaScript and HTML API](JavaScript-Overview)
 
+
+[//]: # "C# API"
+<details>
+    <summary>
+        <strong>C# API</strong>
+    </summary>
+
+* [C# API Overview](DotNet-Razor-CSharp-Overview)
+* [x](dotnet-razor-csharp-x)
+
+</details>
+
+[//]: # "C# API"
+<details>
+    <summary>
+        <strong>C# API in Razor</strong>
+    </summary>
+
+* [C# API in Razor Templates](razor-templates)
+* Main Objects
+  * [App object](razor-app)
+  * Content, a [DynamicEntity](dotnet-dynamicentity)
+  * [Data](razor-data), a [DataSource](dotnet-datasource)
+  * [DNN](razor-dnn)
+  * [Edit](razor-edit) with [Toolbar](razor-edit.toolbar)
+  * [Link](razor-link)
+  * ListContent, a [DynamicEntity](dotnet-dynamicentity)
+  * Permissions [todoc](doc-tags#todoc)
+* Helper Commands
+  * AsAdam(...) [todoc](doc-tags#todoc)
+  * AsDynamic(...) [todoc](doc-tags#todoc)
+  * AsEntity(...) [todoc](doc-tags#todoc)
+  * CreateInstance(...) [todoc](doc-tags#todoc)
+  * CreateSource<T>(...) [DataSource](dotnet-datasource)
+* Customizing Data & Search
+  * [InstancePurpose](razor-sexycontentwebpage.instancepurpose)
+  * [CustomizeData](razor-sexycontentwebpage.customizedata)
+  * [CustomizeSearch](razor-sexycontentwebpage.customizesearch)
+  
+</details>
+
 [//]: # "Data Sources"
 <details>
     <summary>
@@ -43,6 +84,7 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 </details>
 
 
+
 [//]: # "Data Types"
 <details>
     <summary>
@@ -60,6 +102,8 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 </details>
 
+
+
 [//]: # "Input Fields"
 <details>
     <summary>
@@ -71,25 +115,25 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 * Boolean
   * boolean-default [todoc](doc-tags#todoc)
 * DateTime
-  * datetime-default (to doc)
+  * datetime-default [todoc](doc-tags#todoc)
 * Empty
-  * empty-default (group/title) (to doc)
+  * empty-default (group/title) [todoc](doc-tags#todoc)
 * [Entity (overview)](ui-field-entity)
-  * entity (default) (to doc)
+  * entity (default) [todoc](doc-tags#todoc)
   * [entity-query](ui-field-entity-query)
 * Hyperlink / Files
-  * hyperlink-default (to doc)
-  * hyperlink-library (to doc)
+  * hyperlink-default [todoc](doc-tags#todoc)
+  * hyperlink-library [todoc](doc-tags#todoc)
 * [String (overview)](ui-field-string)
   * [string-default](ui-field-string-default)
   * [string-dropdown](ui-field-string-dropdown)
   * [string-dropdown-query](ui-field-string-dropdown-query)
   * [string-font-icon-picker](ui-field-string-font-icon-picker)
   * [string-url-path](ui-field-string-url-path)
-* string-wysiwyg (to doc)
+* string-wysiwyg [todoc](doc-tags#todoc)
 * Advanced / Special types
-  * GPS Picker (to doc)
-* Custom input types (to doc)
+  * GPS Picker [todoc](doc-tags#todoc)
+* Custom input types [todoc](doc-tags#todoc)
 
 </details>
 
@@ -97,7 +141,6 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 
 _todo: add more collapsing sections to structure content for_
 
-* fields and input-field types
 * c# features / code
 * core objects
 * json formats
