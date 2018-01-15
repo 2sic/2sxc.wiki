@@ -6,14 +6,16 @@ It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frame
 ## 2sxc Documentation Overview
 2sxc is very flexible and can be used for almost any kind of content-management needs or app development needs. Because of this, different documentations help you work with different things. Here's the overview:
 
+1. [2sxc.org](https://2sxc.org)
 1. [Getting started tutorials](http://2sxc.org/en/Learn) are found in the _Learn_ section of [2sxc.org](http://2sxc.org/en/)  
 includes installation, basic instructions, creating your first content-type and similar tutorials &  
 it also include instructions how to export/import data, working with the image resizer and more.
 1. A [list of features](http://2sxc.org/en/docs), concepts and examples can be found in the _Docs_ section of 2sxc.org, including things not specifically code related
 1. [Many solutions and recommendations](http://2sxc.org/en/blog) are found in the _Blog_ on 2sxc.org
 1. [Many demo, template and tutorial Apps](http://2sxc.org/en/Apps) are found in the _App Catalog_ on 2sxc.org
-1. The general [Roadmap](2sxc-Roadmap-and-History) 
-1. [App folder structure](App-folder-structure) and special files 
+1. [2sxc / EAV Roadmap](2sxc-Roadmap-and-History)
+1. APIs and similar are found in this [wiki](https://github.com/2sic/2sxc/wiki) - you'll see the TOC in the box to the right
+1. [App folder structure](App-folder-structure) and special files
 1. [Style Guide (beta)](Style-Guide-2017) best-practices draft
 
 
@@ -53,7 +55,6 @@ These topics are not or insufficiently documented...
     1. React and 2sxc (todo)
     1. Knockout and 2sxc (todo)
     1. jQuery with 2sxc (todo)
-
 1. etc.
 
 </details>

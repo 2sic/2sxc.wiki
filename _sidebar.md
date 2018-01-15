@@ -1,11 +1,22 @@
 <img src="assets/logos/2sxc9/2sxc9.13.png" style="width: 100%">
 
+[//]: # "Documentation Overview"
+<details>
+    <summary>
+        <strong>Documentation Overview</strong>
+    </summary>
+
+This is where you can find things like...
+
+* [2sxc.org](https://2sxc.org)
 * [2sxc Wiki Home](Home)
 * [Learn on 2sxc.org](http://2sxc.org/en/Learn)
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
 * [Roadmap](2sxc-roadmap-and-history)
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
+
+</details>
 
 ## Concepts / Features
 
