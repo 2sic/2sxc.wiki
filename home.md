@@ -17,32 +17,43 @@ it also include instructions how to export/import data, working with the image r
 1. [Style Guide (beta)](Style-Guide-2017) best-practices draft
 
 
-## TODO Features to document in wiki...
+
+## Todo
+
+<details>
+    <summary>
+        <strong>Features to document in wiki...</strong>
+    </summary>
+
+These topics are already documented elsewhere, but should become part of the wiki
 
 1. [View-switching based on url-params](http://2sxc.org/en/Docs/Feature/feature/4680)
 1. [Security protecting views like admin-views](http://2sxc.org/en/Docs/Feature/feature/4737)
+1. [creating custom DataSource objects](https://2sxc.org/en/blog/tag/datasource)
 
+</details>
 
+<details>
+    <summary>
+        <strong>More things to document</strong>
+    </summary>
 
-## ToDo: Next topics to document
-
-* creating custom DataSource objects (see the many blogs)
-* [How to contribute](contribute)
-* [Setting up the dev environment to contribute](contribute-setup)
-
-## More API Documentation - huge TODO
+These topics are not or insufficiently documented...
 
 1. URL and REST API for retrieving / changing data (todo)
 1. ADAM - the Automatic Digital Asset Manager (todo) and AsAdam(...)
 1. Enhancing 2sxc with custom extensions
     1. Custom input field-types
-    2. Custom data-types
-    4. Custom templating engines
-    5. Custom JS connectors to other libraries
-    6. ...
+    1. Custom data-types
+    1. Custom templating engines
+    1. Custom JS connectors to other libraries
+    1. ...
 1. Future topics, lower priority
-    6. Angular2-5 and 2sxc (todo)
-    6. React and 2sxc (todo)
-    7. Knockout and 2sxc (todo)
-    8. jQuery with 2sxc (todo)
-etc.
+    1. Angular2-5 and 2sxc (todo)
+    1. React and 2sxc (todo)
+    1. Knockout and 2sxc (todo)
+    1. jQuery with 2sxc (todo)
+
+1. etc.
+
+</details>
