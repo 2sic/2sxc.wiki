@@ -1,16 +1,19 @@
 # Contribute to 2sxc / EAV - Setup
 
-2sxc / EAV consists of many parts (JS, C#, etc.) and various github repositories. This brief manual should help you setup the parts you want to work on, or everything. 
+## Path Changes 2018
+In 2018 we are changing some paths, specifically the path to the main dnn in c:\ - so if you had a working setup before and now have trouble bilding, check the new path which changed from _c:\projects\2sxc\web_ to _c:\projects\2sxc-dnn742\website_.
+
+2sxc / EAV consists of many parts (JS, C#, etc.) and various github repositories. This brief manual should help you setup the parts you want to work on, or everything.
 
 _Important: If you only want to work with 2sxc / EAV, then **you do NOT need this**. This is meant for people who want to contribute to the source code of 2sxc and EAV._
 
 ## Pre-Requisites
 
 1. Visual Studio 2015
-2. MSBuild Community Tasks 1.4 or newer (required for automatic module packaging if you want to create dnn-module packages of 2sxc to distribute to another dnn) https://github.com/loresoft/msbuildtasks or chec https://www.microsoft.com/en-in/download/details.aspx?id=19372
-3. We also use grunt, gulp and bower so if you want to do some JS you'll also need to install NPM, Gulp and Bower (grunt will auto-install as a dependency)
+1. MSBuild Community Tasks 1.4 or newer (required for automatic module packaging if you want to create dnn-module packages of 2sxc to distribute to another dnn) https://github.com/loresoft/msbuildtasks or chec https://www.microsoft.com/en-in/download/details.aspx?id=19372
+1. We also use grunt, gulp and bower so if you want to do some JS you'll also need to install NPM, Gulp and Bower (grunt will auto-install as a dependency)
 
-**Recommended**
+Recommendations:
 
 1. SQL Server 2014, but it also works on older versions like 2008
 
@@ -27,29 +30,30 @@ The github repo for translations is https://github.com/2sic/2sxc-eav-languages
 1. with the command line, go to `C:\Projects\` (of course you may want to create that folder first)
 1. clone the github repo with `git clone https://github.com/2sic/2sxc-eav-languages` - this will create a folder for you called `C:\Projects\2sxc-eav-languages` containing all the languages
 1. work in that project
-1. commit back 
+1. commit back
 
 Note: as you probably won't have write permissions on the main language repo, you probably can't commit back. The correct procedure then is to fork the main repo into yours, and push into your own online repo. Then start a pull request, which we can then process. 
 
 ## Full Scale Setup
 The full-scale setup is meant for people, who want to work with all the pieces. As of now (December 2017) you should clone all these projects into the following folders:
 
-### Start by Installing your DNN 
+### Start by Installing your DNN
 Installing DNN Please install a DNN - ideally a 7.4.2 version or similar so you wont use APIs which don't exist in that version in the path above. Steps are approx. like this:
 
-* Recommended: using NVQuickSite you can easily install DNN 7.4.2 in the `C:\Projects\2SexyContent\Web` folder. The name isn't important, but we recommend `2sxc.me`
-* Manual:  Download the minimal DNN version that 2sxc supports and extract it to `C:\Projects\2SexyContent\Web` (the exact folder is important, because the grunt/gulp tasks refer to this path)
-    * Configure the website in IIS (use binding 2sxc.dev)
-        * Use a default ASP.NET 4 / 4.5 application pool with Network Service account
-    * Add entry to local hosts file: 127.0.0.1 `2sxc.me` (could also be different, but this is our recommendation)
-    * Setup an empty database in SQL Management Studio
-    * Start the website and configure DNN to use the previously created database
+* Recommended: using NVQuickSite you can easily install DNN 7.4.2 in the `C:\Projects\2sxc-dnn742\Website` folder. This exact folder is important, because other parts (like js projects) will copy their builds into this folder
+* The domain isn't important, but we recommend `2sxc-dnn742.dnndev.me`
+* Manual:  Download the minimal DNN version that 2sxc supports and extract it to `C:\Projects\2sxc-dnn742\Website` (the exact folder is important, because the grunt/gulp tasks refer to this path)
+  * Configure the website in IIS (use binding 2sxc.dev)
+    * Use a default ASP.NET 4 / 4.5 application pool with Network Service account
+  * Add entry to local hosts file: 127.0.0.1 `2sxc-dnn742.dnndev.me` (could also be different, but this is our recommendation)
+  * Setup an empty database in SQL Management Studio
+  * Start the website and configure DNN to use the previously created database
 
 ## Installing 2sxc as Code in the DNN
 1. Then install 2sxc as a normal installable module (to get all the tables etc. setup)
 1. Now you must replace the installed 2sxc with the source-code version, linked to Github.
     1. /DesktopModules/ToSIC_SexyContent folder again (required because we clone the git repository there)
-    1. Use Visual Studio or SourceTree to clone the 2sxc repository at https://github.com/2sic/2sxc to the empty folder ToSIC_SexyContent
+    1. Use Visual Studio, Git or SourceTree to clone the 2sxc repository at https://github.com/2sic/2sxc to the empty folder ToSIC_SexyContent - eg. in `/DesktopModules/` type `git clone https://github.com/2sic/2sxc ToSic_SexyContent`
     1. also run `bower install` and `npm install` in the folder (using command-line or visual studio)
 
 _Note: don't open the 2sxc-solution yet in visual studio - you need to later open the full package which includes the EAV with 2sxc, otherwise project references get "fixed" in a wrong way_
