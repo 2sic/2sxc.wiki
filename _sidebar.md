@@ -175,10 +175,10 @@ This is where you can find things like...
 
 * [Input Fields Overview](ui-fields)
 * [All (config for all types)](ui-field-all)
-* Boolean
-  * boolean-default [todoc](doc-tags#todoc)
-* DateTime
-  * datetime-default [todoc](doc-tags#todoc)
+* [Boolean (overview)](ui-field-boolean)
+  * [boolean-default](ui-field-boolean-default)
+* [DateTime (overview)](ui-field-datetime)
+  * [datetime-default](ui-field-datetime-default)
 * Empty
   * empty-default (group/title) [todoc](doc-tags#todoc)
 * [Entity (overview)](ui-field-entity)
