@@ -179,11 +179,13 @@ This is where you can find things like...
   * [boolean-default](ui-field-boolean-default)
 * [DateTime (overview)](ui-field-datetime)
   * [datetime-default](ui-field-datetime-default)
-* Empty
-  * empty-default (group/title) [todoc](doc-tags#todoc)
+* [Empty (overview)](ui-field-empty)
+  * [empty-default (group/title)](ui-field-empty-default)
 * [Entity (overview)](ui-field-entity)
   * entity (default) [todoc](doc-tags#todoc)
   * [entity-query](ui-field-entity-query)
+* [Number (overview)](ui-field-number)
+  * [number-default](ui-field-number-default)
 * Hyperlink / Files
   * hyperlink-default [todoc](doc-tags#todoc)
   * hyperlink-library [todoc](doc-tags#todoc)

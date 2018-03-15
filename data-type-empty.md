@@ -14,7 +14,7 @@ Since this is a very trivial data-type, there is currently no additional documen
 
 ## Read also
 
-* [Boolean fields](ui-field-empty) documentation about using it in the UI
+* [Empty fields](ui-field-empty) documentation about using it in the UI
 
 ## History
 1. Introduced in EAV 1.0 2sxc 1.0
