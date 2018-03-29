@@ -8,7 +8,7 @@ The basic **entity** field simply allows you to select items of a specific type,
 
 ## Sub-Types of Entity Fields
 
-1. entity-default - standard selector with type, add/remove, one/multi, delete, etc.
+1. [entity-default](ui-field-entity-default) - standard selector with type, add/remove, one/multi, delete, etc.
 1. [entity-query](ui-field-entity-query) for picking entities which were pre-processed in a query
 
 ## Shared Settings
