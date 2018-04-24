@@ -18,16 +18,16 @@ using System.Web.Http;
 
 public class DemoController : SxcApiController
 {
-[HttpGet]
-[DnnModuleAuthorize(AccessLevel = SecurityAccessLevel.Anonymous)]
-[ValidateAntiForgeryToken]
-public object Get()
-{
-      return new
-      { 
-            Data = Sxc.Serializer.Prepare(App.Data["MyData"].List)
-      };
-}
+      [HttpGet]
+      [DnnModuleAuthorize(AccessLevel = SecurityAccessLevel.Anonymous)]
+      [ValidateAntiForgeryToken]
+      public object Get()
+      {
+            return new
+            {
+                  Data = Sxc.Serializer.Prepare(App.Data["MyData"].List)
+            };
+      }
 }
 ```
 
