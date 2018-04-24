@@ -175,18 +175,20 @@ This is where you can find things like...
 
 * [Input Fields Overview](ui-fields)
 * [All (config for all types)](ui-field-all)
-* Boolean
-  * boolean-default [todoc](doc-tags#todoc)
-* DateTime
-  * datetime-default [todoc](doc-tags#todoc)
-* Empty
-  * empty-default (group/title) [todoc](doc-tags#todoc)
+* [Boolean (overview)](ui-field-boolean)
+  * [boolean-default](ui-field-boolean-default)
+* [DateTime (overview)](ui-field-datetime)
+  * [datetime-default](ui-field-datetime-default)
+* [Empty (overview)](ui-field-empty)
+  * [empty-default (group/title)](ui-field-empty-default)
 * [Entity (overview)](ui-field-entity)
-  * entity (default) [todoc](doc-tags#todoc)
+  * [entity (default)](ui-field-entity-default)
   * [entity-query](ui-field-entity-query)
-* Hyperlink / Files
-  * hyperlink-default [todoc](doc-tags#todoc)
-  * hyperlink-library [todoc](doc-tags#todoc)
+* [Number (overview)](ui-field-number)
+  * [number-default](ui-field-number-default)
+* [Hyperlink / Files](ui-field-hyperlink)
+  * [hyperlink-default](ui-field-hyperlink-default)
+  * [hyperlink-library](ui-field-hyperlink-library)
 * [String (overview)](ui-field-string)
   * [string-default](ui-field-string-default)
   * [string-dropdown](ui-field-string-dropdown)

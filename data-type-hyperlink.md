@@ -35,7 +35,7 @@ In 99% of all use cases, you want to generate html with a real link, which is wh
 
 ## Read also
 
-* [String fields](ui-field-hyperlink) documentation about using it in the UI
+* [Hyperlink fields](ui-field-hyperlink) documentation about using it in the UI
 
 ## History
 1. Introduced in EAV 1.0 2sxc 1.0
