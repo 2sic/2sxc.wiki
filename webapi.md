@@ -4,14 +4,16 @@ _note that this documentation is for 2sxc 8.10+. Previous versions aready suppor
 
 
 ## Purpose / Description
-The WebApi is a set of http APIs which let you access content-items, lists of items, queries or even custom c# APIs. For example, assume you have the [blog-app](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke) installed and your JS would request a JSON from this endpoint (logged in as host, so security is not an issue):
+The WebApi is a set of http APIs which let you access content-items, lists of items, queries or even custom c# APIs. You can find some jQuery examples on the [$2sxc-WebApi page](javascript-$2sxc).
+
+For example, assume you have the [blog-app](http://2sxc.org/en/apps/app/dnn-blog-app-for-dnn-dotnetnuke) installed and your JS would request a JSON from this endpoint (logged in as host, so security is not an issue):
 
 `[root-path]/app/auto/content/BlogPost`
 
 ...then your JS would receive a JSON with all BlogPost items. More examples:
 
 1. Reading this: `[root-path]/app/auto/content/BlogPost/1050`  
-...would give you exactly one BlogPost item (with the id 1050). 
+...would give you exactly one BlogPost item (with the id 1050).
 1. Doing an http POST to this `[root-path]/app/auto/content/BlogPost/1050`  
 ... with a POST body of `{ "Title": "changed title"}`  
 ...would let you update the item 1050.
@@ -27,7 +29,7 @@ There are also cases where you want to access the app REST or WebApi from outsid
 
 `.../app/Glossary/content/...`
 
-This applies to all endpoints like `content`, `query`, `api`. 
+This applies to all endpoints like `content`, `query`, `api`.
 
 ## Available Endpoints in 2sxc 8.10+
 
