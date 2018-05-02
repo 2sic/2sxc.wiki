@@ -47,6 +47,16 @@ return $http.get("app-api/Demo/Get").then(function (result) {
 
 The 2sxc4ng API ensures that the GET request is send to the correct url /DesktopModules/2sxc/API/app-api/Demo/Get. You can also read more about the jQuery [sxc Controller](JavaScript-Sxc-Controller) to use 2sxc-WebApis from jQuery pages. 
 
+## Special Object / Commands in SxcApiController
+
+The `SxcApiController` provides various command / helpers to get you productiv. Most are the same as in a normal Razor view, but some are additional. Here are the main ones:
+
+1. AsDynamic(...)
+1. AsEntity(...)
+1. [Dnn](razor-dnn)
+1. [App](razor-app) with `App.Data`, `App.Query` etc.
+1. [Data](razor-data)
+1. SaveInAdam(...) _new in 9.30_
 ## Notes
 * Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)
 * **Sxc.Serializer.Prepare(...)** converts the object returned by App.Data["MyData"].List to a dynamic and serializable object

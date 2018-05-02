@@ -47,10 +47,10 @@ This is new in 2sxc v9.5.1. It ensures that the url can be used for SPAs, as som
 
 ## Notes and Clarifications
 ### Object and Interfaces
-The Edit-Object is of type `ToSic.SexyContent.Interfaces.ILinkHelper`. 
+The Edit-Object is of type `ToSic.SexyContent.Interfaces.ILinkHelper`.
 
 ### Enforced Parameter Naming
-To promote long term API stability, we require all parameters to be named when used. This allows us to add further parameters later on, and the calls will still work. 
+To promote long term API stability, we require all parameters to be [named](convention-named-parameters) when used. This allows us to add further parameters later on, and the calls will still work.
 
 ```html
 <!-- this will work -->
