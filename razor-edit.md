@@ -58,6 +58,7 @@ You should find some code examples in this demo App
 ## History
 
 1. Introduced in 2sxc 8.4
+1. Enhanced with [Enable](razor-edit.enable) in 9.30
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
