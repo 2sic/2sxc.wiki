@@ -6,15 +6,15 @@
 
 Permissions are usually a list of zero or more permissions - like this:
 
-[todo: screenshot]
+<img src="assets/concepts/permissions-list.jpg" width="100%">
 
 When you edit a permission, it looks like this:
 
-[todo: screenshot]
+<img src="assets/concepts/permissions-edit.jpg" width="100%">
 
 To access the permissions, you'll usually find a person-button in the actions of an item:
 
-[todo: screenshot]
+<img src="assets/concepts/permissions-access.jpg" width="100%">
 
 
 ## Permission Overview
@@ -45,10 +45,10 @@ If a permission applies, it will grant the current user some rights - like creat
 
 1. `c` for create
 1. `d` for delete
-1. `TODO` for create drafts only
+1. `č` for create drafts only
 1. `f` for full (all) permissions
 
-A grant can contain multiple rights - like `crud` for create, read, update, delete.
+A grant can contain multiple rights - like `crud` for create, read, update, delete. Many grants like `f` will automatically grant other things (obviously).
 
 ### Default Permissions
 

@@ -16,7 +16,11 @@ If a feature is not enabled and code needs to use the feature, it will either sh
 
 ## Managing Features
 
-This is done through the Apps-Management. Read about it here TODO
+This is done through the Apps-Management. This is what it looks like:
+
+<img src="assets/concepts/features-manage.png" width="100%">
+
+Read about managing features in the [blog about features-management](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30)
 
 ## How the Feature-Configurations are Stored
 
@@ -30,6 +34,12 @@ For added security, there are two layers of additional protection:
 1. When the configuration is created, it is signed by the 2sxc.org server using a digital certificate and verified when the features are loaded.
 
 _Note: the security features are already built into 9.30 but not yet enforced. This is because it's a fairly new setup, and we want to be sure that we don't accidentally disable something if something doesn't work properly._
+
+
+## Read also
+
+* [Blog about new security mechanisms in 9.30](https://2sxc.org/en/blog/post/security-first-strategy-for-2sxc-9-30)
+
 
 ## History
 
