@@ -97,7 +97,7 @@ This is where you can find things like...
 
 </details>
 
-[//]: # "C# API"
+[//]: # "C# API Razor"
 <details>
     <summary>
         <strong>C# API in Razor</strong>
@@ -123,6 +123,29 @@ This is where you can find things like...
   * [InstancePurpose](razor-sexycontentwebpage.instancepurpose)
   * [CustomizeData](razor-sexycontentwebpage.customizedata)
   * [CustomizeSearch](razor-sexycontentwebpage.customizesearch)
+
+</details>
+
+[//]: # "C# API WebAPI"
+<details>
+    <summary>
+        <strong>C# API in WebAPI</strong>
+    </summary>
+
+* [Overview Custom WebAPI](dotnet-webapi)
+* Main Objects
+  * [App object](razor-app)
+  * Content, a [DynamicEntity](dotnet-dynamicentity)
+  * [Data](razor-data), a [DataSource](dotnet-datasource)
+  * [DNN](razor-dnn)
+  * [Edit](razor-edit) with [Toolbar](razor-edit.toolbar)
+  * Permissions [todoc](doc-tags#todoc)
+* Helper Commands
+  * AsAdam(...) [todoc](doc-tags#todoc)
+  * AsDynamic(...) [todoc](doc-tags#todoc)
+  * AsEntity(...) [todoc](doc-tags#todoc)
+  * CreateSource<T>(...) [DataSource](dotnet-datasource)
+  * [SaveInAdam(...)](dotnet-webapi-saveinadam)
 
 </details>
 

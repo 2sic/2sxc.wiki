@@ -41,7 +41,7 @@ The custom controller can be called with JavaScript and the 2sxc4ng API like thi
 
 ```JavaScript
 return $http.get("app-api/Demo/Get").then(function (result) {
-      return results.data.Data; 
+      return results.data.Data;
 });
 ```
 
@@ -56,7 +56,7 @@ The `SxcApiController` provides various command / helpers to get you productiv. 
 1. [Dnn](razor-dnn)
 1. [App](razor-app) with `App.Data`, `App.Query` etc.
 1. [Data](razor-data)
-1. SaveInAdam(...) _new in 9.30_
+1. [SaveInAdam(...)](dotnet-webapi-saveinadam) _new in 9.30_
 ## Notes
 * Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)
 * **Sxc.Serializer.Prepare(...)** converts the object returned by App.Data["MyData"].List to a dynamic and serializable object

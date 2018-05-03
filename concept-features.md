@@ -1,6 +1,6 @@
 # Concept: Features _new in 9.30_
 
-To increase the security of 2sxc, many features are only available if actively enabled. This reduced the security surface and hardens the installation.
+To increase the security of 2sxc, many features are [only available if actively enabled](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30). This [reduced the security surface and hardens the installation](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30).
 
 A feature is a functionality of 2sxc or EAV, which can be enabled/disabled at system level. Each feature is identified by a GUID, and all features are disabled by default. Some examples of features:
 
@@ -12,7 +12,7 @@ A feature is a functionality of 2sxc or EAV, which can be enabled/disabled at sy
 
 ## Behavior if Feature is Disabled
 
-If a feature is not enabled and code needs to use the feature, it will either show an error (with instructions how to fix) OR simply skip that functionality. This varies from feature to feature. If an error is thrown, the system will include a link to the missing feature as well as instructions to enable.
+If a feature is not enabled and code needs to use the feature, it will either show an error OR simply skip that functionality. This varies from feature to feature. If an error is thrown, the system will include a link to the missing feature as well as instructions to enable.
 
 ## Managing Features
 
