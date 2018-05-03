@@ -32,6 +32,8 @@ This is where you can find things like...
 * [In-Page toolbars](concept-inpage-toolbars)
 * [Quick Edit (quickE)](concept-quick-edit)
 * [Tokens](concept-tokens)
+* [Permissions](concept-permissions)
+* [Features Management](concept-features)
 * TinyMCE WYSIWYG [todoc](doc-tags#todoc)
 * ADAM Automatic Digital Assets Management [todoc](doc-tags#todoc)
 
