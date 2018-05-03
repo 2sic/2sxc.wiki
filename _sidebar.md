@@ -110,7 +110,7 @@ This is where you can find things like...
   * Content, a [DynamicEntity](dotnet-dynamicentity)
   * [Data](razor-data), a [DataSource](dotnet-datasource)
   * [DNN](razor-dnn)
-  * [Edit](razor-edit) with [Toolbar](razor-edit.toolbar)
+  * [Edit](razor-edit) with [Toolbar](razor-edit.toolbar) and [Enable](razor-edit.enable)
   * [Link](razor-link)
   * ListContent, a [DynamicEntity](dotnet-dynamicentity)
   * Permissions [todoc](doc-tags#todoc)

@@ -16,15 +16,31 @@ To ensure that client-side commands like _edit_ can work (this includes all tool
 
 ```
 
+## How the Edit-Context is Added
+
+By default, it is automatically added if the system detects that the current user has edit-permissions. In 2sxc 9.30 a feature was added to add the context in code, using the [Edit.Enable(...)](razor-edit.enable) command.
+
+## Inner-Context for Inner Content
+
+When [inner content](concept-inner-content) is used, each block of inner-content will change the context, because it will have different IDs etc. So inner-content blocks will add their own context-attributes. See also [Edit.ContextAttributes](razor-edit.contextattributes).
+
 ## How JS Picks up the Context
 
 In most cases the context is picked up automatically - like in such a code:
 
 ```html
-<a onclick="$2sxc(this).run('edit', ...)">new</a>
+<a onclick="$2sxc(this).run('edit', ...)">edit</a>
 ```
 
-This kind of code traverses the HTML to look for the closes context-node, and uses it to figure out everything automatically. 
+This kind of code traverses the HTML to look for the closes context-node, and uses it to figure out everything automatically.
+
+The second auto-pickup method uses the module/content-block ID, like this:
+
+```html
+<a onclick="$2sxc(4203).run('edit', ...)">edit</a>
+```
+
+This will also find the context, but instead of traversing the DOM upwards, it will check all DOM objects on the page and find the appropriate one for this ID.
 
 ## What's in the Context
 
