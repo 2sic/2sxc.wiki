@@ -238,6 +238,7 @@ This is where you can find things like...
 
 * [JavaScript API Overview](javascript-overview)
 * [$2sxc Controller](javascript-$2sxc)
+* [$2sxc.cms](javascript-$2sxc.cms)
 * [sxc instance](javascript-sxc-controller)
 * [sxc webapi](javascript-sxc-webapi)
 * [manage controller (edit-api)](javascript-manage-controller)
