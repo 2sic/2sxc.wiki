@@ -29,6 +29,7 @@ This is where you can find things like...
 * [Editing content](overview-edit)
 * [Auto-Optimization of JS/CSS Assets](Template-Assets)
 * [Hide advanced features](concept-hide-advnaced-features)
+* [Edit Context](concept-edit-context)
 * [In-Page toolbars](concept-inpage-toolbars)
 * [Quick Edit (quickE)](concept-quick-edit)
 * [Tokens](concept-tokens)

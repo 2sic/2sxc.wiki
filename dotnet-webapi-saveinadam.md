@@ -7,7 +7,11 @@ The `SaveInAdam` command helps your WebApi to upload files so they are in an ADA
 Here's a simple example, taken from [mobius forms](https://github.com/2sic/app-mobius-forms/blob/master/api/FormController.cs)
 
 ```c#
-SaveInAdam(stream: dataStream, fileName: fileNameInForm, contentType: "Advertisement", guid: guid, field: "Images");
+SaveInAdam(stream: dataStream,
+    fileName: fileNameInForm,
+    contentType: "Advertisement",
+    guid: guid,
+    field: "Images");
 ```
 
 Here's what the parameters are:
