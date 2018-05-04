@@ -95,6 +95,7 @@ This is where you can find things like...
 * [LINQ tipps](dotnet-query-linq)
 * [Using objects from non-2sxc code](dotnet-external-use)
 * [WebApi](dotnet-webapi)
+* [Features API](dotnet-features)
 
 </details>
 
