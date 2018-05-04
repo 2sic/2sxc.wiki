@@ -2,7 +2,7 @@
 
 ## Purpose / Description
 
-2sxc / EAV in 9.30+ has a features management. In certain cases it would be good if the razor-view could verify that the feature is enabled - for example to show a warning when it isn't enabled yet. This is what the Features API is for.
+2sxc / EAV in 9.30+ has a [features management](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30). In certain cases it would be good if the razor-view could verify that the feature is enabled - for example to show a warning when it isn't enabled yet. This is what the Features API is for.
 
 ## How To Use
 
@@ -25,7 +25,7 @@ This example is taken from [Mobius Forms](https://2sxc.org/en/apps/app/mobius-fo
 }
 ```
 
-The code above checks if a feature is enabled, and if not, will show a message to the viewer that this must be enabled first. 
+The code above checks if a feature is enabled, and if not, will show a message to the viewer that this must be enabled first.
 
 ## What you Need To Know
 
@@ -38,7 +38,7 @@ The code above checks if a feature is enabled, and if not, will show a message t
 
 ## Finding Feature GUIDs
 
-At the moment there is no catalog of feature GUIDs yet, and sometimes you may actually create your own. So for now you'll mainly need this for features of 2sxc / eav, and you can simply look them up in the code, or see them in the [features managegement](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30) of the installation you're developing on.
+At the moment there is no catalog of feature GUIDs yet, and sometimes you may actually create your own. So for now you'll mainly need this for features of 2sxc / eav, and you can simply look them up in the code, or see them in the [features management](https://2sxc.org/en/blog/post/new-features-management-in-2sxc-9-30) of the installation you're developing on.
 
 _Warning: there are constants in the EAV code which have these feature GUIDs, but do not use them, as they will be moved to other places in the code at a later time_
 
