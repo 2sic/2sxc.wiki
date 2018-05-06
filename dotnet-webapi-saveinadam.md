@@ -50,16 +50,13 @@ foreach(var file in files)
 * ...and not added as a link to the file, so you will usually use library fields
 * the field must be a field of type hyperlink, library or wysiwyg, other fields cannot receive files
 
-## Read also
-
-todo
-
-## Demo App and further links
+## Read also, Demo App and further links
 
 You should find some code examples in these apps
 
-* [Mobius Forms version ???](TODO)
-* bLOG TODO
+* [Mobius Forms v2 in App Catalog](https://2sxc.org/en/apps/app/mobius-forms-2-with-file-upload)
+* [Mobius Forms v2 on Github](https://github.com/2sic/app-mobius-forms)
+* [Blog Recipe for uploading into ADAM in your WebAPI](https://2sxc.org/en/blog/post/recipe-form-files-saveinadam-in-your-custom-webapi)
 
 ## History
 
