@@ -1,4 +1,4 @@
-<img src="assets/logos/2sxc9/2sxc9.13.png" style="width: 100%">
+<img src="assets/logos/2sxc9/2sxc9.30.png" style="width: 100%">
 
 [//]: # "Documentation Overview"
 <details>
