@@ -13,7 +13,8 @@ Note that it's of the type `InstancePurposes` which is an enum containing
 * PublishData
 
 ```c#
-if(InstancePurpose == InstancePurposes.IndexingForSearch){
+@using ToSic.SexyContent.Engines;
+@if(InstancePurpose == InstancePurposes.IndexingForSearch){
     // code which should only run when indexing
 }
 
@@ -24,7 +25,8 @@ if(InstancePurpose == InstancePurposes.IndexingForSearch){
 Sometimes you also have code which requires a user to be visiting a page - like a permission check. Since the indexer doesn't have an HTTP session or a user, this will fail. So you could do something like:
 
 ```c#
-if(InstancePurpose != InstancePurposes.IndexingForSearch){
+@using ToSic.SexyContent.Engines;
+@if(InstancePurpose != InstancePurposes.IndexingForSearch){
     // code which should only run when really viewing 
     // like something if(userIsLoggedIn) { ... }
 }
