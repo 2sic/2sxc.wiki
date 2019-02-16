@@ -48,12 +48,12 @@ Note that Query endpoints only support the http-verb GET.
 * `.../app/[app-folder]/api/[YourName]` when using this endpoint from external, as auto-detect can't work then.
 
 #### New in 9.35: Polymorphism / Multi-Edition Controllers
-In 2sxc 9.35 we're introducing an experimental feature to publish the **same** api controller in multiple editions, to enable open-heart-surgery. It's called [Polymorph](concepts-polymorph), and if you use it to place controllers in a `subfolder/api` you'll access it as follows:
+In 2sxc 9.35 we're introducing an experimental feature to publish the **same** api controller in multiple editions, to enable open-heart-surgery. It's called [Polymorph](concept-polymorph), and if you use it to place controllers in a `subfolder/api` you'll access it as follows:
 
 * `.../app/auto/[edition]/api/[YourName]` when accessing from a 2sxc-module directly with auto-detect
 * `.../app/[app-folder]/[edition]/api/[YourName]` when auto-detect can't work (external access).
 
-Read more about [Polymorph](concepts-polymorph) and [C# WebApi](dotnet-webapi).
+Read more about [Polymorph](concept-polymorph) and [C# WebApi](dotnet-webapi).
 
 #### WebAPI Security / Permissions
 Your C# code determines what security is applied, and what http verbs are supported.
