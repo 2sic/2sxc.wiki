@@ -1,4 +1,4 @@
-<img src="assets/logos/2sxc9/2sxc9.30.png" style="width: 100%">
+<img src="assets/logos/2sxc9/2sxc9.35.png" style="width: 100%">
 
 [//]: # "Documentation Overview"
 <details>
@@ -50,6 +50,7 @@ This is where you can find things like...
 
 * [Inner Content](concept-inner-content)
 * [Page Publishing](concept-dnn-evoq-page-publishing)
+* [Polymorph Editions](concept-polymorph)
 
 </details>
 

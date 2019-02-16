@@ -36,20 +36,27 @@ This applies to all endpoints like `content`, `query`, `api`.
 ### Query
 The Query endpoint can be accessed on
 
-* `.../app/auto/[your-query-name]` when you're accessing a query of the current App
-
-Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
+* `.../app/auto/query/[your-query-name]` when you're accessing a query of the current App (from a dnn-page with this module), as then 2sxc uses auto-detect
+* `.../app/[app-folder]/query/[your-query-name]` using this endpoint from external (other module, other page, other website) as then auto-detect can't work. 
 
 Note that Query endpoints only support the http-verb GET.
 
 ### C# WebAPI Endpoints
 [C# / .net WebApis](DotNet-WebApi) are custom WebAPIs of an app. You can find a good example on the [Mobius Forms App](https://2sxc.org/en/apps/app/mobius-forms). Calling these is as follows:
 
-* `.../app/auto/SomeController` when accessing a WebApi of the current app
+* `.../app/auto/api/[YourName]` when accessing a WebApi of the current app (from a dnn-page with this module), as then 2sxc uses auto-detect
+* `.../app/[app-folder]/api/[YourName]` when using this endpoint from external, as auto-detect can't work then.
 
-Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
+#### New in 9.35: Polymorphism / Multi-Edition Controllers
+In 2sxc 9.35 we're introducing an experimental feature to publish the **same** api controller in multiple editions, to enable open-heart-surgery. It's called [Polymorph](concepts-polymorph), and if you use it to place controllers in a `subfolder/api` you'll access it as follows:
 
-Your C# code determines what security is applied, and what http verbs are supported. 
+* `.../app/auto/[edition]/api/[YourName]` when accessing from a 2sxc-module directly with auto-detect
+* `.../app/[app-folder]/[edition]/api/[YourName]` when auto-detect can't work (external access).
+
+Read more about [Polymorph](concepts-polymorph) and [C# WebApi](dotnet-webapi).
+
+#### WebAPI Security / Permissions
+Your C# code determines what security is applied, and what http verbs are supported.
 
 ### Content Items Services
 The content-items services support all common REST verbs
@@ -60,13 +67,12 @@ The content-items services support all common REST verbs
 
 Note that when using this endpoint from external, you'll have to replace `auto` with the app name as it is used in the folder of the app (not the nice, translatable/visible app-name).
 
+#### Content Security / Permissions
+Security / Permissions are configured at the content-type level, in the App-Management UI.
 
 
 ## How it works
 todo
-
-## How it works
-
 
 ## Notes and Clarifications
 1. Basically every call to these paths will simply return what you expect, or perform what you want
@@ -76,8 +82,8 @@ todo
     3. querying a query requires read-permissions on that query
     4. querying a web-api requires the web-api to have its own permission check
 3. In DNN 9, the root-path for api changed!
-    1. DNN 7 & 8: `.../desktopmodules/2sxc/api/...`
-    2. DNN 9: `.../api/2sxc/...`
+    1. DNN 7 & 8: `[portal-root with language]/desktopmodules/2sxc/api/...`
+    2. DNN 9: `[portal-root with language]/api/2sxc/...`
     3. This is handled automatically if you are using $2sxc or 2sxc4ng - but you need to be aware of this if you're using your own JS or accessing from external
 
 
@@ -98,7 +104,7 @@ You should find some code examples in this demo App
 [//]: # "If possible, tell when it was added or modified strongly"
 
 1. Introduced in 2sxc ??.??
-2. 
+2. Enhanced with Polymorph Editions in 2sxc 9.35 (allowing subfolder/api)
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
