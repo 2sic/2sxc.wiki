@@ -79,7 +79,7 @@ The `SxcApiController` provides various command / helpers to get you productiv. 
 ## Read also
 
 * [WebApi](webapi)
-* [Concepts: Polymorphisms](concepts-polymorph)
+* [Concepts: Polymorphisms](concept-polymorph)
 
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"

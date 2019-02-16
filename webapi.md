@@ -90,7 +90,7 @@ todo
 ## Read also
 
 * [DotNet WebApi](dotnet-webapi)
-* [Concepts: Polymorphisms](concepts-polymorph)
+* [Concepts: Polymorphisms](concept-polymorph)
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
