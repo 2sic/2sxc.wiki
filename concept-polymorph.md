@@ -20,21 +20,28 @@ This means that:
 1. Views are polymorph if you do the view selection manually. This means, you can place your views in a subfolder like `[app-root]/live/list.cshtml` and then have an entry-point `[app-root]/list.cshtml` which will choose which edition to use - then using `@RenderPage` to pick that edition. This is still manual, because we're not sure yet what the perfect implementation is, so we would rather wait before standardizing a bad solution.
 1. Everything that is data (schemas, items, queries, settings and resources) is still one edition only. The data model is able to perform multi-edition content-management, but we're not ready yet to provide the UIs etc. for this, as it could lead to confusion, so we'll hold back on this for now.
 
-## How to use
+## How to use WebApi Polymorph (2sxc 9.35+)
 
-As of now, to use the WebApi Polymorp
+As of now, to use the WebApi Polymorp, this is what you would do:
 
-```c#
-    // Some Code
+1. instead of placing your `WtfController.cs` in the `[app-root]/api/` folder, you place it in a `[app-root]/live/api` folder.
+1. the live, default JS would then access it using  
+`[dnn-api-root]/app/auto/live/api/Wtf`
+1. You can then copy this controller to `[app-root]/dev/api` and make your changes there.
+1. In your JS, you would then (while testing/developing) access this edition using  
+`[dnn-api-root]/app/auto/dev/api/Wtf`  
+without causing problems on the live solution, as all other users are still accessing the `live` edition, while you're working on the `dev` edition.
+1. Once everything works, deploy (copy) the now modified `WtfController.cs` from the `dev/api` folder to `live/api` and all users benefit from the changes.
 
-```
-Short explanation for the code
+## How to use Views Polymorph (manually)
 
-```javascript
-    // maybe more code
+As mentioned above, this isn't automated yet, but the vision is clear, and it works ca. like this:
 
-```
-More explanations 
+1. place your real views - let's say `list.cshtml` not in the `[app-root]/list.cshtml` but in an edition folder - like `[app-root]/live/list.cshtml`.
+1. In the root, also create a `[app-root]/list.cshtml`, but this will basically just render the file from the editions folder, using `@RenderPage("live/list.cshtml")`
+1. Now, determine how you want to switch between editions - for example based on a cookie value or host-user. Add this logic to the `[app-root]/list.cshtml` to determine the edition you want to use, and based on this `if()...else()...` to render either the `live/list.cshtml` or `dev/list.cshtml`
+1. Now you can work on the `dev/list.cshtml` without affecting live users.
+1. Once it's ready, deploy (copy) the `dev/list.cshtml` to `live/list.cshtml`
 
 ## Next Development Steps
 
@@ -46,13 +53,13 @@ Next in line, we want to standardize a few things, like:
 For now, Data-Polymorphism is low priority, because we're not sure yet if we can "pull this off" in a way that won't confuse the users.
 
 ## Notes and Clarifications
-...
+_todo_
 
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* [WebApi](webapi)
+* [DotNet-WebApi](dotnet-webapi)
 
 ## Demo App and further links
 _todo_

@@ -76,6 +76,11 @@ The `SxcApiController` provides various command / helpers to get you productiv. 
 * Instead of **App.Data["MyData"]** you can fetch data from another data source provided by 2sxc (for exmple from the **App.Query["MyQueryData"]**)
 * **Sxc.Serializer.Prepare(...)** converts the object returned by App.Data["MyData"].List to a dynamic and serializable object
 
+## Read also
+
+* [WebApi](webapi)
+* [Concepts: Polymorphisms](concepts-polymorph)
+
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 

@@ -88,10 +88,9 @@ todo
 
 
 ## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [InstancePurpose][InstancePurpose] - which tells you why the current code is running so you could change the data added
-* [CustomizeData][CustomizeData]
+* [DotNet WebApi](dotnet-webapi)
+* [Concepts: Polymorphisms](concepts-polymorph)
 
 ## Demo App and further links
 [//]: # "Apps which provide sample code using this"
@@ -105,9 +104,3 @@ You should find some code examples in this demo App
 
 1. Introduced in 2sxc ??.??
 2. Enhanced with Polymorph Editions in 2sxc 9.35 (allowing subfolder/api)
-
-[//]: # "This is a comment - for those who have never seen this"
-[//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
-[InstancePurpose]:Razor-SexyContentWebPage.InstancePurpose
-[CustomizeSearch]:Razor-SexyContentWebPage.CustomizeSearch
