@@ -1,8 +1,8 @@
 
 # @Edit.Toolbar(...) Method in Razor / .net
-2sxc has a cool in-page toolbar system - here you'll find a [conceptual overview around the toolbar](Concept-InPage-Toolbars). These toolbars are usually hover-buttons like this: 
+2sxc has a cool in-page toolbar system - here you'll find a [conceptual overview around the toolbar](Concept-InPage-Toolbars). These toolbars are usually hover-buttons like this:
 
-![toobar example](./assets/inpage-toolbars/demo-with-2-hover-toolbars.jpg)
+![hover inline toolbar example](./assets/concepts/inpage-toolbar/example-hover-toolbar.png)
 
 Technically the entire Edit-UI is JavaScript based, so all the buttons, events etc. are client side scripts. Writing this JS would be complicated to say the least, so the `Edit.Toolbar(...)` provides the Razor-Template an intelligent, fast way to generate everything from Razor. 
 

@@ -1,13 +1,9 @@
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
 # Concept: quickE - Quick Edit 2.0
 
 ## Purpose / Description
 quickE (pronounced quicky) is the quick-edit feature inside 2sxc to quickly add / move modules and inner content blocks. It supports touch and usually is used with a mouseover.
+
+![Example showing quickE](./assets/concepts/inpage-toolbar/example-quicke.png)
 
 In the current version, it allows you to do the following in normal view-mode:
 
