@@ -177,8 +177,8 @@ More links: [Description of the feature on 2sxc docs](http://2sxc.org/en/Docs-Ma
 ## History
 [//]: # "If possible, tell when it was added or modified strongly"
 
-1. Introduced in 2sxc 8.4
-2. 
+1. .Toolbar() Introduced in 2sxc 8.04
+2. .TagToolbar() introduced in 2sxc 9.40
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"

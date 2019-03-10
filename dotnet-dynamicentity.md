@@ -38,15 +38,15 @@ The main things that the _dynamic entity_ does for you, are
 ### Properties on dynamic entities
 
 1. **EntityId** - the internal id-number of this content item
-2. **EntityGuid** - the internal guid of this content item
-3. **EntityTitle** - the title of this item - automatically returns the value of the field which is marked as title on this content-type. In rare cases this can be null.
-7. **EntityType** - the type name like _Person_
-6. **IsPublished** - true/false if this item is currently published
-8. **Modified** - the date when this content item was last modified
+1. **EntityGuid** - the internal guid of this content item
+1. **EntityTitle** - the title of this item - automatically returns the value of the field which is marked as title on this content-type. In rare cases this can be null.
+1. **EntityType** - the type name like _Person_
+1. **IsPublished** - true/false if this item is currently published
+1. **Modified** - the date when this content item was last modified
 1. **Presentation** - return the content-item with presentation-settings for this item.  
-_note:_ this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item. 
-4. **Toolbar** - the default toolbar for this content-item.  
-_note:_ for more control you should use `Edit.Toolbar(...)` instead, which is the recommended way to create toolbars since 2sxc 8.4
+_note:_ this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item.
+1. Toolbar (deprecated) - the old way of adding a toolbar.  
+_note:_ you should use `Edit.TagToolbar(...)` or  `Edit.Toolbar(...)` instead, which is the recommended way to create toolbars since 2sxc 8.
 1. **_AnyProperty_** any normal property of the content-item can be accessd directly. It's correctly .net typed (string, etc.)
 
 The following Methods exist on all dynamic entities
