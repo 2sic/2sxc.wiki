@@ -94,7 +94,7 @@ But let's be honest - it's ugly, long and prone to typos. Especially in a comple
 }
 ```
 
-### LINQs problem with dynamic data #2
+### LINQs problem with dynamic objects #2
 
 LINQ methods often have multiple signatures, meaning I can do either one of these:
 
@@ -149,7 +149,7 @@ The above example is a bit trivial to explain the problem, but here's a real lif
 }
 ```
 
-### LINQs problem with dynamic #3
+### LINQs problem with dynamic object #3
 
 The last bit has to do with how `dynamic` objects are built, since they are usually wrapper-objects to help write nicer template code. As wrappers, they are different objects every time. This shows the problem:
 
@@ -208,18 +208,16 @@ The following (extension) methods can be used on lists from 2sxc data streams (t
 Filter a list (IEnumerable) based on a criteria.
 
 Example: Basic filter of a list by string
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 items = items.Where(p => p.Name == "Chuck Norris");
 // items now contains only items which have "Chuck Norris" as name property
 ```
-Example: Filter by sub-property of the list (todo)
-```C#
-ToDo
-```
 
 ## Any
 Returns true if any of the elements matches a criteria.
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 var containsChuckNorris = items.Any(p => p.Name == "Chuck Norris");
@@ -227,7 +225,8 @@ var containsChuckNorris = items.Any(p => p.Name == "Chuck Norris");
 ```
 
 Here's another Any - to see if a relationship contains something. It's a bit more complex, because Razor needs to know what it's working with:
-```
+
+```c#
 // filter - keep only those that have this Category
 // note that the compare must run on the EntityId because of object wrapping/unwrapping
     postsToShow = postsToShow
@@ -238,6 +237,7 @@ Here's another Any - to see if a relationship contains something. It's a bit mor
 
 ## OrderBy / OrderByDescending
 Order a list (IEnumerable) by a specific field.
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 items = items.OrderBy(p => p.Name);
@@ -246,6 +246,7 @@ items = items.OrderBy(p => p.Name);
 
 ## First / Last
 Get first or last element of the list.
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 var first = items.First(); // contains the first element
@@ -254,6 +255,7 @@ var last = items.Last(); // contains the last element
 
 ## Select
 Transform list into a new list, selecting only specified field(s).
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 var names = items.Select(p => p.Name); // names is a list of all names
@@ -261,13 +263,15 @@ var names = items.Select(p => p.Name); // names is a list of all names
 
 ## Take / Skip
 Paging functions: Take only n elements, skip m elements
+
 ```C#
 var items = AsDynamic(Data["Default"]);
-items = items.Skip(10).Take(10); // Skips the first 10 elements and select only 10 
+items = items.Skip(10).Take(10); // Skips the first 10 elements and select only 10
 ```
 
 ## Count
 Count number of elements in a list.
+
 ```C#
 var items = AsDynamic(Data["Default"]);
 var count = items.Count(); // contains the number of elements in the list
@@ -275,6 +279,7 @@ var count = items.Count(); // contains the number of elements in the list
 
 ## IndexOf
 Find index of a specific element in the list.
+
 ```C#
 @{
     var items = AsDynamic(Data["Default"]);
