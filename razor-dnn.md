@@ -1,19 +1,10 @@
-[//]: # "Just fyi: this is a comment - it won't show up in the resulting output"
-
-[//]: # "Notes on naming your new files"
-[//]: # "Because we use a flat structure like wikipedia, which also makes linking between pages more reliable"
-[//]: # "To keep things clear though, please use fairly clear names like 'JavaScript-2sxc.Property.md'"
-
 # Link / @Dnn Object in Razor / .net
-[//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
 ## Purpose / Description
-[//]: # "short description / purpose, 2-3 lines"
 The `Dnn` is a helper object which contains properties to access information about the current tab, portal, user, module etc.
 
 
 ## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
 
 Here's a quick example of using the `Dnn` object in a Razor template: 
 
@@ -21,17 +12,18 @@ Here's a quick example of using the `Dnn` object in a Razor template:
 <!-- show the current users nice name -->
 @Dnn.User.DisplayName
 ```
+
 ## How it works
-[//]: # "Some explanations on the functionality"
-There's not much to explain here, we're just providing the standard DNN objects to the template. 
- 
+There's not much to explain here, we're just providing the standard DNN objects to the template.
+
+
 ## The Main Properties of the @Dnn Object
 These are the main properties:
 
 1. Module  
-1. Portal
-1. Tab
-1. User
+2. Portal
+3. Tab
+4. User
 
 ## The @Dnn.Module Properties
 The `@Dnn.Module` is of the type [ModuleInfo](mod-info). It has the following properties:
@@ -198,27 +190,12 @@ The `@Dnn.User` is of the type [UserInfo](user-info). It has the following prope
 
 
 
-
-## Read also
-[//]: # "Additional links - often within this documentation, but can also go elsewhere"
-...
-
-## Demo App and further links
-[//]: # "Apps which provide sample code using this"
-
-You should find some code examples in this demo App
-* ...
-
 ## History
-[//]: # "If possible, tell when it was added or modified strongly"
-
 1. Introduced in 2sxc 1.0
 2. 
 
 [//]: # "This is a comment - for those who have never seen this"
 [//]: # "The following lines are a list of links used in this page, referenced from above"
-
-
 
 [mod-info]: http://dotnetnukeru.com/dnndocs/api/html/T_DotNetNuke_Entities_Modules_ModuleInfo.htm
 [tab-info]: http://dotnetnukeru.com/dnndocs/api/html/T_DotNetNuke_Entities_Tabs_TabInfo.htm

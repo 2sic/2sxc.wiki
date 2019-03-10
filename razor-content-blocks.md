@@ -28,7 +28,7 @@ Here's a more manual example of doing the same thing, but done manually to demon
 ```
 If you care about doing it manually, read more about the [Edit object](Razor-Edit).
 
-## Very Rich Text
+## Very Rich Text / Inner-Content
 _this is new in 2sxc 8.9_
 
 Here's an example how to merge content-blocks with a html-text which has placeholders for each content-block, allowing a mix of text/apps. 
@@ -39,20 +39,13 @@ There is a new parameter merge, where you fill in your WYSIWYG-field that contai
 
 Here is a [blog tutorial on implementing Very Rich Text](http://2sxc.org/en/blog/post/tutorial-create-very-rich-text-inner-content-2-with-2sxc).
 
-## How it works
-
-
-## Using ...
-...
-
-## Using ...
 
 ## Notes and Clarifications
 ### Object and Interfaces
-The Edit-Object is of type `ToSic.SexyContent.Edit.InPageEditingSystem.IInPageEditingSystem`. 
+The Edit-Object is of type `ToSic.SexyContent.Edit.InPageEditingSystem.IInPageEditingSystem`.
 
 ## Read also
-* Read more on [Razor Edit.ContextAttributes](Razor-Edit.ContextAttributes) 
+* Read more on [Razor Edit.ContextAttributes](Razor-Edit.ContextAttributes)
 
 
 ## Demo App and further links

@@ -4,37 +4,47 @@
 
 ![hover inline toolbar example](./assets/concepts/inpage-toolbar/example-hover-toolbar.png)
 
-Technically the entire Edit-UI is JavaScript based, so all the buttons, events etc. are client side scripts. Writing this JS would be complicated to say the least, so the `Edit.Toolbar(...)` provides the Razor-Template an intelligent, fast way to generate everything from Razor. 
+Technically the entire Edit-UI is JavaScript based, so all the buttons, events etc. are client side scripts. Writing this JS would be complicated to say the least, so the `@Edit.TagToolbar(...)` and `@Edit.Toolbar(...)` are your tools of choice for adding toolbars from Razor.
 
 ## How to use
-[//]: # "usually start with some demo code, as it's probably the quickest way to learn"
 
-Here's a quick example of using the `Edit` object in a Razor template: 
+Here's a quick example of using the `Edit` object in a Razor template:
 
 ```razor
-<h1>
-    @Content.Title 
-    @Edit.Toolbar(Content)
+<h1 @Edit.TagToolbar(Content)>
+  @Content.Title
 </h1>
-<div>...</div>
 ```
-This example shows the title and will add the standard editing-buttons for the `Content` item.
 
-Here's a different example, how to create an _add new item_ button to create a new BlogPost-item.
+This example will output the item title in an `h1` tag and add a hidden, appear-on-mouse-over toolbar with editing-buttons for the item named `Content`.
+
+Let's assume you're building the details-page of a news-app and you only want the edit/remove buttons, to improve the UI for your use case. Additionally, you want the mouse-hover to react on the whole article, not just oven the title. Here's how:
+
+```razor
+@* this will show an "edit and remove" button for the current item *@
+<div @Edit.TagToolbar(Content, actions: "edit,remove")>
+  <h1>
+    @Content.Title
+  </h1>
+  @Html.Raw(Content.Body)
+</div>
+```
+
+Here's a different example, how to create a toolbar with only one button, namely an _add new item_ button to create a new BlogPost-item.
 
 ```razor
 @* this will show an "add" button if the current user is an editor *@
-@Edit.Toolbar(actions: "new", contentType: "BlogPost")
-
-@* this will show an "edit and remove" button for the current item *@
-@Edit.Toolbar(Content, actions: "edit,remove")
-
+<h1 @Edit.TagToolbar(actions: "new", contentType: "BlogPost")>
+  @Content.Title
+</h1>
 ```
-As you can see, the `actions: "new"` tells the toolbar to only show this one button, while the `contentType: "BlogPost"` says what content-type this new item should be. 
+
+As you can see, the `actions: "new"` tells the toolbar to only show this one button, while the `contentType: "BlogPost"` says what content-type this new item should be. As this toolbar won't have buttons that modify an existing item, it doesn't need that parameter.
+
+
 
 ## How it works
-[//]: # "Some explanations on the functionality"
-This command is part of the [Edit](Razor-Edit) object and used in Razor templates. It provides a simple API to generate in-page buttons if the current user is an editor. 
+This command is part of the [Edit](Razor-Edit) object and used in Razor templates. It provides a simple API to generate in-page buttons if the current user is an editor.
 
 It also checks if edit should be enabled (based on security specs) and will then generate some HTML/JavaScript at that location. 
 
@@ -45,7 +55,7 @@ Here are a few snippets that you'll typically need, saving you from reading all 
 2. `Edit.Toolbar(employee, actions: "edit")` creates a toolbar for the item `employee` but only with the `edit`-button.
 3. `Edit.Toolbar(employee, actions: "edit,add,remove")` creates a toolbar with three buttons `edit`, `add`, `remove`
 4. `Edit.Toolbar(actions: "new", contentType: "BlogPost")` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form.
-4. `@Edit.Toolbar(actions: "new", contentType: "BlogPost",  prefill: new { Title = "Hello", Color = "red" } )` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form, and prefills the `Title` and `Color` field.
+5. `@Edit.Toolbar(actions: "new", contentType: "BlogPost",  prefill: new { Title = "Hello", Color = "red" } )` creates a toolbar with one button, namely `new` which will open a new `BlogPost` form, and prefills the `Title` and `Color` field.
 
 TODO TODO MORE SIMPLE EXAMPLES
 
