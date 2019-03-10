@@ -1,9 +1,13 @@
 # 2sxc - The CMS / CMF of DNN (DotNetNuke)
-2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than Wordpress.
+2sxc is a CMS-Plugin for [DNN/DotNetNuke](http://www.dnnsoftware.com/). It makes content editing easier than Wordpress. It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like Drupal. And a very cool EAV data-management system. And an online REST JSON database. And a lot more.
 
-It's also a [CMF](https://en.wikipedia.org/wiki/List_of_content_management_frameworks) like Drupal. And a very cool EAV data-management system. And an online REST JSON database. And a lot more.
+2sxc is basically used to provide web-site-builder functionality to DNN, both in a simple **Content** mode (where users just add images, designed text/image blocks, links etc.) or in **App** mode, where user add standalone functional apps like blogs, galleries and more. Most apps are on github and can be downloaded from the [app-catalog](https://2sxc.org/en/apps).
 
-## 2sxc Documentation Overview
+## The 2sxc Wiki - Technical Documentation
+
+This wiki is for front-end and back-end developers (so HTML/JS and Razor/WebAPI). It contains a lot of background concepts and API specs. Navigate this using the menu to the right.
+
+## Overview and Links to Other Documentations
 2sxc is very flexible and can be used for almost any kind of content-management needs or app development needs. Because of this, different documentations help you work with different things. Here's the overview:
 
 1. [2sxc.org](https://2sxc.org)
@@ -44,17 +48,18 @@ These topics are not or insufficiently documented...
 
 1. URL and REST API for retrieving / changing data (todo)
 1. ADAM - the Automatic Digital Asset Manager (todo) and AsAdam(...)
+1. Metadata system
 1. Enhancing 2sxc with custom extensions
     1. Custom input field-types
-    1. Custom data-types
-    1. Custom templating engines
-    1. Custom JS connectors to other libraries
-    1. ...
+    2. Custom data-types
+    3. Custom templating engines
+    4. Custom JS connectors to other libraries
+    5. ...
 1. Future topics, lower priority
     1. Angular2-5 and 2sxc (todo)
-    1. React and 2sxc (todo)
-    1. Knockout and 2sxc (todo)
-    1. jQuery with 2sxc (todo)
+    2. React and 2sxc (todo)
+    3. Knockout and 2sxc (todo)
+    4. jQuery with 2sxc (todo)
 1. etc.
 
 </details>
