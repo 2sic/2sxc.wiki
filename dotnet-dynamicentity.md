@@ -1,4 +1,5 @@
-## What is a Dynamic Entity
+# What is a Dynamic Entity
+
 Whenever you create a content-type - like _Person_ - and want to work with the data in your C# Razor templates, you'll be working with a _Dynamic Entity_. The main code for this is the [DynamicEntity.cs][link-main-code] and also the [Entity.cs][link-entity-code].
 
 ## Code example using a Dynamic Entity
@@ -23,7 +24,7 @@ Here's a code example in a C# Razor template:
 So basically all properties of this book can be shown using `[Object].[PropertyName]` - for example `Content.ReleaseDate`.
 
 ## What Dynamic Entity really does - and how...
-Technically the dynamic entity object is like a read-helper for the more complex [EAV Entity-object][link-entity-code]. So actually the _dynamic entity_ object will keep a reference to the underlying read-only `iEntity` item on a property `Entity`, and whenever your code accesses a property, the dynamic entity will either generate it (like with the `Toolbar` or query it from the underlying `iEntity` object. 
+Technically the dynamic entity object is like a read-helper for the more complex [EAV Entity-object][link-entity-code]. So actually the _dynamic entity_ object will keep a reference to the underlying read-only `IEntity` item on a property `Entity`, and whenever your code accesses a property, the dynamic entity will either generate it (like with the `Toolbar` or query it from the underlying `IEntity` object.
 
 The main things that the _dynamic entity_ does for you, are
 
@@ -53,7 +54,9 @@ The following Methods exist on all dynamic entities
 
 1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft. returns `null` if no draft item exists
 2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published. returns `null` if no published item exists
-3. **Render()** - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
+3. **GetParents()** - get a list of all items which point to this one, so it's the opposite relationship of going to the _.Authors_ or similar properties.
+4. **GetParents(type = null, field = null)** - the get parents has two optional parameters, the type-name and field-name. The type-name is the type of parent you're looking for. Say that both Books point to Pepople on a field _Authors_ and so do other _People_ on a field _Spouse_. By limiting Parents to type _Book_ it will only get these. Same for the field-name. If Books point to _People_ through _Authors_ and _Illustrators_, but we only want _Authors_, we add the fieldname "Authors" to GetParents.
+5. **Render()** - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
 
 ## Working with unpublished/draft items
 todo: write something about how-to-check if published/unpublished, navigating it, etc. - or link to such a page
