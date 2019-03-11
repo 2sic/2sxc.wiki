@@ -191,6 +191,27 @@ Solving the comparison / equality problem requires the underlying wrapper object
     );
 ```
 
+### LINQs problem with boolean null-objects
+
+In many cases, dynamic objects could have a property like `Show` which could be a boolean, but it could also be `null`. So this could cause an error:
+
+```razor
+var show = links.Where(x => x.Show);
+```
+
+To fix this, the easiest way is to really compare it with `true` or `false` as you want, each way will result in treating the `null` as the opposite (so you decide if null should be yes or no):
+
+```razor
+// this example skips false null null
+var show = links.Where(x => x.Show == true);
+
+// this example skips true and null
+var dontHide = links.Where(x => x.Show == false);
+
+// this example skips true and false
+var unknown = links.Where(x => x.Show == null);
+```
+
 
 
 ## Querying Data and Data Sources with code and LINQ
