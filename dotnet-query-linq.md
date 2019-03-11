@@ -202,14 +202,14 @@ var show = links.Where(x => x.Show);
 To fix this, the easiest way is to really compare it with `true` or `false` as you want, each way will result in treating the `null` as the opposite (so you decide if null should be yes or no):
 
 ```razor
-// this example skips false null null
-var show = links.Where(x => x.Show == true);
-
-// this example skips true and null
-var dontHide = links.Where(x => x.Show == false);
-
-// this example skips true and false
-var unknown = links.Where(x => x.Show == null);
+@using System.Linq;
+@using Dynlist = System.Collections.Generic.IEnumerable<dynamic>;
+Dynlist list;
+list = links.Where(x => x.Show == true);  // take true, skip false & null
+list = links.Where(x => x.Show != true);  // take false & null, skip true
+list = links.Where(x => x.Show == false); // take false, skip true & null
+list = links.Where(x => x.Show != false); // take true & null, skip false
+list = links.Where(x => x.Show == null);  // take null, skip true & false
 ```
 
 
