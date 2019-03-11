@@ -166,7 +166,7 @@ The last bit has to do with how `dynamic` objects are built, since they are usua
   var bookDyn2 = AsDynamic(bookData2);
 
   var dataIsSame = bookData1 == bookData2; // true
-  var dynIsSame = bookDyn1 == bookDyn2; // false
+  var dynIsSame = bookDyn1 == bookDyn2; // false before 2sxc 9.42
 }
 ```
 
