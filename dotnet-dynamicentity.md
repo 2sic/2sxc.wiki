@@ -54,8 +54,8 @@ The following Methods exist on all dynamic entities
 
 1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft. returns `null` if no draft item exists
 2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published. returns `null` if no published item exists
-3. **GetParents()** - get a list of all items which point to this one, so it's the opposite relationship of going to the _.Authors_ or similar properties.
-4. **GetParents(type = null, field = null)** - the get parents has two optional parameters, the type-name and field-name. The type-name is the type of parent you're looking for. Say that both Books point to Pepople on a field _Authors_ and so do other _People_ on a field _Spouse_. By limiting Parents to type _Book_ it will only get these. Same for the field-name. If Books point to _People_ through _Authors_ and _Illustrators_, but we only want _Authors_, we add the fieldname "Authors" to GetParents.
+3. **Parents()** - get a list of all items which point to this one, so it's the opposite relationship of going to the _.Authors_ or similar properties.
+4. **Parents(type = null, field = null)** - the get parents has two optional parameters, the type-name and field-name. The type-name is the type of parent you're looking for. Say that both Books point to Pepople on a field _Authors_ and so do other _People_ on a field _Spouse_. By limiting Parents to type _Book_ it will only get these. Same for the field-name. If Books point to _People_ through _Authors_ and _Illustrators_, but we only want _Authors_, we add the fieldname "Authors" to GetParents.
 5. **Render()** - will render HTML for the current item, if there is a configuration for this. Almost always returns a simple HTML-comment, unless used as inner-content (something added in 2sxc 8.2 or 8.3)
 
 ## Working with unpublished/draft items
