@@ -2,7 +2,7 @@
 
 In many cases you will want to sort, filter or group some data, or quickly check if any data was found. When using Razor or working in WebApi, this is best done with LINQ. This guide will assist you to get everything working.
 
-For a more API-oriented documentation, see [DotNet Query LINQ](dotnet-query-linq). We also recommend to play around with the [Razor Tutorial App]((https://2sxc.org/en/apps/app/razor-tutorial)
+For a more API-oriented documentation, see [DotNet Query LINQ](dotnet-query-linq). We also recommend to play around with the [Razor Tutorial App](https://2sxc.org/en/apps/app/razor-tutorial)
 
 ## LINQ Basics
 
