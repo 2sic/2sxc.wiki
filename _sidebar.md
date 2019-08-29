@@ -27,6 +27,7 @@ This is where you can find things like...
     </summary>
 
 * [Views](concept-views)
+* [Data Entities](concept-entities)
 * [Relationships](concept-relationships)
 * [Editing content](overview-edit)
 * [Auto-Optimization of JS/CSS Assets](Template-Assets)
