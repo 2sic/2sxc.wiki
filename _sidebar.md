@@ -26,6 +26,7 @@ This is where you can find things like...
         <strong>Basic Concepts / Features</strong>
     </summary>
 
+* [Views](concept-views)
 * [Editing content](overview-edit)
 * [Auto-Optimization of JS/CSS Assets](Template-Assets)
 * [Hide advanced features](concept-hide-advnaced-features)
