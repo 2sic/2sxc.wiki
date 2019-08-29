@@ -1,7 +1,5 @@
 # Concept: Views
 
-<img src="./assets/concepts/polymorph-logo-wide.svg" width="100%">
-
 ## Purpose / Description
 Views are what the user will see - and contains things like Html, CSS, Javascript and data from the content. 
 
@@ -21,7 +19,13 @@ The template-file is just part of the view. To be used as a view, it must be con
 
 ## Understanding the Configuration
 
-A view has a lot of configuration options, but they are all explained in the edit view dialog, so we're not repeating this here. 
+A view has a lot of configuration options, but they are all explained in the edit view dialog, so we're not documenting this here. 
+
+## Advanced Topics
+
+* [Switching between views based on the url](https://2sxc.org/en/docs/Feature/feature/4680)
+* [Differences between features when using Content or App](https://2sxc.org/en/blog/post/2sxc-app-vs-2sxc-content-which-one-should-i-use)
+* [Protecting Views for certain users using permissions](https://2sxc.org/en/Docs/Feature/feature/4737)
 
 ## How to Use
 
@@ -34,8 +38,6 @@ todo: recipes to create, change etc.
 ## Read also
 [//]: # "Additional links - often within this documentation, but can also go elsewhere"
 
-* [Switching between views based on the url](https://2sxc.org/en/docs/Feature/feature/4680)
-* [Differences between features when using Content or App](https://2sxc.org/en/blog/post/2sxc-app-vs-2sxc-content-which-one-should-i-use)
 * [Hide advanced features from normal editors](https://2sxc.org/en/docs/Feature/feature/3592)
 * [Razor Tutorial](https://2sxc.org/dnn-tutorials/en/razor)
 
