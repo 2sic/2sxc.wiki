@@ -1,9 +1,11 @@
 # Concept: Views
 
 ## Purpose / Description
+
 Views are what the user will see - and contains things like Html, CSS, Javascript and data from the content. 
 
 ## How it Works
+
 Views use template files inside app root folder or sub folder. As of now, there are two types:
 
 * **Razor / MVC** - These always begin with an `_` and end with `.cshtml`. Placeholders and code usually is marked with `@` like `@Content.Name`
@@ -44,7 +46,3 @@ todo: recipes to create, change etc.
 ## History
 
 1. Introduced in 2sxc 1.0
-
-[//]: # "This is a comment - for those who have never seen this"
-[//]: # "The following lines are a list of links used in this page, referenced from above"
-[CustomizeData]:Razor-SexyContentWebPage.CustomizeData
