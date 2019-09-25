@@ -130,7 +130,10 @@ This is where you can find things like...
   * [InstancePurpose](razor-sexycontentwebpage.instancepurpose)
   * [CustomizeData](razor-sexycontentwebpage.customizedata)
   * [CustomizeSearch](razor-sexycontentwebpage.customizesearch)
-
+* RazorBlade API
+  * [RazorBlade Tutorials](https://2sxc.org/dnn-tutorials/en/razor/blade/home)
+  * [RazorBlade fluent API](https://2sxc.org/dnn-tutorials/en/razor/blade800/page)
+  * [RazorBlade on github](https://github.com/DNN-Connect/razor-blade/)
 </details>
 
 [//]: # "C# API WebAPI"
