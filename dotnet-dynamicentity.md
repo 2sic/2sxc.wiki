@@ -38,20 +38,23 @@ The main things that the _dynamic entity_ does for you, are
 
 ### Properties on dynamic entities
 
-1. **EntityId** - the internal id-number of this content item
-1. **EntityGuid** - the internal guid of this content item
-1. **EntityTitle** - the title of this item - automatically returns the value of the field which is marked as title on this content-type. In rare cases this can be null.
-1. **EntityType** - the type name like _Person_
-1. **IsPublished** - true/false if this item is currently published
-1. **Modified** - the date when this content item was last modified
-1. **Presentation** - return the content-item with presentation-settings for this item.  
+1. **EntityId** _int_ - the internal id-number of this content item
+1. **EntityGuid** _guid_ - the internal guid of this content item
+1. **EntityTitle** _string_ - the title of this item - automatically returns the value of the field which is marked as title on this content-type. In rare cases this can be null.
+1. **EntityType** _string_ - the type name like _Person_
+1. **IsDemoItem** _bool_ - true if the item is the demo item from the view configuration and not real data _new in 10.06_
+1. **IsPublished** _bool_ - true/false if this item is currently published
+1. **Modified** _datetime_ - the date when this content item was last modified
+1. **Parents** _List<IDynamicEntity>_ - list of other entities pointing to this one _new in  10.06_
+1. **Presentation** _DynamicEntity | null_ - return the content-item with presentation-settings for this item.  
 _note:_ this property only exists, if the dynamic entity is a content-entity inside a template, which also has presentation items for each content-item.
 1. Toolbar (deprecated) - the old way of adding a toolbar.  
 _note:_ you should use `Edit.TagToolbar(...)` or  `Edit.Toolbar(...)` instead, which is the recommended way to create toolbars since 2sxc 8.
-1. **_AnyProperty_** any normal property of the content-item can be accessd directly. It's correctly .net typed (string, etc.)
+1. **_AnyProperty_** _dynamic, but actually bool | string | decimal | datetime | List<DynamicEntity>_ any normal property of the content-item can be accessd directly. It's correctly .net typed (string, etc.)
 
 The following Methods exist on all dynamic entities
 
+1. **Get(name)** _dynamic_ - retrieve a field by name. You usually don't need this, as `content.Birthday` will deliver the same as `content.Get("Birthday")`, but in cases where the field name is needed as a string (like with conditional logic) then `Get` is your helper for this
 1. **GetDraft()** - would get the draft item, if this is a content-item which is published, and has a draft. returns `null` if no draft item exists
 2. **GetPublished()** - would get the published item, if this is a content-item which is draft, and has a published. returns `null` if no published item exists
 3. **Parents()** - get a list of all items which point to this one, so it's the opposite relationship of going to the _.Authors_ or similar properties.
@@ -66,7 +69,7 @@ The following properties/methods exist, but shouldn't be used. They are document
 
 * TryGetMember(...) - implementation of the .net Expando Object
 * ~~Configuration~~ - old & deprecated functionality
-* Entity - internal reference to the underlying real entity-object
+* Entity - internal reference to the underlying real entity-object - please use `AsEntity(aDynamicEntity)` instead
 * DynamicEntity(...) - constructor for the object
 * GetEntityValue(...) - internal helper method
 
@@ -76,6 +79,21 @@ The following properties _don't exist_ yet - but would make sense (but needs ext
 2. Author - the person who created this item
 3. Owner - the current owner of the item, usually the author
 4. Permissions - permissions of the current item (if any are defined)
+
+## History
+[//]: # "If possible, tell when it was added or modified strongly"
+
+1. Introduced in 2sxc 01.00
+1. Changed to use interface IDynamicEntity in 6.x
+1. Draft/Published introduced in 2sxc 7.x
+1. Presentation introduced in 2sxc 7.x
+1. Modified introduced in 2sxc 8.x
+1. Implemented equality comparer in 2sxc 9.42
+1. Parents added in 2sxc 9.42
+1. Get added in 2sxc 9.42 and added to interface IDynamicEntity in 10.07
+1. Parents introduced in 2sxc 9.42, and added to interface IDynamicEntity in 10.07
+1. IsDemoItem property added in 2sxc 10.06
+
 
 [link-main-code]:https://github.com/2sic/2sxc/blob/master/SexyContent/DynamicEntity.cs
 [link-entity-code]:https://github.com/2sic/eav-server/blob/master/ToSic.Eav.Core/Entity.cs
