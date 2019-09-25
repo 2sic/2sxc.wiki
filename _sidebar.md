@@ -1,4 +1,4 @@
-<img src="assets/logos/2sxc9/2sxc9.42.png" style="width: 100%">
+<img src="assets/logos/2sxc10/2sxcV10.06.png" style="width: 100%">
 
 [//]: # "Documentation Overview"
 <details>
@@ -256,6 +256,15 @@ This is where you can find things like...
 
 </details>
 
+[//]: # "Angular API"
+<details>
+    <summary>
+        <strong>Angular API</strong>
+    </summary>
+
+* [Angular 6+ Toolbar API](dnn-sxc-angular)
+
+</details>
 
 
 [//]: # "REST / Web API"
