@@ -1,5 +1,11 @@
 # What is a Dynamic Entity
 
+> ***
+> This documentation has been moved to [api.2sxc.org](https://api.2sxc.org/articles/dynamic-entity.html)
+> ***
+
+## Old Docs (Will be Removed Soon)
+
 Whenever you create a content-type - like _Person_ - and want to work with the data in your C# Razor templates, you'll be working with a _Dynamic Entity_. The main code for this is the [DynamicEntity.cs][link-main-code] and also the [Entity.cs][link-entity-code].
 
 ## Code example using a Dynamic Entity
