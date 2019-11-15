@@ -1,7 +1,7 @@
 # What is a Dynamic Entity
 
 > ***
-> This documentation has been moved to [api.2sxc.org](https://api.2sxc.org/articles/dynamic-entity.html)
+> This documentation has been moved to [docs.2sxc.org](https://docs.2sxc.org/articles/dynamic-entity.html)
 > ***
 
 ## Old Docs (Will be Removed Soon)
