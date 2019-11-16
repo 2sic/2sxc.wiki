@@ -1,5 +1,11 @@
 # Data Source: CacheAllStreams
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **CacheAllStreams** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will cache all streams passing through it, based on the parameters which led to the current In-state.  
 

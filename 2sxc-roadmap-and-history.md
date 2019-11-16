@@ -1,5 +1,11 @@
 # 2sxc Roadmap
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 The 2sxc roadmap contains the things we think are fairly important to tackle next. Since we're all working for free, there is no commitment to do this in the order you see below. And sometimes a customer will need a feature quickly - and pay for it - then it will appear sooner. _You too can sponsor a feature!_
 
 ## Next Releases
@@ -43,9 +49,6 @@ The 2sxc roadmap contains the things we think are fairly important to tackle nex
 
 # 2sxc History
 
-
-## Version 1-7
-Didn't find time to document this :)
 
 ## Version 8
 ### Version 8.00 - 8.8

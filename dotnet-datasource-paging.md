@@ -1,5 +1,11 @@
 # Data Source: Paging
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **Paging** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will limit the items returned to a _page_ containing just a few items, and will also provide a _paging-information_ so that the UI knows what page it's on and how many pages remain.  
 

@@ -1,4 +1,11 @@
 # Data Source: ContentType EntityType Filter
+
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 _Note: this data source used to be called EntityTypeFilter, we renamed it in 2sxc 9.8 for consistency_
 
 ## Purpose / Description

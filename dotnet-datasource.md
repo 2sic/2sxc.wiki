@@ -2,6 +2,11 @@
 # IDataSource / DataSource in .net code
 [//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
 ## Purpose / Description
 [//]: # "short description / purpose, 2-3 lines"
 DataSources are objects which deliver one or many [DataStreams](DotNet-DataStream), which contain a bunch of content-items. 

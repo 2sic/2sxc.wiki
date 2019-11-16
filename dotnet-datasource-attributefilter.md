@@ -1,5 +1,10 @@
 # Data Source: AttributeFilter
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
 ## Purpose / Description
 The **AttributeFilter** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It removes values from items so that the result is smaller, and doesn't publish confidential data. It's primarily used when providing data as JSON, so that not all values are published. 
 

@@ -1,5 +1,11 @@
 # Data Source: DnnSqlDataSource
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **DnnSqlDataSource** [DataSource][ds] is part of the [Standard DNN Data Sources][eavds]. It lets you use data from the DNN SQL databases as if they were entities. 
 

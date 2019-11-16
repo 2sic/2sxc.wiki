@@ -1,5 +1,11 @@
 # Data Source: StreamMerge
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **StreamMerge** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will create a new stream containing everything which came into this data source.  
 

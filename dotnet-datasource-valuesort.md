@@ -1,5 +1,11 @@
 # Data Source: ValueSort
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **ValueSort** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will reorder items passing through A-Z or Z-A based on a value of each item. 
 

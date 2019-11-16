@@ -1,5 +1,11 @@
 # Data Source: PublishingFilter
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **PublishingFilter** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will hide unpublished items for non-editors and provide these drafts if an editor is viewing the results.  
 

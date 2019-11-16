@@ -1,5 +1,11 @@
 # Data Source: OwnerFilter
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **OwnerFilter** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will only let items pass through, which a specific user (often the current one) has created initially. 
 

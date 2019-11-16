@@ -1,5 +1,11 @@
 # Data Source: RelationshipFilter
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **RelationshipFilter** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will return only the items which have a relationship to another item - like books having an author, or blog-posts with the tag _grunt_. 
 

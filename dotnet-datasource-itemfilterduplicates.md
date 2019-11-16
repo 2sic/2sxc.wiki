@@ -1,5 +1,11 @@
 # Data Source: ItemFilterDuplicates
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **ItemFilterDuplicates** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It will provide two streams, one with all the items (but without the duplicates) and one with all the duplicates, in case you need these. 
 
