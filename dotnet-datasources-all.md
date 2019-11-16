@@ -1,5 +1,11 @@
 # All DataSource Objects in 2sxc / EAV (dotnet)
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 2sxc provides a large set of [DataSource](DotNet-DataSource) objects which either get data from somewhere (SQL, CSV, ...) or modify data on the `In` and passing it to `Out`. This page will give you an overview and link you to further sources if you need to know more. 
 

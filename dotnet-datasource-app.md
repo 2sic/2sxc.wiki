@@ -1,5 +1,11 @@
 # Data Source: App
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 The **App** [DataSource][ds] is part of the [Standard EAV Data Sources][eavds]. It provides all items of the current App or of another App if needed. 
 

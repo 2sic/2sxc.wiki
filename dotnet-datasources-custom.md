@@ -1,5 +1,11 @@
 # EAV DataSources: Creating Custom DataSources (2sxc 9.13)
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 If you want to create your own DataSource and use it in the VisualQuery designer, this is for you
 

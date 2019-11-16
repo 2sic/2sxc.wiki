@@ -2,6 +2,12 @@
 # IDataStream / DataStream in .net code
 [//]: # "The title should say if it's an event/method/property, the name, + the Technology like Razor, JavaScript, jQuery"
 
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
+
 ## Purpose / Description
 [//]: # "short description / purpose, 2-3 lines"
 DataStreams are objects which behave like a table, delivering a bunch of content-items. Common examples in [Razor-templates](Razor-Templates) are:

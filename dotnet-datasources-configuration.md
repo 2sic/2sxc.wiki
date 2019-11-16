@@ -1,5 +1,10 @@
-
 # DataSource Concept: Configuration Injection using Tokens
+
+> ***
+> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> Once it's complete, these pages will be removed
+> ***
+
 
 [DataSource](dotnet-datasource) objects have an sophisticated system to retrieve settings and configuration using tokens and more. 
 
