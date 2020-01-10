@@ -4,7 +4,7 @@
 
 > ***
 > We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
-> Once it's complete, these pages will be removed
+> This is an old version, which we'll remove some time soon
 > ***
 
 ## Purpose / Description
