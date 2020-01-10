@@ -1,7 +1,7 @@
 # Data Source: Module-Instance DataSource
 
 > ***
-> We are migrating these documents to [docs.2sxc.org](https://docs.2sxc.org)
+> The wiki has moved to [docs.2sxc.org](https://docs.2sxc.org)  
 > This is an old version, which we'll remove some time soon
 > ***
 
