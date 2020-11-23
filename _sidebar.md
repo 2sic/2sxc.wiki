@@ -1,5 +1,9 @@
 <img src="assets/logos/2sxc10/2sxcV10.06.png" style="width: 100%">
 
+**DOCS have moved**
+
+This is all old stuff - the new docs are on https://docs.2sxc.org
+
 [//]: # "Documentation Overview"
 <details>
     <summary>
@@ -26,15 +30,13 @@ This is where you can find things like...
         <strong>Basic Concepts / Features</strong>
     </summary>
 
-* [Views](concept-views)
-* [Data Entities](concept-entities)
-* [Content-Types](concept-content-types)
-* [Relationships](concept-relationships)
-* [Editing content](overview-edit)
-* [Auto-Optimization of JS/CSS Assets](Template-Assets)
-* [Hide advanced features](concept-hide-advnaced-features)
-* [Edit Context](concept-edit-context)
-* [In-Page toolbars](concept-inpage-toolbars)
+* [Views](concept-views) _moved_
+* [Data Entities](concept-entities) _moved_
+* [Content-Types](concept-content-types) _moved_
+* [Relationships](concept-relationships) _moved_
+* [Editing content](overview-edit) _moved_
+* [Edit Context](concept-edit-context) _moved_
+* [In-Page toolbars](concept-inpage-toolbars) _moved_
 * [Quick Edit toolbars (quickE)](concept-quick-edit)
 * [Tokens](concept-tokens)
 * TinyMCE WYSIWYG [todoc](doc-tags#todoc)
