@@ -48,6 +48,7 @@ This is where you can find things like...
 <details>
     <summary>
         <strong>Advanced Concepts / Features</strong>
+        <em>moved</em>
     </summary>
 
 * [Inner Content](concept-inner-content) _moved_
@@ -64,10 +65,11 @@ This is where you can find things like...
 <details>
     <summary>
         <strong>Developer Concepts / Features</strong>
+        <em>moved</em>
     </summary>
 
-* [DNN Module and 2sxc Instance](concept-dnn-module)
-* [File provided content types](concept-file-provided-content-types)
+* [DNN Module and 2sxc Instance](concept-dnn-module) _moved_
+* [File provided content types](concept-file-provided-content-types) _moved_
 
 </details>
 
@@ -76,7 +78,8 @@ This is where you can find things like...
 [//]: # "Contributing"
 <details>
     <summary>
-        <strong>For Contributors</strong> <em>moved</em>
+        <strong>For Contributors</strong>
+        <em>moved</em>
     </summary>
 
 * [2sxc / EAV Architecture](architecture) _moved_
@@ -257,10 +260,11 @@ This is where you can find things like...
 <details>
     <summary>
         <strong>REST API / WebApi</strong>
+        <em>moved</em>
     </summary>
 
-* [WebAPI and REST endpoints](webapi)
-* [Create your own WebAPI (.net)](dotnet-webapi)
+* [WebAPI and REST endpoints](webapi) _moved_
+* [Create your own WebAPI (.net)](dotnet-webapi) _moved_
 </details>
 
 
@@ -268,9 +272,10 @@ This is where you can find things like...
 <details>
     <summary>
         <strong>Templating</strong>
+        <em>moved</em>
     </summary>
 
-* [Asset Optimization (css, js, etc.)](template-assets)
+* [Asset Optimization (css, js, etc.)](template-assets) _moved_
 
 </details>
 
