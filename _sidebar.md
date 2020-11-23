@@ -28,20 +28,6 @@ This is where you can find things like...
 
 ## API References
 
-[//]: # "C# API"
-<details>
-    <summary>
-        <strong>C# API</strong>
-    </summary>
-
-* [C# API Overview](DotNet-Razor-CSharp-Overview)
-* [LINQ tipps](dotnet-query-linq)
-* [Using objects from non-2sxc code](dotnet-external-use)
-* [WebApi](dotnet-webapi)
-* [Features API](dotnet-features)
-
-</details>
-
 [//]: # "C# API Razor"
 <details>
     <summary>
@@ -70,15 +56,6 @@ This is where you can find things like...
   * [RazorBlade on github](https://github.com/DNN-Connect/razor-blade/)
 </details>
 
-[//]: # "C# API WebAPI"
-<details>
-    <summary>
-        <strong>C# API in WebAPI</strong>
-    </summary>
-
-* [Overview Custom WebAPI](dotnet-webapi) _moved_
-
-</details>
 
 [//]: # "Data Sources"
 <details>
@@ -189,28 +166,3 @@ This is where you can find things like...
 * [Angular 6+ Toolbar API](dnn-sxc-angular)
 
 </details>
-
-
-[//]: # "REST / Web API"
-<details>
-    <summary>
-        <strong>REST API / WebApi</strong>
-        <em>moved</em>
-    </summary>
-
-* [WebAPI and REST endpoints](webapi) _moved_
-* [Create your own WebAPI (.net)](dotnet-webapi) _moved_
-</details>
-
-
-[//]: # "Templating"
-<details>
-    <summary>
-        <strong>Templating</strong>
-        <em>moved</em>
-    </summary>
-
-* [Asset Optimization (css, js, etc.)](template-assets) _moved_
-
-</details>
-
