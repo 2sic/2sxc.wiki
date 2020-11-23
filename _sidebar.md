@@ -1,8 +1,10 @@
 <img src="assets/logos/2sxc10/2sxcV10.06.png" style="width: 100%">
 
-**DOCS have moved**
+## DOCS have moved
 
 This is all old stuff - the new docs are on https://docs.2sxc.org
+
+---
 
 [//]: # "Documentation Overview"
 <details>
@@ -19,75 +21,6 @@ This is where you can find things like...
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
 * [Roadmap](2sxc-roadmap-and-history) _moved_
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
-
-</details>
-
-## Concepts / Features
-
-[//]: # "Basic Concepts / Features"
-<details>
-    <summary>
-        <strong>Basic Concepts / Features</strong>
-    </summary>
-
-* [Views](concept-views) _moved_
-* [Data Entities](concept-entities) _moved_
-* [Content-Types](concept-content-types) _moved_
-* [Relationships](concept-relationships) _moved_
-* [Editing content](overview-edit) _moved_
-* [Edit Context](concept-edit-context) _moved_
-* [In-Page toolbars](concept-inpage-toolbars) _moved_
-* [Quick Edit toolbars (quickE)](concept-quick-edit)
-* [Tokens](concept-tokens)
-* TinyMCE WYSIWYG [todoc](doc-tags#todoc)
-* ADAM Automatic Digital Assets Management [todoc](doc-tags#todoc)
-
-</details>
-
-
-
-[//]: # "Advanced Features"
-<details>
-    <summary>
-        <strong>Advanced Concepts / Features</strong>
-        <em>moved</em>
-    </summary>
-
-* [Inner Content](concept-inner-content) _moved_
-* [Page Publishing](concept-dnn-evoq-page-publishing) _moved_
-* [Polymorph Editions](concept-polymorph) _moved_
-* [Permissions](concept-permissions) _moved_
-* [Features Management](concept-features) _moved_
-
-</details>
-
-
-
-[//]: # "Developer Features"
-<details>
-    <summary>
-        <strong>Developer Concepts / Features</strong>
-        <em>moved</em>
-    </summary>
-
-* [DNN Module and 2sxc Instance](concept-dnn-module) _moved_
-* [File provided content types](concept-file-provided-content-types) _moved_
-
-</details>
-
-
-
-[//]: # "Contributing"
-<details>
-    <summary>
-        <strong>For Contributors</strong>
-        <em>moved</em>
-    </summary>
-
-* [2sxc / EAV Architecture](architecture) _moved_
-* [Setting up a dev solution](contribute-setup) _moved_
-* [How to contribute](contribute) _moved_
-* [Internal JSON formats](format-json-v1) _moved_
 
 </details>
 
