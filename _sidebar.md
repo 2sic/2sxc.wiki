@@ -50,9 +50,9 @@ This is where you can find things like...
         <strong>Advanced Concepts / Features</strong>
     </summary>
 
-* [Inner Content](concept-inner-content)
-* [Page Publishing](concept-dnn-evoq-page-publishing)
-* [Polymorph Editions](concept-polymorph)
+* [Inner Content](concept-inner-content) _moved_
+* [Page Publishing](concept-dnn-evoq-page-publishing) _moved_
+* [Polymorph Editions](concept-polymorph) _moved_
 * [Permissions](concept-permissions)
 * [Features Management](concept-features)
 
@@ -121,10 +121,6 @@ This is where you can find things like...
   * ListContent, a [DynamicEntity](dotnet-dynamicentity)
   * Permissions [todoc](doc-tags#todoc)
 * Helper Commands
-  * AsAdam(...) [todoc](doc-tags#todoc)
-  * AsDynamic(...) [todoc](doc-tags#todoc)
-  * AsEntity(...) [todoc](doc-tags#todoc)
-  * CreateInstance(...) [todoc](doc-tags#todoc)
   * CreateSource<T>(...) [DataSource](dotnet-datasource)
 * Customizing Data & Search
   * [InstancePurpose](razor-sexycontentwebpage.instancepurpose)
@@ -142,20 +138,7 @@ This is where you can find things like...
         <strong>C# API in WebAPI</strong>
     </summary>
 
-* [Overview Custom WebAPI](dotnet-webapi)
-* Main Objects
-  * [App object](razor-app)
-  * Content, a [DynamicEntity](dotnet-dynamicentity)
-  * [Data](razor-data), a [DataSource](dotnet-datasource)
-  * [DNN](razor-dnn)
-  * [Edit](razor-edit) with [Toolbar](razor-edit.toolbar)
-  * Permissions [todoc](doc-tags#todoc)
-* Helper Commands
-  * AsAdam(...) [todoc](doc-tags#todoc)
-  * AsDynamic(...) [todoc](doc-tags#todoc)
-  * AsEntity(...) [todoc](doc-tags#todoc)
-  * CreateSource<T>(...) [DataSource](dotnet-datasource)
-  * [SaveInAdam(...)](dotnet-webapi-saveinadam)
+* [Overview Custom WebAPI](dotnet-webapi) _moved_
 
 </details>
 
