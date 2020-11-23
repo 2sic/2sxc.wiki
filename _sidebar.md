@@ -80,63 +80,6 @@ This is where you can find things like...
 </details>
 
 
-
-[//]: # "Field Data Types"
-<details>
-    <summary>
-        <strong>Field Data Types</strong>
-    </summary>
-
-* [Data Types Overview](data-types)
-* [Boolean](data-type-boolean)
-* [DateTime](data-type-datetime)
-* [Empty (groups/titles)](data-type-empty)
-* [Entity (relationships)](data-type-entity)
-* [Hyperlink (links/files)](data-type-hyperlink)
-* [Number](data-type-number)
-* [String (text)](data-type-string)
-
-</details>
-
-
-
-[//]: # "Field Input Types"
-<details>
-    <summary>
-        <strong>Field Input Types</strong>
-    </summary>
-
-* [Input Fields Overview](ui-fields)
-* [All (config for all types)](ui-field-all)
-* [Boolean (overview)](ui-field-boolean)
-  * [boolean-default](ui-field-boolean-default)
-* [DateTime (overview)](ui-field-datetime)
-  * [datetime-default](ui-field-datetime-default)
-* [Empty (overview)](ui-field-empty)
-  * [empty-default (group/title)](ui-field-empty-default)
-* [Entity (overview)](ui-field-entity)
-  * [entity (default)](ui-field-entity-default)
-  * [entity-query](ui-field-entity-query)
-* [Number (overview)](ui-field-number)
-  * [number-default](ui-field-number-default)
-* [Hyperlink / Files](ui-field-hyperlink)
-  * [hyperlink-default](ui-field-hyperlink-default)
-  * [hyperlink-library](ui-field-hyperlink-library)
-* [String (overview)](ui-field-string)
-  * [string-default](ui-field-string-default)
-  * [string-dropdown](ui-field-string-dropdown)
-  * [string-dropdown-query](ui-field-string-dropdown-query)
-  * [string-font-icon-picker](ui-field-string-font-icon-picker)
-  * [string-url-path](ui-field-string-url-path)
-* string-wysiwyg [todoc](doc-tags#todoc)
-* Advanced / Special types
-  * GPS Picker [todoc](doc-tags#todoc)
-* Custom input types [todoc](doc-tags#todoc)
-
-</details>
-
-
-
 [//]: # "Html & JS API"
 <details>
     <summary>
