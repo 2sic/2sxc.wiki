@@ -13,7 +13,7 @@ This is where you can find things like...
 * [Learn on 2sxc.org](http://2sxc.org/en/Learn)
 * [Blog on 2sxc.org](http://2sxc.org/en/blog)
 * [Apps on 2sxc.org](http://2sxc.org/en/Apps)
-* [Roadmap](2sxc-roadmap-and-history)
+* [Roadmap](2sxc-roadmap-and-history) _moved_
 * [Manuals on 2sxc.org](http://2sxc.org/en/docs)
 
 </details>
@@ -53,8 +53,8 @@ This is where you can find things like...
 * [Inner Content](concept-inner-content) _moved_
 * [Page Publishing](concept-dnn-evoq-page-publishing) _moved_
 * [Polymorph Editions](concept-polymorph) _moved_
-* [Permissions](concept-permissions)
-* [Features Management](concept-features)
+* [Permissions](concept-permissions) _moved_
+* [Features Management](concept-features) _moved_
 
 </details>
 
@@ -76,13 +76,13 @@ This is where you can find things like...
 [//]: # "Contributing"
 <details>
     <summary>
-        <strong>For Contributors</strong>
+        <strong>For Contributors</strong> <em>moved</em>
     </summary>
 
-* [2sxc / EAV Architecture](architecture)
-* [Setting up a dev solution](contribute-setup)
-* [How to contribute](contribute)
-* [Internal JSON formats](format-json-v1)
+* [2sxc / EAV Architecture](architecture) _moved_
+* [Setting up a dev solution](contribute-setup) _moved_
+* [How to contribute](contribute) _moved_
+* [Internal JSON formats](format-json-v1) _moved_
 
 </details>
 
